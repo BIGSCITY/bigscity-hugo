@@ -1,4 +1,5 @@
 <!doctype html><html lang="zh-CN" data-prefix="{{ strings.TrimSuffix "/" (urls.Parse site.BaseURL).Path }}"><head>
+{{ partial "google-analytics.html" . }}
 <script src="/gallery-theme.js?v=apple2"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{{ if not .IsHome }}{{ if eq .Section "members" }}{{ .Params.name_en | default .Title }}{{ else }}{{ .Title }}{{ end }} · {{ end }}MAIRL — Managerial AI Research Lab</title><meta name="description" content="MAIRL 围绕管理决策中的建模、优化与行动开展研究，关注城市管理、企业管理、服务具身智能与运筹优化。"><meta name="robots" content="noindex,nofollow">
 <link rel="icon" href="/art/favicon.svg">
 <link rel="stylesheet" href="/css/design.css">
@@ -46,4 +47,6 @@
 <main id="main">{{ block "main" . }}{{ end }}</main>
 <footer class="site-footer" id="contact"><div class="footer-top"><div><p class="eyebrow">RESEARCH, IN GOOD COMPANY.</p><div class="footer-title">Ideas become possibilities.<br>一起探索新的可能。</div></div><div><p>研究交流与合作</p><a class="footer-mail" href="mailto:{{ site.Params.email }}">{{ site.Params.email }} </a><p style="font-size:12px;margin-top:20px">Managerial AI Research Lab<br>学术研究 · 开源项目 · 跨学科合作</p></div></div><div class="footer-bottom"><span>© {{ now.Year }} MAIRL</span><span>Managerial AI Research Lab</span><a href="#main">回到顶部 ↑</a></div></footer>
 <dialog class="lab-dialog" id="search-dialog" aria-labelledby="search-title"><div class="dialog-head"><h2 id="search-title">探索 MAIRL</h2><button class="dialog-close" aria-label="关闭搜索">×</button></div><label><span class="lab-subtitle">搜索项目、论文、成员与技术笔记</span><input class="global-search" name="site-search" autocomplete="off" spellcheck="false" type="search" placeholder="输入关键词…" aria-label="全站搜索关键词"></label><p class="search-status" role="status">准备搜索</p><div class="search-results"></div></dialog>
-<dialog class="lab-dialog" id="detail-dialog" aria-labelledby="detail-title"><div class="dialog-head"><h2 id="detail-title">从概念，到关系与状态。</h2><button class="dialog-close" aria-label="关闭详情">×</button></div><p>OWM 围绕概念、关系与状态变化，研究可用于理解和推理的世界表示。</p><a class="text-link" href="/projects/owm/">阅读完整介绍</a></dialog><div class="toast" role="status" aria-live="polite"></div></body></html>
+<dialog class="lab-dialog" id="detail-dialog" aria-labelledby="detail-title"><div class="dialog-head"><h2 id="detail-title">从概念，到关系与状态。</h2><button class="dialog-close" aria-label="关闭详情">×</button></div><p>OWM 围绕概念、关系与状态变化，研究可用于理解和推理的世界表示。</p><a class="text-link" href="/projects/owm/">阅读完整介绍</a></dialog><div class="toast" role="status" aria-live="polite"></div>
+{{ partial "statcounter.html" . }}
+</body></html>
