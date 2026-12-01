@@ -17,7 +17,7 @@
     "Jingyuan Wang",
     "王静远"
   ],
-  "photo": "/photos/jingyuan-wang.jpg"
+  "photo": "/photos/jingyuan-wang-portrait.jpg"
 }
 
 王静远，北京航空航天大学计算机学院教授，2011 年获清华大学计算机专业博士学位。研究方向包括人工智能、数据挖掘与城市计算。

@@ -17,7 +17,7 @@
     "Jingyuan Wang",
     "王静远"
   ],
-  "photo": "/photos/jingyuan-wang.jpg"
+  "photo": "/photos/jingyuan-wang-portrait.jpg"
 }
 
 Jingyuan Wang is a professor in the School of Computer Science and Engineering at Beihang University. He received his PhD in computer science from Tsinghua University in 2011. His research includes artificial intelligence, data mining, and urban computing.
