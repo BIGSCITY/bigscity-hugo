@@ -1,0 +1,693 @@
+{
+  "ui_001": {
+    "other": "Skip to content"
+  },
+  "ui_002": {
+    "other": "MAIRL home"
+  },
+  "ui_003": {
+    "other": "Open navigation"
+  },
+  "ui_004": {
+    "other": "Menu"
+  },
+  "ui_005": {
+    "other": "Main navigation"
+  },
+  "ui_006": {
+    "other": "Open-source projects"
+  },
+  "ui_007": {
+    "other": "Publications"
+  },
+  "ui_008": {
+    "other": "People"
+  },
+  "ui_009": {
+    "other": "Open site search"
+  },
+  "ui_010": {
+    "other": "Search"
+  },
+  "ui_011": {
+    "other": "Contact"
+  },
+  "ui_012": {
+    "other": "Switch to light mode"
+  },
+  "ui_013": {
+    "other": "Light"
+  },
+  "ui_014": {
+    "other": "About MAIRL research"
+  },
+  "ui_015": {
+    "other": "Research areas"
+  },
+  "ui_016": {
+    "other": "Open-source project chapters"
+  },
+  "ui_017": {
+    "other": "Explore research"
+  },
+  "ui_018": {
+    "other": "View project"
+  },
+  "ui_019": {
+    "other": "View all publications"
+  },
+  "ui_020": {
+    "other": "Read paper"
+  },
+  "ui_021": {
+    "other": "Paper figure"
+  },
+  "ui_022": {
+    "other": "Close figure"
+  },
+  "ui_023": {
+    "other": "Research and collaboration"
+  },
+  "ui_024": {
+    "other": "Academic research · Open-source projects · Interdisciplinary collaboration"
+  },
+  "ui_025": {
+    "other": "Back to top ↑"
+  },
+  "ui_026": {
+    "other": "Explore MAIRL"
+  },
+  "ui_027": {
+    "other": "Close search"
+  },
+  "ui_028": {
+    "other": "Search projects, publications, people, and technical notes"
+  },
+  "ui_029": {
+    "other": "Enter a keyword…"
+  },
+  "ui_030": {
+    "other": "Site search keywords"
+  },
+  "ui_031": {
+    "other": "Ready to search"
+  },
+  "ui_032": {
+    "other": "From concepts to relationships and states."
+  },
+  "ui_033": {
+    "other": "Close details"
+  },
+  "ui_034": {
+    "other": "Our work on ontology-based world models studies how concepts, relationships, and state changes can support understanding and reasoning."
+  },
+  "ui_035": {
+    "other": "Read the full overview"
+  },
+  "ui_036": {
+    "other": "Lab director"
+  },
+  "ui_037": {
+    "other": "Members and alumni"
+  },
+  "ui_038": {
+    "other": "Sorted by publication count"
+  },
+  "ui_039": {
+    "other": "Profile"
+  },
+  "ui_040": {
+    "other": "Website"
+  },
+  "ui_041": {
+    "other": "Email"
+  },
+  "ui_042": {
+    "other": "People directory"
+  },
+  "ui_043": {
+    "other": "Lab home"
+  },
+  "ui_044": {
+    "other": "Personal website"
+  },
+  "ui_045": {
+    "other": "View in the publication library"
+  },
+  "ui_046": {
+    "other": "Contents"
+  },
+  "ui_047": {
+    "other": "Urban computing tools"
+  },
+  "ui_048": {
+    "other": "Code"
+  },
+  "ui_049": {
+    "other": "Documentation"
+  },
+  "ui_050": {
+    "other": "Project publications"
+  },
+  "ui_051": {
+    "other": "Related publications"
+  },
+  "ui_052": {
+    "other": "Technical notes"
+  },
+  "ui_053": {
+    "other": "Read"
+  },
+  "ui_054": {
+    "other": "Search publications"
+  },
+  "ui_055": {
+    "other": "Search titles, authors, or keywords…"
+  },
+  "ui_056": {
+    "other": "Clear author filter"
+  },
+  "ui_057": {
+    "other": "Primary research categories"
+  },
+  "ui_058": {
+    "other": "Topics in the selected research category"
+  },
+  "ui_059": {
+    "other": "No matching publications"
+  },
+  "ui_060": {
+    "other": "Try another keyword or reset the filters."
+  },
+  "ui_061": {
+    "other": "Reset filters"
+  },
+  "ui_062": {
+    "other": "Close publication details"
+  },
+  "ui_063": {
+    "other": "Copy text"
+  },
+  "ui_064": {
+    "other": "Close"
+  },
+  "ui_065": {
+    "other": "Text to copy"
+  },
+  "ui_066": {
+    "other": "Select the text to copy it."
+  },
+  "ui_067": {
+    "other": "Copy citation"
+  },
+  "ui_068": {
+    "other": "Code / download"
+  },
+  "ui_069": {
+    "other": "Code / materials"
+  },
+  "ui_070": {
+    "other": "Related article"
+  },
+  "ui_071": {
+    "other": "Explore research"
+  },
+  "ui_072": {
+    "other": "Home / Lab news"
+  },
+  "ui_073": {
+    "other": "Lab news"
+  },
+  "ui_074": {
+    "other": "Official project architecture"
+  },
+  "ui_075": {
+    "other": "Official project workflow"
+  },
+  "ui_076": {
+    "other": "Official project framework"
+  },
+  "ui_077": {
+    "other": "Figure 1"
+  },
+  "ui_078": {
+    "other": "Figure 2"
+  },
+  "ui_079": {
+    "other": "Figure 3"
+  },
+  "ui_080": {
+    "other": "Figures come from the papers and their official repositories. Select a figure to enlarge it, or open the paper to read more."
+  },
+  "ui_081": {
+    "other": "Representation, Reasoning, and Action"
+  },
+  "ui_082": {
+    "other": "Make the structure of the world"
+  },
+  "ui_083": {
+    "other": "knowledge we can explore."
+  },
+  "ui_084": {
+    "other": "Model the world."
+  },
+  "ui_085": {
+    "other": "Explore what's possible."
+  },
+  "ui_086": {
+    "other": "Research at MAIRL"
+  },
+  "ui_087": {
+    "other": "Ideas become possibilities."
+  },
+  "ui_088": {
+    "other": "Managerial AI Research Lab"
+  },
+  "ui_089": {
+    "other": "Projects and resources"
+  },
+  "ui_090": {
+    "other": "People"
+  },
+  "ui_091": {
+    "other": "Technical notes"
+  },
+  "ui_092": {
+    "other": "Academic publications"
+  },
+  "ui_093": {
+    "other": "Email"
+  },
+  "ui_094": {
+    "other": "PDF"
+  },
+  "ui_095": {
+    "other": "BIGCity"
+  },
+  "ui_096": {
+    "other": "Enlarge the BIGCity figure"
+  },
+  "ui_097": {
+    "other": "BIGCity · official project architecture"
+  },
+  "ui_098": {
+    "other": "BIGCity · official project workflow"
+  },
+  "ui_099": {
+    "other": "BIGCity · official project framework"
+  },
+  "ui_100": {
+    "other": "BIGCity · figure 1"
+  },
+  "ui_101": {
+    "other": "BIGCity · figure 2"
+  },
+  "ui_102": {
+    "other": "BIGCity · figure 3"
+  },
+  "ui_103": {
+    "other": "VecCity"
+  },
+  "ui_104": {
+    "other": "Enlarge the VecCity figure"
+  },
+  "ui_105": {
+    "other": "VecCity · official project architecture"
+  },
+  "ui_106": {
+    "other": "VecCity · official project workflow"
+  },
+  "ui_107": {
+    "other": "VecCity · official project framework"
+  },
+  "ui_108": {
+    "other": "VecCity · figure 1"
+  },
+  "ui_109": {
+    "other": "VecCity · figure 2"
+  },
+  "ui_110": {
+    "other": "VecCity · figure 3"
+  },
+  "ui_111": {
+    "other": "PDFormer"
+  },
+  "ui_112": {
+    "other": "Enlarge the PDFormer figure"
+  },
+  "ui_113": {
+    "other": "PDFormer · official project architecture"
+  },
+  "ui_114": {
+    "other": "PDFormer · official project workflow"
+  },
+  "ui_115": {
+    "other": "PDFormer · official project framework"
+  },
+  "ui_116": {
+    "other": "PDFormer · figure 1"
+  },
+  "ui_117": {
+    "other": "PDFormer · figure 2"
+  },
+  "ui_118": {
+    "other": "PDFormer · figure 3"
+  },
+  "ui_119": {
+    "other": "AirPhyNet"
+  },
+  "ui_120": {
+    "other": "Enlarge the AirPhyNet figure"
+  },
+  "ui_121": {
+    "other": "AirPhyNet · official project architecture"
+  },
+  "ui_122": {
+    "other": "AirPhyNet · official project workflow"
+  },
+  "ui_123": {
+    "other": "AirPhyNet · official project framework"
+  },
+  "ui_124": {
+    "other": "AirPhyNet · figure 1"
+  },
+  "ui_125": {
+    "other": "AirPhyNet · figure 2"
+  },
+  "ui_126": {
+    "other": "AirPhyNet · figure 3"
+  },
+  "ui_127": {
+    "other": "ST-SSL"
+  },
+  "ui_128": {
+    "other": "Enlarge the ST-SSL figure"
+  },
+  "ui_129": {
+    "other": "ST-SSL · official project architecture"
+  },
+  "ui_130": {
+    "other": "ST-SSL · official project workflow"
+  },
+  "ui_131": {
+    "other": "ST-SSL · official project framework"
+  },
+  "ui_132": {
+    "other": "ST-SSL · figure 1"
+  },
+  "ui_133": {
+    "other": "ST-SSL · figure 2"
+  },
+  "ui_134": {
+    "other": "ST-SSL · figure 3"
+  },
+  "ui_135": {
+    "other": "STEVE"
+  },
+  "ui_136": {
+    "other": "Enlarge the STEVE figure"
+  },
+  "ui_137": {
+    "other": "STEVE · official project architecture"
+  },
+  "ui_138": {
+    "other": "STEVE · official project workflow"
+  },
+  "ui_139": {
+    "other": "STEVE · official project framework"
+  },
+  "ui_140": {
+    "other": "STEVE · figure 1"
+  },
+  "ui_141": {
+    "other": "STEVE · figure 2"
+  },
+  "ui_142": {
+    "other": "STEVE · figure 3"
+  },
+  "ui_143": {
+    "other": "RoSA"
+  },
+  "ui_144": {
+    "other": "Enlarge the RoSA figure"
+  },
+  "ui_145": {
+    "other": "RoSA · official project architecture"
+  },
+  "ui_146": {
+    "other": "RoSA · official project workflow"
+  },
+  "ui_147": {
+    "other": "RoSA · official project framework"
+  },
+  "ui_148": {
+    "other": "RoSA · figure 1"
+  },
+  "ui_149": {
+    "other": "RoSA · figure 2"
+  },
+  "ui_150": {
+    "other": "RoSA · figure 3"
+  },
+  "ui_151": {
+    "other": "ICAD-LLM"
+  },
+  "ui_152": {
+    "other": "Enlarge the ICAD-LLM figure"
+  },
+  "ui_153": {
+    "other": "ICAD-LLM · official project architecture"
+  },
+  "ui_154": {
+    "other": "ICAD-LLM · official project workflow"
+  },
+  "ui_155": {
+    "other": "ICAD-LLM · official project framework"
+  },
+  "ui_156": {
+    "other": "ICAD-LLM · figure 1"
+  },
+  "ui_157": {
+    "other": "ICAD-LLM · figure 2"
+  },
+  "ui_158": {
+    "other": "ICAD-LLM · figure 3"
+  },
+  "ui_159": {
+    "other": "MAPT"
+  },
+  "ui_160": {
+    "other": "Enlarge the MAPT figure"
+  },
+  "ui_161": {
+    "other": "MAPT · official project architecture"
+  },
+  "ui_162": {
+    "other": "MAPT · official project workflow"
+  },
+  "ui_163": {
+    "other": "MAPT · official project framework"
+  },
+  "ui_164": {
+    "other": "MAPT · figure 1"
+  },
+  "ui_165": {
+    "other": "MAPT · figure 2"
+  },
+  "ui_166": {
+    "other": "MAPT · figure 3"
+  },
+  "ui_167": {
+    "other": "GTG"
+  },
+  "ui_168": {
+    "other": "Enlarge the GTG figure"
+  },
+  "ui_169": {
+    "other": "GTG · official project architecture"
+  },
+  "ui_170": {
+    "other": "GTG · official project workflow"
+  },
+  "ui_171": {
+    "other": "GTG · official project framework"
+  },
+  "ui_172": {
+    "other": "GTG · figure 1"
+  },
+  "ui_173": {
+    "other": "GTG · figure 2"
+  },
+  "ui_174": {
+    "other": "GTG · figure 3"
+  },
+  "ui_175": {
+    "other": "TRACK"
+  },
+  "ui_176": {
+    "other": "Enlarge the TRACK figure"
+  },
+  "ui_177": {
+    "other": "TRACK · official project architecture"
+  },
+  "ui_178": {
+    "other": "TRACK · official project workflow"
+  },
+  "ui_179": {
+    "other": "TRACK · official project framework"
+  },
+  "ui_180": {
+    "other": "TRACK · figure 1"
+  },
+  "ui_181": {
+    "other": "TRACK · figure 2"
+  },
+  "ui_182": {
+    "other": "TRACK · figure 3"
+  },
+  "ui_183": {
+    "other": "Statistical Tests"
+  },
+  "ui_184": {
+    "other": "Enlarge the Statistical Tests figure"
+  },
+  "ui_185": {
+    "other": "Statistical Tests · official project architecture"
+  },
+  "ui_186": {
+    "other": "Statistical Tests · official project workflow"
+  },
+  "ui_187": {
+    "other": "Statistical Tests · official project framework"
+  },
+  "ui_188": {
+    "other": "Statistical Tests · figure 1"
+  },
+  "ui_189": {
+    "other": "Statistical Tests · figure 2"
+  },
+  "ui_190": {
+    "other": "Statistical Tests · figure 3"
+  },
+  "ui_191": {
+    "other": "ICDE25"
+  },
+  "ui_192": {
+    "other": "VLDB25"
+  },
+  "ui_193": {
+    "other": "AAAI23"
+  },
+  "ui_194": {
+    "other": "ICLR24"
+  },
+  "ui_195": {
+    "other": "KDD25"
+  },
+  "ui_196": {
+    "other": "AAAI26"
+  },
+  "ui_197": {
+    "other": "AAAI25"
+  },
+  "ui_198": {
+    "other": "MS25"
+  },
+  "ui_199": {
+    "other": "BIGCity: A Universal Spatiotemporal Model for Unified Trajectory and Traffic State Data Analysis"
+  },
+  "ui_200": {
+    "other": "VecCity: A Taxonomy-Guided Library for Map Entity Representation Learning"
+  },
+  "ui_201": {
+    "other": "PDFormer: Propagation Delay-Aware Dynamic Long-Range Transformer for Traffic Flow Prediction"
+  },
+  "ui_202": {
+    "other": "AirPhyNet: Harnessing Physics-Guided Neural Networks for Air Quality Prediction"
+  },
+  "ui_203": {
+    "other": "Spatio-Temporal Self-Supervised Learning for Traffic Flow Prediction"
+  },
+  "ui_204": {
+    "other": "Seeing the Unseen: Learning Basis Confounder Representations for Robust Traffic Prediction"
+  },
+  "ui_205": {
+    "other": "RoSA: Enhancing Parameter-Efficient Fine-Tuning via RoPE-aware Selective Adaptation in Large Language Models"
+  },
+  "ui_206": {
+    "other": "ICAD-LLM: One-for-All Anomaly Detection via In-Context Learning with Large Language Models"
+  },
+  "ui_207": {
+    "other": "Multi-Agent Pointer Transformer: Seq-to-Seq Reinforcement Learning for Multi-Vehicle Dynamic Pickup-Delivery Problems"
+  },
+  "ui_208": {
+    "other": "GTG: Generalizable Trajectory Generation Model for Urban Mobility"
+  },
+  "ui_209": {
+    "other": "Bridging Traffic State and Trajectory for Dynamic Road Network and Trajectory Representation Learning"
+  },
+  "ui_210": {
+    "other": "Statistical Tests for Replacing Human Decision Makers with Algorithms"
+  },
+  "ui_211": {
+    "other": "The Managerial AI Research Lab studies modeling, optimization, and action for decisions in urban management, enterprise management, embodied intelligence, and operations research."
+  },
+  "ui_212": {
+    "other": "AI for Urban Management"
+  },
+  "ui_213": {
+    "other": "AI for Enterprise Management"
+  },
+  "ui_214": {
+    "other": "Embodied Intelligence for Services"
+  },
+  "ui_215": {
+    "other": "AI for Operations Research"
+  },
+  "paperCount": {
+    "one": "{{ .Count }} paper",
+    "other": "{{ .Count }} papers"
+  },
+  "ui_217": {
+    "other": "PDF"
+  },
+  "ui_218": {
+    "other": "WeChat"
+  },
+  "ui_219": {
+    "other": "Xiaohongshu"
+  },
+  "ui_220": {
+    "other": "Google Scholar"
+  },
+  "cities": {
+    "other": "Urban computing"
+  },
+  "optimization": {
+    "other": "Combinatorial optimization"
+  },
+  "models": {
+    "other": "World models"
+  },
+  "embodied": {
+    "other": "Embodied intelligence"
+  },
+  "foundations": {
+    "other": "Foundational methods"
+  },
+  "githubProfile": {
+    "other": "GitHub"
+  },
+  "dblpProfile": {
+    "other": "DBLP"
+  },
+  "publicationAccepted": {
+    "other": "Accepted"
+  },
+  "publicationTopic": {
+    "other": "Research area"
+  },
+  "publicationYear": {
+    "other": "Publication year"
+  }
+}

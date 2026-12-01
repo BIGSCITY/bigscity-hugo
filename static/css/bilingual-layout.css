@@ -1,0 +1,94 @@
+.gallery .site-header .language-toggle {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  min-height: 38px;
+  padding-inline: 13px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  color: var(--ink);
+  font-size: 13px;
+}
+
+.gallery .site-header .language-toggle:hover {
+  background: var(--theme-hover);
+}
+
+.gallery .starfield-content .starfield-hero {
+  --hero-header-height: 88px;
+  display: grid;
+  grid-template-rows: minmax(min-content, 1fr) auto;
+  min-block-size: calc(100svh - var(--hero-header-height));
+}
+
+.gallery .starfield-hero .hero-copy {
+  inline-size: min(88%, 1280px);
+  min-inline-size: 0;
+  margin: 0 auto;
+  align-self: center;
+  padding-block: clamp(36px, 7svh, 112px);
+}
+
+.gallery .starfield-hero h1 {
+  max-inline-size: min(100%, 22ch);
+  overflow-wrap: anywhere;
+  margin-block-end: clamp(18px, 3.5svh, 34px);
+}
+
+.gallery .starfield-hero .eyebrow {
+  margin-block-end: clamp(16px, 3svh, 30px);
+}
+
+.gallery .starfield-hero .intro {
+  max-inline-size: min(100%, 580px);
+  margin-block-end: clamp(22px, 3.8svh, 38px);
+  text-shadow: 0 1px 8px var(--theme-bg), 0 0 2px var(--theme-bg);
+}
+
+.gallery .starfield-hero .hero-footer {
+  align-self: end;
+  inline-size: min(88%, 1280px);
+  padding-block-end: clamp(18px, 3.5svh, 42px);
+}
+
+.gallery .hero-directions li {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+html[lang="en"] .gallery .hero-directions {
+  max-inline-size: 100%;
+}
+
+@media (max-width: 700px) {
+  .gallery .starfield-content .starfield-hero {
+    --hero-header-height: 72px;
+  }
+
+  .gallery .site-header {
+    gap: clamp(5px, 2vw, 12px);
+  }
+
+  .gallery .site-header .language-toggle {
+    padding-inline: 10px;
+    min-height: 34px;
+  }
+}
+
+@media (max-width: 370px) {
+  .gallery .site-header {
+    gap: 6px;
+    padding-inline: 4%;
+  }
+
+  .gallery .site-header .theme-toggle,
+  .gallery .site-header .language-toggle {
+    min-width: 34px;
+    padding-inline: 8px;
+  }
+
+  .gallery .site-header [data-theme-label] {
+    display: none;
+  }
+}

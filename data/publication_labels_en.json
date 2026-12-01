@@ -1,0 +1,87 @@
+{
+  "rows": [
+    {
+      "title": "AI Applications",
+      "labels": {
+        "AI for Health Management": "AI for Health Management",
+        "AI for Finance": "AI for Finance",
+        "AI for Urban Management": "AI for Urban Management",
+        "AI for Operational Research": "AI for Operational Research",
+        "AI for 异常检测": "AI for Anomaly Detection",
+        "AI for Education": "AI for Education"
+      }
+    },
+    {
+      "title": "Urban Data",
+      "labels": {
+        "Urban Data-Traffic Prediction": "Traffic Prediction",
+        "Urban Data-Trajectory": "Trajectory Analysis",
+        "Urban Data-Representation Learning": "Representation Learning"
+      }
+    },
+    {
+      "title": "Foundations and Methods",
+      "labels": {
+        "人工智能理论": "Artificial Intelligence Theory",
+        "AI Foundational Technology": "Foundations of AI",
+        "Time Series": "Time Series",
+        "Survey & Tutorials": "Survey & Tutorials"
+      }
+    }
+  ],
+  "secondary": {
+    "AGV": "AGV",
+    "AI Diagnosis": "AI Diagnosis",
+    "AI Tutorials": "AI Tutorials",
+    "AI统计检验": "Statistical Testing for AI",
+    "AI量化交易": "AI for Quantitative Trading",
+    "Agent as Solver": "Agent as Solver",
+    "Approximation Theory": "Approximation Theory",
+    "COVID-19": "COVID-19",
+    "Deep Wavelet": "Deep Wavelet",
+    "LLM for Modeling": "LLM for Modeling",
+    "LLM for 异常检测": "LLMs for Anomaly Detection",
+    "LLM对齐": "LLM Alignment",
+    "LLM微调": "LLM Fine-Tuning",
+    "LLM测评": "LLM Evaluation",
+    "LLM知识增强": "Knowledge-Augmented LLMs",
+    "Mechanism-Driven": "Mechanism-Driven",
+    "Medical AI": "Medical AI",
+    "Neuralized A* Search": "Neuralized A* Search",
+    "POI表征": "Point-of-Interest Representation",
+    "Pickup-Delivery Problems": "Pickup-Delivery Problems",
+    "Public Health": "Public Health",
+    "Ride-on-demand Services": "Ride-on-demand Services",
+    "Subway": "Subway",
+    "UAV": "UAV",
+    "交通预测": "Traffic Prediction",
+    "危化品管理": "Hazardous Materials Management",
+    "可解释深度学习": "Explainable Deep Learning",
+    "可解释预测": "Explainable Forecasting",
+    "地铁调度": "Metro Scheduling",
+    "基础模型": "Foundation Models",
+    "多要素表征": "Multi-Factor Representation",
+    "宏观经济": "Macroeconomics",
+    "工具集": "Toolkits",
+    "市民行为分析": "Urban Behavior Analysis",
+    "强化学习": "Reinforcement Learning",
+    "数据生成": "Data Generation",
+    "时序异常检查": "Time Series Anomaly Detection",
+    "智慧城市": "Smart Cities",
+    "智慧教育": "Smart Education",
+    "模型工具集": "Model Toolkits",
+    "流体动力学": "Fluid Dynamics",
+    "疫情建模": "Epidemic Modeling",
+    "空气污染": "Air Pollution",
+    "综述": "Surveys",
+    "网约车定价": "Ride-Hailing Pricing",
+    "联邦学习": "Federated Learning",
+    "自监督": "Self-Supervised Learning",
+    "行为金融": "Behavioral Finance",
+    "路径推荐": "Route Recommendation",
+    "路网表征": "Road Network Representation",
+    "轨迹恢复": "Trajectory Recovery",
+    "轨迹生成": "Trajectory Generation",
+    "轨迹表征": "Trajectory Representation"
+  }
+}

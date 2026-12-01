@@ -20,7 +20,7 @@ html[data-theme=light] .gallery {
 }
 .gallery .publication-app .paper-search-label input::placeholder {color:var(--muted); opacity:1;}
 .gallery .publication-app .primary-filters {
-  display:grid; gap:7px; overflow:visible; padding:0 0 16px; margin:0;
+  display:flex; flex-wrap:wrap; gap:8px; padding:0 0 16px; margin:0;
 }
 .gallery .publication-app .primary-filters.is-year {display:flex; flex-wrap:wrap;}
 .publication-filter-row {
@@ -29,7 +29,7 @@ html[data-theme=light] .gallery {
 .publication-filter-name {color:var(--muted); font-size:12px; padding-block:7px;}
 .publication-filter-options {display:flex; flex-wrap:wrap; gap:6px; min-width:0;}
 .gallery .publication-app .primary-filters button {
-  min-height:34px; max-width:100%; padding:5px 10px; border:1px solid var(--paper-tag-stroke);
+  display:inline-flex; align-items:center; min-height:38px; max-width:100%; padding:5px 11px; border:1px solid var(--paper-tag-stroke);
   border-radius:999px; background:var(--paper-tag-bg); color:var(--ink); box-shadow:none;
   font-size:12px; line-height:1.4; font-weight:500; gap:7px; white-space:normal; text-align:start;
   transition:background-color .16s, border-color .16s; transform:none;
@@ -39,11 +39,17 @@ html[data-theme=light] .gallery {
   border-color:var(--accent); background:var(--paper-tag-active); color:var(--ink);
 }
 .gallery .publication-app .primary-filters button[aria-pressed=true] {font-weight:700;}
+.gallery .publication-app .primary-filters button:focus-visible { outline:2px solid var(--accent); outline-offset:2px; }
 .gallery .publication-app .primary-filters button span {
   margin:0; padding:0; min-width:0; height:auto; background:none; box-shadow:none;
   color:var(--muted); font-size:11px; opacity:1;
 }
-.gallery .publication-app .chosen-secondaries {gap:6px; padding:12px 0 13px;}
+.gallery .publication-app .primary-filters button[aria-pressed=true] span {color:inherit;}
+.gallery .publication-app .chosen-secondaries {
+  display:flex; flex-wrap:wrap; gap:6px; padding:12px 0 13px; border-top:1px solid var(--line);
+}
+.gallery .publication-app .chosen-secondaries[hidden] {display:none;}
+.gallery .publication-app .chosen-secondaries>span {border:1px solid var(--line);}
 .gallery .publication-app .chosen-secondaries>span,
 .gallery .publication-app .paper-chip {
   min-height:26px; padding:4px 9px; font-size:11px; line-height:1.45; box-shadow:none;
@@ -53,14 +59,15 @@ html[data-theme=light] .gallery {
   background:var(--paper-tag-bg); color:var(--ink); border:1px solid var(--paper-tag-stroke);
   border-radius:999px; box-shadow:none;
 }
-.gallery .publication-app .chip-venue,
+.gallery .publication-app :is(.chip-venue, .chip-rank),
 .gallery .publication-app .publication-row>.venue-short,
-.gallery .paper-row .paper-venue strong {
+.gallery .paper-row .paper-venue :is(strong, .chip-rank),
+.gallery .paper-row .paper-labels .rank-label {
   background:var(--paper-venue-tint); color:var(--paper-venue-ink); border:1px solid var(--paper-venue-stroke);
   border-radius:999px; box-shadow:none; font-weight:650; align-self:start; justify-self:start;
   font-size:11px; line-height:1.45; padding:4px 9px;
 }
-.gallery .paper-row .paper-venue strong {display:inline-flex;}
+.gallery .paper-row .paper-venue :is(strong, .chip-rank) {display:inline-flex;}
 .gallery .publication-app .paper-detail-heading button,
 .gallery .publication-app :is(.author-context button,.publication-empty button) {
   background:var(--paper-tag-bg); color:var(--ink); border:1px solid var(--paper-tag-stroke); box-shadow:none;

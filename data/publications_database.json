@@ -86,7 +86,14 @@
       "posts": []
     },
     "source_row": 2,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "血型同类婚配：来自中国一百万例妊娠的证据",
+    "title_en": "Assortative Mating on Blood Type: Evidence from One Million Chinese Pregnancies",
+    "venue_zh": "美国国家科学院院刊",
+    "venue_full_zh": "美国国家科学院院刊 · 2022",
+    "venue_en": "PNAS22",
+    "venue_full_en": "Proceedings of the National Academy of Sciences (PNAS), 119(51):e2209643119, 2022.",
+    "rank_en": "(Leading multidisciplinary journal, Impact factor9.1, Authors listed alphabetically by surname)"
   },
   {
     "member_ids": [
@@ -173,7 +180,14 @@
     "source_row": 3,
     "aliases": [
       "paper-db-d8b4f4a2fd2c"
-    ]
+    ],
+    "title_zh": "用算法替代人类决策者的统计检验",
+    "title_en": "Statistical Tests for Replacing Human Decision Makers with Algorithms",
+    "venue_zh": "管理科学",
+    "venue_full_zh": "管理科学 · 2025",
+    "venue_en": "MS25",
+    "venue_full_en": "Management Science (MS), 71(11): 9145-9170, 2025.",
+    "rank_en": "(UTD 24 journal, Impact factor4.9, ESI Highly Cited Paper)"
   },
   {
     "member_ids": [
@@ -252,7 +266,14 @@
       "posts": []
     },
     "source_row": 4,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "杠杆是一把双刃剑",
+    "title_en": "Leverage is a Double-Edged Sword",
+    "venue_zh": "金融学期刊",
+    "venue_full_zh": "金融学期刊 · 2024",
+    "venue_en": "JF24",
+    "venue_full_en": "The Journal of Finance (JF), 79(2): 1579-1634, 2024.",
+    "rank_en": "(UTD 24 journal, Impact factor9.5, Authors listed alphabetically by surname, ESI Highly Cited Paper)"
   },
   {
     "member_ids": [
@@ -348,7 +369,14 @@
       ]
     },
     "source_row": 5,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "如何化整为零再重组？用于时空交通预测的理论引导图分解学习",
+    "title_en": "How to Break It Down for Building It Up? Theory-Guided Graph Decomposition Learning for Spatiotemporal Traffic Prediction",
+    "venue_zh": "模式分析与机器智能汇刊",
+    "venue_full_zh": "模式分析与机器智能汇刊 · 2026",
+    "venue_en": "TPAMI26",
+    "venue_full_en": "IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI), 2026, Early Access.",
+    "rank_en": "(CCF Category A, Impact factor18.6, Top-ranked pattern-recognition journal)"
   },
   {
     "member_ids": [
@@ -431,7 +459,14 @@
       ]
     },
     "source_row": 6,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "基于时空势能场的交通流预测",
+    "title_en": "Traffic Flow Prediction Based on Spatiotemporal Potential Energy Fields",
+    "venue_zh": "知识与数据工程汇刊",
+    "venue_full_zh": "知识与数据工程汇刊 · 2023",
+    "venue_en": "TKDE23",
+    "venue_full_en": "IEEE Transactions on Knowledge and Data Engineering (TKDE), 35(9):9073–9087, 2023.",
+    "rank_en": "(CCF Category A, Impact factor10.4, Top-ranked data-mining journal)"
   },
   {
     "member_ids": [
@@ -576,7 +611,14 @@
       "posts": []
     },
     "source_row": 7,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "缩短乘客出行时间：基于深度强化学习的地铁列车动态调度",
+    "title_en": "Shortening Passengers’ Travel Time: A Dynamic Metro Train Scheduling Approach Using Deep Reinforcement Learning",
+    "venue_zh": "知识与数据工程汇刊",
+    "venue_full_zh": "知识与数据工程汇刊 · 2023",
+    "venue_en": "TKDE23",
+    "venue_full_en": "IEEE Transactions on Knowledge and Data Engineering (TKDE), 35(5):5282–5295, 2023.",
+    "rank_en": "Publication list 1: (CCF Category A, Impact factor10.4, Top-ranked data-mining journal)\nPublication list 2: (Leading data-mining journal, Impact factor6.977)"
   },
   {
     "member_ids": [
@@ -681,7 +723,14 @@
       "posts": []
     },
     "source_row": 8,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "使用受污染训练集的多变量时间序列生成对抗异常检测",
+    "title_en": "GAN-Based Anomaly Detection for Multivariate Time Series Using Polluted Training Set",
+    "venue_zh": "知识与数据工程汇刊",
+    "venue_full_zh": "知识与数据工程汇刊 · 2023",
+    "venue_en": "TKDE23",
+    "venue_full_en": "IEEE Transactions on Knowledge and Data Engineering (TKDE), 35(12): 12208 – 12219, 2023.",
+    "rank_en": "Publication list 1: (CCF Category A, Impact factor10.4, Top-ranked data-mining journal, ESI Highly Cited Paper)\nPublication list 2: (Leading data-mining journal, Impact factor6.977)"
   },
   {
     "member_ids": [
@@ -768,7 +817,14 @@
     "source_row": 9,
     "aliases": [
       "paper-db-d10bf0ea47ab"
-    ]
+    ],
+    "title_zh": "采用神经网络增强启发式搜索的个性化路径推荐",
+    "title_en": "Personalized Route Recommendation with Neural Network Enhanced A* Search Algorithm",
+    "venue_zh": "知识与数据工程汇刊",
+    "venue_full_zh": "知识与数据工程汇刊 · 2022",
+    "venue_en": "TKDE22",
+    "venue_full_en": "IEEE Transactions on Knowledge and Data Engineering (TKDE), 34(12):5910–5924, 2022.",
+    "rank_en": "Publication list 1: (CCF Category A, Impact factor10.4, Top-ranked data-mining journal)\nPublication list 2: (Leading data-mining journal, Impact factor6.977)"
   },
   {
     "member_ids": [
@@ -863,7 +919,14 @@
       "posts": []
     },
     "source_row": 10,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "基于卡尔曼滤波精细校准的深度轨迹恢复",
+    "title_en": "Deep Trajectory Recovery with Fine-Grained Calibration Using Kalman Filter",
+    "venue_zh": "知识与数据工程汇刊",
+    "venue_full_zh": "知识与数据工程汇刊 · 2021",
+    "venue_en": "TKDE21",
+    "venue_full_en": "IEEE Transactions on Knowledge and Data Engineering (TKDE), 33(3):921–934, 2021.",
+    "rank_en": "Publication list 1: (CCF Category A, Impact factor10.4, Top-ranked data-mining journal)\nPublication list 2: (Top-ranked data-mining journal, Impact factor6.977)"
   },
   {
     "member_ids": [
@@ -945,7 +1008,14 @@
       "posts": []
     },
     "source_row": 11,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "面向前若干项推荐的异构子图变换器课程式预训练",
+    "title_en": "Curriculum Pre-Training Heterogeneous Subgraph Transformer for Top-N Recommendation",
+    "venue_zh": "信息系统汇刊",
+    "venue_full_zh": "信息系统汇刊 · 2023",
+    "venue_en": "TOIS23",
+    "venue_full_en": "ACM Transactions on Information Systems (TOIS), 41(1):19:1-19:28, 2023.",
+    "rank_en": "(CCF Category A, Impact factor9.1, Leading information systems journal)"
   },
   {
     "member_ids": [
@@ -1026,7 +1096,14 @@
       "posts": []
     },
     "source_row": 12,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "城市危险品管理中的概率风险感知与预测",
+    "title_en": "DGeye: Probabilistic Risk Perception and Prediction for Urban Dangerous Goods Management",
+    "venue_zh": "信息系统汇刊",
+    "venue_full_zh": "信息系统汇刊 · 2021",
+    "venue_en": "TOIS21",
+    "venue_full_en": "ACM Transactions on Information Systems (TOIS), 39(3):28:1-28:30, 2021.",
+    "rank_en": "Publication list 1: (CCF Category A, Impact factor9.1, Leading information systems journal)\nPublication list 2: (Leading data-mining journal, Impact factor4.797)"
   },
   {
     "member_ids": [
@@ -1145,7 +1222,14 @@
       "posts": []
     },
     "source_row": 13,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "联邦学习中融合多属性的个性化突发感知交通预测",
+    "title_en": "Burst-Sensitive Traffic Forecast via Multi-Property Personalized Fusion in Federated Learning",
+    "venue_zh": "移动计算汇刊",
+    "venue_full_zh": "移动计算汇刊 · 2025",
+    "venue_en": "TMC25",
+    "venue_full_en": "IEEE Transactions on Mobile Computing (TMC), 24(7): 5598–5614, 2025.",
+    "rank_en": "(CCF Category A, Impact factor9.2, Leading mobile computing journal)"
   },
   {
     "member_ids": [
@@ -1266,7 +1350,14 @@
       "posts": []
     },
     "source_row": 14,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "利用多源城市数据的按需出行巡游路线力导向推荐",
+    "title_en": "A Force-Directed Approach to Seeking Route Recommendation in Ride-on-Demand Service Using Multi-Source Urban Data",
+    "venue_zh": "移动计算汇刊",
+    "venue_full_zh": "移动计算汇刊 · 2022",
+    "venue_en": "TMC22",
+    "venue_full_en": "IEEE Transactions on Mobile Computing (TMC), 21(6):1909–1926, 2022.",
+    "rank_en": "Publication list 1: (CCF Category A, Impact factor9.2, Leading mobile computing journal)\nPublication list 2: (Leading mobile computing journal, Impact factor5.112)"
   },
   {
     "member_ids": [
@@ -1363,7 +1454,14 @@
     "source_row": 15,
     "aliases": [
       "paper-db-5ed818f2ca05"
-    ]
+    ],
+    "title_zh": "时空数据增强的交通场景理解视觉语言模型",
+    "title_en": "Spatio-Temporal Data Enhanced Vision-Language Model for Traffic Scene Understanding",
+    "venue_zh": "智能交通系统汇刊",
+    "venue_full_zh": "智能交通系统汇刊 · 2026",
+    "venue_en": "TITS26",
+    "venue_full_en": "IEEE Transactions on Intelligent Transportation Systems (TITS), 27(1):1248–1266, 2026.",
+    "rank_en": "(CCF Category B)\n(Leading intelligent transportation journal, Impact factor8.4)"
   },
   {
     "member_ids": [
@@ -1484,7 +1582,14 @@
       "posts": []
     },
     "source_row": 16,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "基于动态价格的巡游：提高按需出行服务收益的策略",
+    "title_en": "Seeking Based on Dynamic Prices: Higher Earnings and Better Strategies in Ride-on-Demand Services",
+    "venue_zh": "智能交通系统汇刊",
+    "venue_full_zh": "智能交通系统汇刊 · 2023",
+    "venue_en": "TITS23",
+    "venue_full_en": "IEEE Transactions on Intelligent Transportation Systems (TITS), 24(5):5527–5542, 2023.",
+    "rank_en": "(CCF Category B)\n(Leading intelligent transportation journal, Impact factor8.4)"
   },
   {
     "member_ids": [
@@ -1575,7 +1680,14 @@
       "posts": []
     },
     "source_row": 17,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "用于可解释多变量时间序列预测的深度模糊认知图",
+    "title_en": "Deep Fuzzy Cognitive Maps for Interpretable Multivariate Time Series Prediction",
+    "venue_zh": "模糊系统汇刊",
+    "venue_full_zh": "模糊系统汇刊 · 2021",
+    "venue_en": "TFS21",
+    "venue_full_en": "IEEE Transactions on Fuzzy Systems (TFS), 29(9):2647–2660, 2021.",
+    "rank_en": "(CCF Category B)\nPublication list 1: (CAA Category A journal, Impact factor11.9, Leading journal in fuzzy decision-making)\nPublication list 2: (Leading journal in fuzzy decision-making, Impact factor12.029)"
   },
   {
     "member_ids": [
@@ -1652,7 +1764,14 @@
       "posts": []
     },
     "source_row": 18,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "疫情时代面向未来的设计研究流程",
+    "title_en": "Designing for the Future in the Age of Pandemics: A Future-Ready Design Research (FRDR) Process",
+    "venue_zh": "欧洲信息系统期刊",
+    "venue_full_zh": "欧洲信息系统期刊 · 2021",
+    "venue_en": "EJIS21",
+    "venue_full_en": "European Journal of Information Systems (EJIS), 30(2): 157–175, 2021.",
+    "rank_en": "(CCF Category B)\nPublication list 1: (One of six top journals recognized by the Association for Information Systems, ABS four-star, Impact factor8.6)\nPublication list 2: (One of six top journals recognized by the Association for Information Systems, SCI and SSCI indexed, Impact factor2.600)"
   },
   {
     "member_ids": [
@@ -1739,7 +1858,14 @@
       "posts": []
     },
     "source_row": 19,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "面向可持续城市的大数据分析：危险材料运输的多源信息互证",
+    "title_en": "Big Data Analytics for Sustainable Cities: An Information Triangulation Study of Hazardous Materials Transportation",
+    "venue_zh": "商业研究期刊",
+    "venue_full_zh": "商业研究期刊 · 2021",
+    "venue_en": "JBR21",
+    "venue_full_en": "Journal of Business Research (JBR), 128:381–390, 2021.",
+    "rank_en": "Publication list 1: (SSCI indexed, ABS three-star, Impact factor9.8)\nPublication list 2: (Leading international business journal, SSCI indexed, Impact factor4.874)"
   },
   {
     "member_ids": [
@@ -1850,7 +1976,14 @@
       "posts": []
     },
     "source_row": 20,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "按需出行服务的巡游：结合动态价格预测的强化学习模型",
+    "title_en": "Seeking in Ride-on-Demand Service: A Reinforcement Learning Model with Dynamic Price Prediction",
+    "venue_zh": "物联网期刊",
+    "venue_full_zh": "物联网期刊 · 2024",
+    "venue_en": "IOTJ24",
+    "venue_full_en": "IEEE Internet of Things Journal (IOTJ), 11(18):29890–29910, 2024.",
+    "rank_en": "(CCF Category C)\n(SCI indexed, Impact factor8.9, ESI Highly Cited Paper, ESI Hot Paper)"
   },
   {
     "member_ids": [
@@ -1927,7 +2060,14 @@
       "posts": []
     },
     "source_row": 21,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "支持公共卫生监测的数据分析信息实践",
+    "title_en": "Information Practices in Data Analytics for Supporting Public Health Surveillance",
+    "venue_zh": "信息科学与技术协会学报",
+    "venue_full_zh": "信息科学与技术协会学报 · 2023",
+    "venue_en": "JASIST23",
+    "venue_full_en": "Journal of the Association for Information Science and Technology (JASIST), 75(1):79–93, 2024 (issue year; the original list gives 2023).",
+    "rank_en": "(CCF Category B)\n(SCI and SSCI indexed, ABS three-star, Impact factor4.3, ESI Highly Cited Paper)"
   },
   {
     "member_ids": [
@@ -2044,7 +2184,14 @@
       "posts": []
     },
     "source_row": 22,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "温度和相对湿度对新冠传播的影响：在中国和美国开展的建模研究",
+    "title_en": "Impact of Temperature and Relative Humidity on the Transmission of COVID-19: A Modelling Study in China and the United States",
+    "venue_zh": "英国医学杂志开放版",
+    "venue_full_zh": "英国医学杂志开放版 · 2021",
+    "venue_en": "BMJ Open21",
+    "venue_full_en": "BMJ Open, 11(2):e043863, 2021.",
+    "rank_en": "Publication list 1: (SCI indexed, Impact factor2.3, ESI Highly Cited Paper)\nPublication list 2: (A journal in the BMJ family)"
   },
   {
     "member_ids": [
@@ -2169,7 +2316,14 @@
       "posts": []
     },
     "source_row": 23,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "新冠暴发后传染病建模、仿真与预测中的大数据技术",
+    "title_en": "Big Data Technology in Infectious Diseases Modeling, Simulation, and Prediction after the COVID-19 Outbreak",
+    "venue_zh": "智能医学",
+    "venue_full_zh": "智能医学 · 2023",
+    "venue_en": "Intelligent Medicine23",
+    "venue_full_en": "Intelligent Medicine, 3(2):85–96, 2023.",
+    "rank_en": "(SCI indexed, Impact factor6.9)"
   },
   {
     "member_ids": [
@@ -2266,7 +2420,14 @@
       ]
     },
     "source_row": 24,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "基于高分辨率人类行为数据制定有效的新冠防控政策：中国湖北武汉，二〇二〇年一月至二月",
+    "title_en": "High-Resolution Data on Human Behavior for Effective COVID-19 Policy-Making — Wuhan City, Hubei Province, China, January 1–February 29, 2020",
+    "venue_zh": "中国疾控中心周报",
+    "venue_full_zh": "中国疾控中心周报 · 2023",
+    "venue_en": "China CDC Weekly23",
+    "venue_full_en": "China CDC Weekly, 5(4):76–81, 2023.",
+    "rank_en": "(SCI and SSCI indexed, Impact factor2.9)"
   },
   {
     "member_ids": [
@@ -2455,7 +2616,14 @@
       "posts": []
     },
     "source_row": 25,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "大规模接种前中国不同年龄新冠感染者的无症状比例评估",
+    "title_en": "Assessing the Asymptomatic Proportion of SARS-CoV-2 Infection with Age in China before Mass Vaccination",
+    "venue_zh": "英国皇家学会界面期刊",
+    "venue_full_zh": "英国皇家学会界面期刊 · 2022",
+    "venue_en": "JRSI22",
+    "venue_full_en": "Journal of The Royal Society Interface, 19(195):20220498, 2022.",
+    "rank_en": "(SCI indexed, Impact factor3.5)"
   },
   {
     "member_ids": [
@@ -2629,7 +2797,14 @@
       "posts": []
     },
     "source_row": 26,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "北京新发地市场新冠暴发：为未来疫情反弹应对提供依据的建模研究",
+    "title_en": "Coronavirus Disease 2019 Outbreak in Beijing’s Xinfadi Market, China: A Modeling Study to Inform Future Resurgence Response",
+    "venue_zh": "贫困相关传染病期刊",
+    "venue_full_zh": "贫困相关传染病期刊 · 2021",
+    "venue_en": "IDP21",
+    "venue_full_en": "Infectious Diseases of Poverty (IDP), 10(1):62, 2021.",
+    "rank_en": "Publication list 1: (SCI indexed, Impact factor5.5)\nPublication list 2: (Leading infectious disease journal, Chinese Academy of Sciences Quartile 1, IF= 4.388)"
   },
   {
     "member_ids": [
@@ -2711,7 +2886,14 @@
       "posts": []
     },
     "source_row": 27,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "调整期货交易规则可以降低投资者杠杆吗？",
+    "title_en": "Can Changes to Futures Trading Rules Reduce Investor Leverage?",
+    "venue_zh": "《管理科学学报》",
+    "venue_full_zh": "《管理科学学报》 · 2021",
+    "venue_en": "Journal of Management Sciences in China",
+    "venue_full_en": "Journal of Management Sciences in China, 24(2):99~110, 2021.",
+    "rank_en": "Publication list 1: (FMS Tier 1 (Chinese language), Leading Chinese-language management science journal)\nPublication list 2: (Leading Chinese-language management science journal, FMS Tier 1 Chinese-language journal)"
   },
   {
     "member_ids": [
@@ -2803,7 +2985,14 @@
       ]
     },
     "source_row": 28,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "看见未知：学习基础混杂因素表征以提升交通预测稳健性",
+    "title_en": "Seeing the Unseen: Learning Basis Confounder Representations for Robust Traffic Prediction",
+    "venue_zh": "知识发现与数据挖掘大会",
+    "venue_full_zh": "知识发现与数据挖掘大会 · 2025",
+    "venue_en": "KDD25",
+    "venue_full_en": "In Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD'25), Toronto, ON, Canada, 2025.",
+    "rank_en": "(CCF Category A, Top-ranked data-mining conference)"
   },
   {
     "member_ids": [
@@ -2886,7 +3075,14 @@
       ]
     },
     "source_row": 29,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "学习通用的多层市场非理性因素以改善股票收益预测",
+    "title_en": "Learning Universal Multi-level Market Irrationality Factors to Improve Stock Return Forecasting",
+    "venue_zh": "知识发现与数据挖掘大会",
+    "venue_full_zh": "知识发现与数据挖掘大会 · 2025",
+    "venue_en": "KDD25",
+    "venue_full_en": "In Proceedings of the 31st ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD'25), Toronto, ON, Canada, 2025.",
+    "rank_en": "(CCF Category A, Top-ranked data-mining conference)"
   },
   {
     "member_ids": [
@@ -2965,7 +3161,14 @@
       ]
     },
     "source_row": 30,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "用于异质时间序列分析的小波与动态时间规整混合注意力网络",
+    "title_en": "WHEN: A Wavelet-DTW Hybrid Attention Network for Heterogeneous Time Series Analysis",
+    "venue_zh": "知识发现与数据挖掘大会",
+    "venue_full_zh": "知识发现与数据挖掘大会 · 2023",
+    "venue_en": "KDD23",
+    "venue_full_en": "In Proceedings of the 29th ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD’23), pp. 2361–2373, Long Beach, California, USA, 2023.",
+    "rank_en": "(CCF Category A, Top-ranked data-mining conference)"
   },
   {
     "member_ids": [
@@ -3034,7 +3237,14 @@
       ]
     },
     "source_row": 31,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "生成对抗网络增强的预训练：面向电子健康记录不足时的建模",
+    "title_en": "Generative Adversarial Networks Enhanced Pre-Training for Insufficient Electronic Health Records Modeling",
+    "venue_zh": "知识发现与数据挖掘大会",
+    "venue_full_zh": "知识发现与数据挖掘大会 · 2022",
+    "venue_en": "KDD22",
+    "venue_full_en": "In Proceedings of the 28th ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD’22), pp. 3810–3818, Washington DC, USA, 2022.",
+    "rank_en": "(CCF Category A, Top-ranked data-mining conference)"
   },
   {
     "member_ids": [
@@ -3137,7 +3347,14 @@
       ]
     },
     "source_row": 32,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "利用位置挖掘与自监督学习精确防范城市危险化学品威胁",
+    "title_en": "Precision CityShield Against Hazardous Chemicals Threats via Location Mining and Self-Supervised Learning",
+    "venue_zh": "知识发现与数据挖掘大会",
+    "venue_full_zh": "知识发现与数据挖掘大会 · 2022",
+    "venue_en": "KDD22",
+    "venue_full_en": "In Proceedings of the 28th ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD’22), pp. 3072–3080, Washington DC, USA, 2022.",
+    "rank_en": "(CCF Category A, Top-ranked data-mining conference)"
   },
   {
     "member_ids": [
@@ -3218,7 +3435,14 @@
       "posts": []
     },
     "source_row": 33,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "时感知变换器预训练：学习稳健的医疗表征",
+    "title_en": "RAPT: Pre-Training of Time-Aware Transformer for Learning Robust Healthcare Representation",
+    "venue_zh": "知识发现与数据挖掘大会",
+    "venue_full_zh": "知识发现与数据挖掘大会 · 2021",
+    "venue_en": "KDD21",
+    "venue_full_en": "In Proceedings of the 27th ACM SIGKDD Conference on Knowledge Discovery & Data Mining (KDD’21), pp. 3503–3511, Virtual Conference, 2021.",
+    "rank_en": "Publication list 1: (CCF Category A, Top-ranked data-mining conference)\nPublication list 2: (Top-ranked international data-mining conference, ACM flagship data-mining conference)"
   },
   {
     "member_ids": [
@@ -3320,7 +3544,14 @@
       ]
     },
     "source_row": 34,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "基于检索增强扩散模型的跨城市交通流生成",
+    "title_en": "Cross City Traffic Flow Generation via Retrieval Augmented Diffusion Model",
+    "venue_zh": "神经信息处理系统大会",
+    "venue_full_zh": "神经信息处理系统大会 · 2025",
+    "venue_en": "NeurIPS25",
+    "venue_full_en": "In Proceedings of the 39th Annual Conference on Neural Information Processing Systems (NeurIPS’25), San Diego, California, USA. 2025.",
+    "rank_en": "(CCF Category A, Top-ranked AI conference, One of the three top machine learning conferences)"
   },
   {
     "member_ids": [
@@ -3451,7 +3682,14 @@
       "posts": []
     },
     "source_row": 35,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "原型引导的扩散模型：极少信息下的轨迹补全",
+    "title_en": "ProDiff: Prototype-Guided Diffusion for Minimal Information Trajectory Imputation",
+    "venue_zh": "机器学习国际会议",
+    "venue_full_zh": "机器学习国际会议 · 2025",
+    "venue_en": "ICML25",
+    "venue_full_en": "In Proceedings of the 42nd International Conference on Machine Learning (ICML’25), pp. 5775-5792, Vancouver, Canada.",
+    "rank_en": "(CCF Category A, One of the three top machine learning conferences)"
   },
   {
     "member_ids": [
@@ -3535,7 +3773,14 @@
       ]
     },
     "source_row": 36,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "低秩平滑激活网络对光滑函数的逼近",
+    "title_en": "Approximation to Smooth Functions by Low-Rank Swish Networks",
+    "venue_zh": "机器学习国际会议",
+    "venue_full_zh": "机器学习国际会议 · 2025",
+    "venue_en": "ICML25",
+    "venue_full_en": "In Proceedings of the 42nd International Conference on Machine Learning (ICML’25), pp. 35259-35291, Vancouver, Canada.",
+    "rank_en": "(CCF Category A, One of the three top machine learning conferences)"
   },
   {
     "member_ids": [
@@ -3640,7 +3885,14 @@
       "posts": []
     },
     "source_row": 37,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "利用物理引导神经网络预测空气质量",
+    "title_en": "AirPhyNet: Harnessing Physics-Guided Neural Networks for Air Quality Prediction",
+    "venue_zh": "表征学习国际会议",
+    "venue_full_zh": "表征学习国际会议 · 2024",
+    "venue_en": "ICLR24",
+    "venue_full_en": "In Proceedings of the 12th International Conference on Learning Representations (ICLR’24), Vienna Austria, 2024.",
+    "rank_en": "(CCF Category A, One of the three top machine learning conferences)"
   },
   {
     "member_ids": [
@@ -3737,7 +3989,14 @@
     "source_row": 38,
     "aliases": [
       "paper-db-aa0af673341a"
-    ]
+    ],
+    "title_zh": "面向偏微分方程的神经本征正交分解求解器",
+    "title_en": "OrthoSolver: A Neural Proper Orthogonal Decomposition Solver for PDEs",
+    "venue_zh": "表征学习国际会议",
+    "venue_full_zh": "表征学习国际会议 · 2026",
+    "venue_en": "ICLR26",
+    "venue_full_en": "In Proceedings of the 14th International Conference on Learning Representations (ICLR’26), Rio de Janeiro, Brazil, 2026.",
+    "rank_en": "(CCF Category A, One of the three top machine learning conferences)"
   },
   {
     "member_ids": [
@@ -3854,7 +4113,14 @@
     "source_row": 39,
     "aliases": [
       "paper-db-7b49cc7c4f92"
-    ]
+    ],
+    "title_zh": "通用时空模型：统一轨迹与交通状态数据分析",
+    "title_en": "BIGCity: A Universal Spatiotemporal Model for Unified Trajectory and Traffic State Data Analysis",
+    "venue_zh": "数据工程国际会议",
+    "venue_full_zh": "数据工程国际会议 · 2025",
+    "venue_en": "ICDE25",
+    "venue_full_en": "In Proceedings of the 2025 IEEE 41st International Conference on Data Engineering (ICDE’25), Hong Kong, China, 2025.",
+    "rank_en": "(CCF Category A, One of the three top database conferences)"
   },
   {
     "member_ids": [
@@ -3957,7 +4223,14 @@
       ]
     },
     "source_row": 40,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "异构边缘计算中的可学习稀疏定制",
+    "title_en": "Learnable Sparse Customization in Heterogeneous Edge Computing",
+    "venue_zh": "数据工程国际会议",
+    "venue_full_zh": "数据工程国际会议 · 2025",
+    "venue_en": "ICDE25",
+    "venue_full_en": "In Proceedings of the 2025 IEEE 41st International Conference on Data Engineering (ICDE’25), Hong Kong, China, 2025.",
+    "rank_en": "(CCF Category A, One of the three top database conferences)"
   },
   {
     "member_ids": [
@@ -4064,7 +4337,14 @@
       ]
     },
     "source_row": 41,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "利用时间规律和出行语义的自监督轨迹表征学习",
+    "title_en": "Self-Supervised Trajectory Representation Learning with Temporal Regularities and Travel Semantics",
+    "venue_zh": "数据工程国际会议",
+    "venue_full_zh": "数据工程国际会议 · 2023",
+    "venue_en": "ICDE23",
+    "venue_full_en": "In Proceedings of the 2023 IEEE 39th International Conference on Data Engineering (ICDE’23), pp. 843–855, Anaheim, California, USA, 2023.",
+    "rank_en": "(CCF Category A, One of the three top database conferences)"
   },
   {
     "member_ids": [
@@ -4159,7 +4439,14 @@
     "source_row": 42,
     "aliases": [
       "paper-db-51fd70a3941e"
-    ]
+    ],
+    "title_zh": "面向地图实体表征学习的分类体系引导开源库",
+    "title_en": "VecCity: A Taxonomy-Guided Library for Map Entity Representation Learning",
+    "venue_zh": "超大型数据库会议",
+    "venue_full_zh": "超大型数据库会议 · 2025",
+    "venue_en": "VLDB25",
+    "venue_full_en": "In Proceedings of the VLDB Endowment (VLDB’25), 18(8): 2575 – 2588, 2025. London, United Kingdom.",
+    "rank_en": "(CCF Category A, One of the three top database conferences)"
   },
   {
     "member_ids": [
@@ -4276,7 +4563,14 @@
       ]
     },
     "source_row": 43,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "基于旋转位置编码感知选择性适配的大语言模型参数高效微调",
+    "title_en": "RoSA: Enhancing Parameter-Efficient Fine-Tuning via RoPE-aware Selective Adaptation in Large Language Models",
+    "venue_zh": "人工智能大会",
+    "venue_full_zh": "人工智能大会 · 2026",
+    "venue_en": "AAAI26",
+    "venue_full_en": "In Proceedings of the 40th AAAI Conference on Artificial Intelligence (AAAI'26). Singapore, 2026.",
+    "rank_en": "(CCF Category A, Leading artificial intelligence conference)"
   },
   {
     "member_ids": [
@@ -4405,7 +4699,14 @@
       ]
     },
     "source_row": 44,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "基于大语言模型上下文学习的通用异常检测",
+    "title_en": "ICAD-LLM: One-for-All Anomaly Detection via In-Context Learning with Large Language Models",
+    "venue_zh": "人工智能大会",
+    "venue_full_zh": "人工智能大会 · 2026",
+    "venue_en": "AAAI26",
+    "venue_full_en": "In Proceedings of the 40th AAAI Conference on Artificial Intelligence (AAAI'26). Singapore, 2026.",
+    "rank_en": "(CCF Category A, Leading artificial intelligence conference)"
   },
   {
     "member_ids": [
@@ -4480,7 +4781,14 @@
       ]
     },
     "source_row": 45,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "用于路网表征学习的分层频率分解图神经网络",
+    "title_en": "Hierarchical Frequency-Decomposition Graph Neural Networks for Road Network Representation Learning",
+    "venue_zh": "人工智能大会",
+    "venue_full_zh": "人工智能大会 · 2026",
+    "venue_en": "AAAI26",
+    "venue_full_en": "In Proceedings of the 40th AAAI Conference on Artificial Intelligence (AAAI'26). Singapore, 2026.",
+    "rank_en": "(CCF Category A, Leading artificial intelligence conference)"
   },
   {
     "member_ids": [
@@ -4571,7 +4879,14 @@
     "source_row": 46,
     "aliases": [
       "paper-db-115320f8ac41"
-    ]
+    ],
+    "title_zh": "面向多车辆动态取送货问题的多智能体指针变换器序列学习",
+    "title_en": "Multi-Agent Pointer Transformer: Seq-to-Seq Reinforcement Learning for Multi-Vehicle Dynamic Pickup-Delivery Problems",
+    "venue_zh": "人工智能大会",
+    "venue_full_zh": "人工智能大会 · 2026",
+    "venue_en": "AAAI26",
+    "venue_full_en": "In Proceedings of the 40th AAAI Conference on Artificial Intelligence (AAAI'26). Singapore, 2026.",
+    "rank_en": "(CCF Category A, Leading artificial intelligence conference)"
   },
   {
     "member_ids": [
@@ -4690,7 +5005,14 @@
       ]
     },
     "source_row": 47,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "面向复杂边缘环境的个性化联邦学习架构重构",
+    "title_en": "Re-architecting Personalized Federated Learning for Demanding Edge Environments",
+    "venue_zh": "人工智能大会",
+    "venue_full_zh": "人工智能大会 · 2026",
+    "venue_en": "AAAI26",
+    "venue_full_en": "In Proceedings of the 40th AAAI Conference on Artificial Intelligence (AAAI'26). Singapore, 2026.",
+    "rank_en": "(CCF Category A, Leading artificial intelligence conference)"
   },
   {
     "member_ids": [
@@ -4763,7 +5085,14 @@
       ]
     },
     "source_row": 48,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "面向城市出行的可泛化轨迹生成模型",
+    "title_en": "GTG: Generalizable Trajectory Generation Model for Urban Mobility",
+    "venue_zh": "人工智能大会",
+    "venue_full_zh": "人工智能大会 · 2025",
+    "venue_en": "AAAI25",
+    "venue_full_en": "In Proceedings of the 39th AAAI Conference on Artificial Intelligence (AAAI'25), pp. 834-842, Philadelphia, Pennsylvania, USA, 2025.",
+    "rank_en": "(CCF Category A, Leading artificial intelligence conference)"
   },
   {
     "member_ids": [
@@ -4881,7 +5210,14 @@
       ]
     },
     "source_row": 49,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "融合交通状态与轨迹，学习动态路网和轨迹表征",
+    "title_en": "Bridging Traffic State and Trajectory for Dynamic Road Network and Trajectory Representation Learning",
+    "venue_zh": "人工智能大会",
+    "venue_full_zh": "人工智能大会 · 2025",
+    "venue_en": "AAAI25",
+    "venue_full_en": "In Proceedings of the 39th AAAI Conference on Artificial Intelligence (AAAI'25), pp. 11763-11771, Philadelphia, Pennsylvania, USA, 2025.",
+    "rank_en": "(CCF Category A, Leading artificial intelligence conference)"
   },
   {
     "member_ids": [
@@ -5008,7 +5344,14 @@
       ]
     },
     "source_row": 50,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "基于大语言模型的兴趣点表征语义增强框架",
+    "title_en": "POI-Enhancer: An LLM-based Semantic Enhancement Framework for POI Representation Learning",
+    "venue_zh": "人工智能大会",
+    "venue_full_zh": "人工智能大会 · 2025",
+    "venue_en": "AAAI25",
+    "venue_full_en": "In Proceedings of the 39th AAAI Conference on Artificial Intelligence (AAAI'25), pp. 11509-11517, Philadelphia, Pennsylvania, USA, 2025.",
+    "rank_en": "(CCF Category A, Leading artificial intelligence conference)"
   },
   {
     "member_ids": [
@@ -5099,7 +5442,14 @@
       ]
     },
     "source_row": 51,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "神经网络的全贝叶斯显著性检验",
+    "title_en": "Full Bayesian Significance Testing for Neural Networks",
+    "venue_zh": "人工智能大会",
+    "venue_full_zh": "人工智能大会 · 2024",
+    "venue_en": "AAAI24",
+    "venue_full_en": "In Proceedings of the 38th AAAI Conference on Artificial Intelligence (AAAI’24), pp. 8841–8849, Vancouver, Canada, 2024.",
+    "rank_en": "(CCF Category A, Leading artificial intelligence conference)"
   },
   {
     "member_ids": [
@@ -5182,7 +5532,14 @@
       ]
     },
     "source_row": 52,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "基于两阶段生成对抗网络的连续轨迹生成",
+    "title_en": "Continuous Trajectory Generation Based on Two-Stage GAN",
+    "venue_zh": "人工智能大会",
+    "venue_full_zh": "人工智能大会 · 2023",
+    "venue_en": "AAAI23",
+    "venue_full_en": "In Proceedings of the 37th AAAI Conference on Artificial Intelligence (AAAI’23), pp. 4374–4382, Washington DC, USA, 2023.",
+    "rank_en": "(CCF Category A, Leading artificial intelligence conference)"
   },
   {
     "member_ids": [
@@ -5267,7 +5624,14 @@
     "source_row": 53,
     "aliases": [
       "paper-db-5c50b06d99e5"
-    ]
+    ],
+    "title_zh": "面向交通流预测的传播时延感知动态长程变换器",
+    "title_en": "PDFormer: Propagation Delay-Aware Dynamic Long-Range Transformer for Traffic Flow Prediction",
+    "venue_zh": "人工智能大会",
+    "venue_full_zh": "人工智能大会 · 2023",
+    "venue_en": "AAAI23",
+    "venue_full_en": "In Proceedings of 37th AAAI Conference on Artificial Intelligence (AAAI’23), pp. 4365–4373, Washington DC, USA, 2023.",
+    "rank_en": "(CCF Category A, Leading artificial intelligence conference)"
   },
   {
     "member_ids": [
@@ -5394,7 +5758,14 @@
       ]
     },
     "source_row": 54,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "面向交通流预测的时空自监督学习",
+    "title_en": "Spatio-Temporal Self-Supervised Learning for Traffic Flow Prediction",
+    "venue_zh": "人工智能大会",
+    "venue_full_zh": "人工智能大会 · 2023",
+    "venue_en": "AAAI23",
+    "venue_full_en": "In Proceedings of the 37th AAAI Conference on Artificial Intelligence (AAAI’23), pp. 4356–4364, Washington DC, USA, 2023.",
+    "rank_en": "(CCF Category A, Leading artificial intelligence conference)"
   },
   {
     "member_ids": [
@@ -5491,7 +5862,14 @@
       ]
     },
     "source_row": 55,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "面向交通流预测的物理引导神经网络",
+    "title_en": "STDEN: Towards Physics-Guided Neural Networks for Traffic Flow Prediction",
+    "venue_zh": "人工智能大会",
+    "venue_full_zh": "人工智能大会 · 2022",
+    "venue_en": "AAAI22",
+    "venue_full_en": "In Proceedings of 36th AAAI Conference on Artificial Intelligence (AAAI’22), pp. 4048–4056, Virtual Conference, 2022.",
+    "rank_en": "Publication list 1: (CCF Category A, Leading artificial intelligence conference)\nPublication list 2: (One of the top two international AI conferences, Annual conference of the Association for the Advancement of Artificial Intelligence)"
   },
   {
     "member_ids": [
@@ -5584,7 +5962,14 @@
       "posts": []
     },
     "source_row": 56,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "基于上下文感知张量分解和邻域正则化理解城市动态",
+    "title_en": "Understanding urban dynamics via context-aware tensor factorization with neighboring regularization",
+    "venue_zh": "知识与数据工程汇刊",
+    "venue_full_zh": "知识与数据工程汇刊 · 2020",
+    "venue_en": "TKDE20",
+    "venue_full_en": "IEEE Transactions on Knowledge and Data Engineering (TKDE), 32(11):2269–2283, 2020.",
+    "rank_en": "(CCF Category A)\n(Leading data-mining journal, Impact factor6.977)"
   },
   {
     "member_ids": [
@@ -5661,7 +6046,14 @@
       "posts": []
     },
     "source_row": 57,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "从风险预测到风险溯源：大数据赋能城市安全管理的行动设计研究",
+    "title_en": "From Risk Prediction to Risk Tracing: An Action Design Study of Big Data for Urban Safety Management",
+    "venue_zh": "《管理世界》",
+    "venue_full_zh": "《管理世界》 · 2020",
+    "venue_en": "Management World",
+    "venue_full_en": "Management World, 2020(8):161–173.",
+    "rank_en": "(Leading Chinese-language management science journal, FMS Tier 1 Chinese-language journal)"
   },
   {
     "member_ids": [
@@ -5832,7 +6224,14 @@
       "posts": []
     },
     "source_row": 58,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "北京新冠疫情反弹的传播动态与非药物干预效果：描述性和建模研究",
+    "title_en": "Transmission dynamics and the effects of non-pharmaceutical interventions in the COVID-19 outbreak resurged in Beijing, China: A descriptive and modelling study",
+    "venue_zh": "英国医学杂志开放版",
+    "venue_full_zh": "英国医学杂志开放版 · 2021",
+    "venue_en": "BMJ Open21",
+    "venue_full_en": "BMJ Open, 11(9):e047227, 2021.",
+    "rank_en": "(A journal in the BMJ family)"
   },
   {
     "member_ids": [
@@ -5927,7 +6326,14 @@
       "posts": []
     },
     "source_row": 59,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "数据智能：趋势与挑战",
+    "title_en": "Data Intelligence: Trends and Challenges",
+    "venue_zh": "《系统工程理论与实践》",
+    "venue_full_zh": "《系统工程理论与实践》 · 2020",
+    "venue_en": "Systems Engineering — Theory & Practice",
+    "venue_full_en": "Systems Engineering — Theory & Practice, 40(8):2116–2149, 2020.",
+    "rank_en": "(Leading Chinese-language management science journal, FMS Tier 1 Chinese-language journal, Invited article for the journal’s 40th anniversary)"
   },
   {
     "member_ids": [
@@ -6048,7 +6454,14 @@
       "posts": []
     },
     "source_row": 60,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "利用多源城市数据分析按需出行的巡游策略并预测收益",
+    "title_en": "ROD-Revenue: Seeking strategies analysis and revenue prediction in ride-on-demand service using multi-source urban data",
+    "venue_zh": "移动计算汇刊",
+    "venue_full_zh": "移动计算汇刊 · 2020",
+    "venue_en": "TMC20",
+    "venue_full_en": "IEEE Transactions on Mobile Computing (TMC), 19(9):2202–2220, 2020.",
+    "rank_en": "(CCF Category A)\n(Leading mobile computing journal, Impact factor5.112)"
   },
   {
     "member_ids": [
@@ -6151,7 +6564,14 @@
       "posts": []
     },
     "source_row": 61,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "智慧城市研究综述",
+    "title_en": "A literature survey on smart cities",
+    "venue_zh": "中国科学：信息科学",
+    "venue_full_zh": "中国科学：信息科学 · 2015",
+    "venue_en": "SCIS15",
+    "venue_full_en": "SCIENCE CHINA - Information Sciences, 58(10):1–18, 2015.",
+    "rank_en": "(CCF Category A)"
   },
   {
     "member_ids": [
@@ -6234,7 +6654,14 @@
       "posts": []
     },
     "source_row": 62,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "以数据为中心的智慧城市研究综述",
+    "title_en": "A Data-Centric Survey of Smart Cities",
+    "venue_zh": "《计算机研究与发展》",
+    "venue_full_zh": "《计算机研究与发展》 · 2014",
+    "venue_en": "Journal of Computer Research and Development",
+    "venue_full_en": "Journal of Computer Research and Development, 51(2):1–21，2014.",
+    "rank_en": "(Leading Chinese-language computer science journal, CCF Category A Chinese-language journal)"
   },
   {
     "member_ids": [
@@ -6314,7 +6741,14 @@
       "posts": []
     },
     "source_row": 63,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "面向评论挖掘的产品特征分组",
+    "title_en": "Product feature grouping for opinion mining",
+    "venue_zh": "智能系统期刊",
+    "venue_full_zh": "智能系统期刊 · 2012",
+    "venue_en": "IEEEIS12",
+    "venue_full_en": "IEEE Intelligent Systems, 27(4):37–44, 2012.",
+    "rank_en": "(Leading AI journal, Impact factor5.112)"
   },
   {
     "member_ids": [
@@ -6407,7 +6841,14 @@
     "source_row": 64,
     "aliases": [
       "paper-db-44e339c4cbf5"
-    ]
+    ],
+    "title_zh": "交通预测开源库",
+    "title_en": "Libcity: An open library for traffic prediction",
+    "venue_zh": "空间信息国际会议",
+    "venue_full_zh": "空间信息国际会议 · 2021",
+    "venue_en": "SIGSPATIAL21",
+    "venue_full_en": "In Proceedings of the 29th International Conference on Advances in Geographic Information Systems (SIGSPATIAL 2021), pages 145–148, Beijing, China, 2021.",
+    "rank_en": "(Leading GIS conference, ACM flagship conference on geographic information systems)"
   },
   {
     "member_ids": [
@@ -6516,7 +6957,14 @@
       ]
     },
     "source_row": 65,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "可解释性也是安全性：基于解释器的对抗防御集成",
+    "title_en": "Interpretability is a kind of safety: An interpreter-based ensemble for adversary defense",
+    "venue_zh": "知识发现与数据挖掘大会",
+    "venue_full_zh": "知识发现与数据挖掘大会 · 2020",
+    "venue_en": "KDD20",
+    "venue_full_en": "In Proceedings of the 26th ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD 2020), pages 15–24, San Diego, California, USA, 2020.",
+    "rank_en": "(CCF Category A)\n(Top-ranked international data-mining conference, ACM flagship data-mining conference)"
   },
   {
     "member_ids": [
@@ -6603,7 +7051,14 @@
       "posts": []
     },
     "source_row": 66,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "利用分层图神经网络学习有效的路网表征",
+    "title_en": "Learning effective road network representation with hierarchical graph neural networks",
+    "venue_zh": "知识发现与数据挖掘大会",
+    "venue_full_zh": "知识发现与数据挖掘大会 · 2020",
+    "venue_en": "KDD20",
+    "venue_full_en": "In Proceedings of the 26th ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD 2020), pages 6–14, San Diego, California, USA, 2020.",
+    "rank_en": "(CCF Category A)\n(Top-ranked international data-mining conference, ACM flagship data-mining conference)"
   },
   {
     "member_ids": [
@@ -6711,7 +7166,14 @@
       "posts": []
     },
     "source_row": 67,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "用于新冠预测和非药物干预仿真的知识迁移模型",
+    "title_en": "A knowledge transfer model for COVID-19 predicting and non-pharmaceutical intervention simulation",
+    "venue_zh": "知识发现与数据挖掘大会",
+    "venue_full_zh": "知识发现与数据挖掘大会 · 2020",
+    "venue_en": "KDD20",
+    "venue_full_en": "In the Annual Health Day at the 26th ACM SIGKDD Conference on Knowledge Discovery and Data Mining (AI for COVID-19 at KDD 2020), San Diego, California, USA, 2020.",
+    "rank_en": "(Special KDD 2020 session on COVID-19)"
   },
   {
     "member_ids": [
@@ -6806,7 +7268,14 @@
       "posts": []
     },
     "source_row": 68,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "基于势能场的可解释时空深度学习交通流预测模型",
+    "title_en": "Interpretable spatiotemporal deep learning model for traffic flow prediction based on potential energy fields",
+    "venue_zh": "数据挖掘国际会议",
+    "venue_full_zh": "数据挖掘国际会议 · 2020",
+    "venue_en": "ICDM20",
+    "venue_full_en": "In Proceedings of the 20th IEEE International Conference on Data Mining (ICDM 2020), pages 1076–1081, Sorrento, Italy, 2020.",
+    "rank_en": "(CCF Category B)\n(Second-ranked international data-mining conference, IEEE flagship data-mining conference)"
   },
   {
     "member_ids": [
@@ -6899,7 +7368,14 @@
       "posts": []
     },
     "source_row": 69,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "利用可解释深度强化注意力网络买入赢家并卖出输家的投资策略",
+    "title_en": "AlphaStock: A buying-winners-and-selling-losers investment strategy using interpretable deep reinforcement attention networks",
+    "venue_zh": "知识发现与数据挖掘大会",
+    "venue_full_zh": "知识发现与数据挖掘大会 · 2019",
+    "venue_en": "KDD19",
+    "venue_full_en": "In Proceedings of the 25th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining (KDD 2019), pages 1900–1908, Anchorage, Alaska, USA, 2019.",
+    "rank_en": "(CCF Category A)\n(Top-ranked international data-mining conference, ACM flagship data-mining conference)"
   },
   {
     "member_ids": [
@@ -7010,7 +7486,14 @@
       "posts": []
     },
     "source_row": 70,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "神经网络增强启发式搜索的个性化路径推荐",
+    "title_en": "Empowering A* search algorithms with neural networks for personalized route recommendation",
+    "venue_zh": "知识发现与数据挖掘大会",
+    "venue_full_zh": "知识发现与数据挖掘大会 · 2019",
+    "venue_en": "KDD19",
+    "venue_full_en": "In Proceedings of the 25th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining (KDD 2019), pages 539–547, Anchorage, Alaska, USA, 2019.",
+    "rank_en": "(CCF Category A)\n(Top-ranked international data-mining conference, ACM flagship data-mining conference)"
   },
   {
     "member_ids": [
@@ -7083,7 +7566,14 @@
       "posts": []
     },
     "source_row": 71,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "基于支持向量机的深度堆叠网络",
+    "title_en": "SVM-based deep stacking networks",
+    "venue_zh": "人工智能大会",
+    "venue_full_zh": "人工智能大会 · 2019",
+    "venue_en": "AAAI19",
+    "venue_full_en": "In Proceedings of the 33rd AAAI Conference on Artificial Intelligence (AAAI 2019), pages 5273–5280, Honolulu, Hawaii, USA, 2019.",
+    "rank_en": "(CCF Category A)\n(One of the top two international AI conferences, Annual conference of the Association for the Advancement of Artificial Intelligence)"
   },
   {
     "member_ids": [
@@ -7176,7 +7666,14 @@
       "posts": []
     },
     "source_row": 72,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "学习有效估计出行时间以推荐最快路线",
+    "title_en": "Learning to effectively estimate the travel time for fastest route recommendation",
+    "venue_zh": "信息与知识管理大会",
+    "venue_full_zh": "信息与知识管理大会 · 2019",
+    "venue_en": "CIKM19",
+    "venue_full_en": "In Proceedings of the 28th ACM International Conference on Information and Knowledge Management (CIKM 2019), pages 1923–1932, Beijing, China, 2019.",
+    "rank_en": "(CCF Category B)\n(Leading international data-mining conference, ACM flagship conference on information and knowledge management)"
   },
   {
     "member_ids": [
@@ -7251,7 +7748,14 @@
       "posts": []
     },
     "source_row": 73,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "推断城市内部的群体传播网络以支持疫情防控",
+    "title_en": "Inferring metapopulation propagation network for intra-city epidemic control and prevention",
+    "venue_zh": "知识发现与数据挖掘大会",
+    "venue_full_zh": "知识发现与数据挖掘大会 · 2018",
+    "venue_en": "KDD18",
+    "venue_full_en": "In Proceedings of the 24th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining (KDD 2018), pages 830–838, London, United Kingdom, 2018.",
+    "rank_en": "(CCF Category A)\n(Top-ranked international data-mining conference, ACM flagship data-mining conference)"
   },
   {
     "member_ids": [
@@ -7336,7 +7840,14 @@
       "posts": []
     },
     "source_row": 74,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "用于可解释时间序列分析的多层小波分解网络",
+    "title_en": "Multilevel wavelet decomposition network for interpretable time series analysis",
+    "venue_zh": "知识发现与数据挖掘大会",
+    "venue_full_zh": "知识发现与数据挖掘大会 · 2018",
+    "venue_en": "KDD18",
+    "venue_full_en": "In Proceedings of the 24th ACM SIGKDD International Conference on Knowledge Discovery & Data Mining (KDD 2018), pages 2437–2446, London, United Kingdom, 2018.",
+    "rank_en": "(CCF Category A)\n(Top-ranked international data-mining conference, ACM flagship data-mining conference)"
   },
   {
     "member_ids": [
@@ -7449,7 +7960,14 @@
       "posts": []
     },
     "source_row": 75,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "用于城市居民识别的部分监督跨域深度学习模型",
+    "title_en": "CD-CNN: A partially supervised cross-domain deep learning model for urban resident recognition",
+    "venue_zh": "人工智能大会",
+    "venue_full_zh": "人工智能大会 · 2018",
+    "venue_en": "AAAI18",
+    "venue_full_en": "In Proceedings of the 32nd AAAI Conference on Artificial Intelligence (AAAI 2018), pages 192–199, New Orleans, Louisiana, USA, 2018.",
+    "rank_en": "(CCF Category A)\n(One of the top two international AI conferences, Annual conference of the Association for the Advancement of Artificial Intelligence)"
   },
   {
     "member_ids": [
@@ -7560,7 +8078,14 @@
       "posts": []
     },
     "source_row": 76,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "利用多源城市数据对按需出行动态价格进行简洁、可量化的预测",
+    "title_en": "A simple but quantifiable approach to dynamic price prediction in ride-on-demand services leveraging multi-source urban data",
+    "venue_zh": "普适计算国际会议",
+    "venue_full_zh": "普适计算国际会议 · 2018",
+    "venue_en": "UbiComp18",
+    "venue_full_en": "In Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (Ubicomp 2018), pages 112:1–112:24, Singapore, 2018.",
+    "rank_en": "(CCF Category A)\n(Top-ranked ubiquitous computing conference, ACM flagship ubiquitous computing conference)"
   },
   {
     "member_ids": [
@@ -7638,7 +8163,14 @@
       "posts": []
     },
     "source_row": 77,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "利用孕前健康数据和深度学习筛查不良妊娠结局",
+    "title_en": "Applying deep learning for adverse pregnancy outcome detection with pre-pregnancy health data",
+    "venue_zh": "数据挖掘与知识发现大会",
+    "venue_full_zh": "数据挖掘与知识发现大会 · 2018",
+    "venue_en": "DMKD18",
+    "venue_full_en": "In Proceedings of the 2018 International Conference on Data Mining and Knowledge Discovery (DMKD 2018), volume 189, pages 1–6, Beijing, China, 2018.",
+    "rank_en": "(Best Student Paper Award at DMKD 2018. The applicant supervised the paper.)"
   },
   {
     "member_ids": [
@@ -7719,7 +8251,14 @@
       "posts": []
     },
     "source_row": 78,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "保护城市免受危险品威胁的双系统",
+    "title_en": "No longer sleeping with a bomb: A duet system for protecting urban safety from dangerous goods",
+    "venue_zh": "知识发现与数据挖掘大会",
+    "venue_full_zh": "知识发现与数据挖掘大会 · 2017",
+    "venue_en": "KDD17",
+    "venue_full_en": "In Proceedings of the 23rd ACM SIGKDD International Conference on Knowledge Discovery and Data Mining (KDD 2017), pages 1673–1681, Halifax, NS, Canada, 2017.",
+    "rank_en": "(CCF Category A)\n(Top-ranked international data-mining conference, ACM flagship data-mining conference)"
   },
   {
     "member_ids": [
@@ -7810,7 +8349,14 @@
       "posts": []
     },
     "source_row": 79,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "耦合隐性与显性知识预测客流量",
+    "title_en": "Coupling implicit and explicit knowledge for customer volume prediction",
+    "venue_zh": "人工智能大会",
+    "venue_full_zh": "人工智能大会 · 2017",
+    "venue_en": "AAAI17",
+    "venue_full_en": "In Proceedings of the 31st AAAI Conference on Artificial Intelligence (AAAI 2017), pages 1569–1575, San Francisco, California USA, 2017.",
+    "rank_en": "(CCF Category A)\n(One of the top two AI conferences, Annual conference of the Association for the Advancement of Artificial Intelligence)"
   },
   {
     "member_ids": [
@@ -7901,7 +8447,14 @@
       "posts": []
     },
     "source_row": 80,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "交通速度预测与拥堵源探索：一种深度学习方法",
+    "title_en": "Traffic speed prediction and congestion source exploration: A deep learning method",
+    "venue_zh": "数据挖掘国际会议",
+    "venue_full_zh": "数据挖掘国际会议 · 2016",
+    "venue_en": "ICDM16",
+    "venue_full_en": "In Proceedings of the 16th IEEE International Conference on Data Mining (ICDM 2016), pages 499–508, Barcelona, Spain, 2016.",
+    "rank_en": "(CCF Category B)\n(Second-ranked international data-mining conference, IEEE flagship data-mining conference)"
   },
   {
     "member_ids": [
@@ -8002,7 +8555,14 @@
       "posts": []
     },
     "source_row": 81,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "利用网络资源改进语言模型",
+    "title_en": "The Web Can Be Your Oyster for Improving Language Models",
+    "venue_zh": "计算语言学年会",
+    "venue_full_zh": "计算语言学年会 · 2023",
+    "venue_en": "ACL23",
+    "venue_full_en": "Findings of ACL 2023, pp. 728–746",
+    "rank_en": ""
   },
   {
     "member_ids": [
@@ -8069,7 +8629,14 @@
       "posts": []
     },
     "source_row": 82,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "机理驱动的可解释城市时空预测",
+    "title_en": "Mechanism-Driven Explainable Urban Spatio-Temporal Prediction",
+    "venue_zh": "学术专著",
+    "venue_full_zh": "学术专著 · 2027",
+    "venue_en": "Book27",
+    "venue_full_en": "Book chapter, Springer Nature Singapore, Big Data Management, copyright 2027 (preface dated February 2026)，ISBN 978-981-92-0662-9",
+    "rank_en": ""
   },
   {
     "member_ids": [
@@ -8153,7 +8720,14 @@
       "posts": []
     },
     "source_row": 83,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "利用大数据建模传染病的开源框架",
+    "title_en": "LibEpidemic: An Open-source Framework for Modeling Infectious Disease with Bigdata",
+    "venue_zh": "信息与知识管理大会",
+    "venue_full_zh": "信息与知识管理大会 · 2022",
+    "venue_en": "CIKM22",
+    "venue_full_en": "ACM CIKM 2022, pp. 4980–4984",
+    "rank_en": "(CCF Category B)"
   },
   {
     "member_ids": [
@@ -8220,7 +8794,14 @@
       "posts": []
     },
     "source_row": 84,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "面向早期诊断的领域知识引导强化孪生网络",
+    "title_en": "RSD: A Reinforced Siamese Network with Domain Knowledge Guidance for Early Diagnosis",
+    "venue_zh": "信息与知识管理大会",
+    "venue_full_zh": "信息与知识管理大会 · 2022",
+    "venue_en": "CIKM22",
+    "venue_full_en": "ACM CIKM 2022, pp. 1675–1684",
+    "rank_en": "(CCF Category B)"
   },
   {
     "member_ids": [
@@ -8329,7 +8910,14 @@
     "source_row": 85,
     "aliases": [
       "paper-db-3e7f4046bdef"
-    ]
+    ],
+    "title_zh": "上下文注意力调制：实现大语言模型的高效多任务适配",
+    "title_en": "Contextual Attention Modulation: Towards Efficient Multi-Task Adaptation in Large Language Models",
+    "venue_zh": "信息与知识管理大会",
+    "venue_full_zh": "信息与知识管理大会 · 2025",
+    "venue_en": "CIKM25",
+    "venue_full_en": "ACM CIKM 2025, pp. 2273–2283",
+    "rank_en": "(CCF Category B)"
   },
   {
     "member_ids": [
@@ -8420,7 +9008,14 @@
       "posts": []
     },
     "source_row": 86,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "重新审视大语言模型时代的对话式推荐评估",
+    "title_en": "Rethinking the Evaluation for Conversational Recommendation in the Era of Large Language Models",
+    "venue_zh": "实证方法自然语言处理会议",
+    "venue_full_zh": "实证方法自然语言处理会议 · 2023",
+    "venue_en": "EMNLP23",
+    "venue_full_en": "EMNLP 2023, pp. 10052–10065",
+    "rank_en": "(CCF Category B)"
   },
   {
     "member_ids": [
@@ -8511,7 +9106,14 @@
       "posts": []
     },
     "source_row": 87,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "并非一切都需要：面向大语言模型对齐的低冗余优化",
+    "title_en": "Not Everything is All You Need:  Toward Low-Redundant Optimization for Large Language Model Alignment",
+    "venue_zh": "实证方法自然语言处理会议",
+    "venue_full_zh": "实证方法自然语言处理会议 · 2024",
+    "venue_en": "EMNLP24",
+    "venue_full_en": "EMNLP 2024",
+    "rank_en": "(CCF Category B)"
   },
   {
     "member_ids": [
@@ -8627,7 +9229,14 @@
       ]
     },
     "source_row": 88,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "使用奖励引导搜索纠正大语言模型优化建模中的语义错误",
+    "title_en": "SemOPT: Fixing Semantic Errors in LLM-based Optimization Modeling via Reward-Guided Search",
+    "venue_zh": "实证方法自然语言处理会议",
+    "venue_full_zh": "实证方法自然语言处理会议 · 2026",
+    "venue_en": "EMNLP26",
+    "venue_full_en": "Findings of EMNLP 2026, pp. 3937–3953",
+    "rank_en": ""
   },
   {
     "member_ids": [
@@ -8700,7 +9309,14 @@
       ]
     },
     "source_row": 89,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "寻求共性、保留个性：用于跨城市路网表征学习的谱感知分层框架",
+    "title_en": "Seeking Commonality, Preserving Specificity: A Spectral-Aware Hierarchical Framework for Cross-City Road Representation Learning",
+    "venue_zh": "机器学习国际会议",
+    "venue_full_zh": "机器学习国际会议 · 2026",
+    "venue_en": "ICML26",
+    "venue_full_en": "ICML 2026, PMLR 306",
+    "rank_en": "(CCF Category A)"
   },
   {
     "member_ids": [
@@ -8797,7 +9413,14 @@
       ]
     },
     "source_row": 90,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "交通预测中神经网络的全贝叶斯显著性检验",
+    "title_en": "Full Bayesian Significance Testing for Neural Networks in Traffic Forecasting",
+    "venue_zh": "人工智能国际联合会议",
+    "venue_full_zh": "人工智能国际联合会议 · 2024",
+    "venue_en": "IJCAI24",
+    "venue_full_en": "IJCAI 2024",
+    "rank_en": "(CCF Category B)"
   },
   {
     "member_ids": [
@@ -8888,7 +9511,14 @@
       ]
     },
     "source_row": 91,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "用异构超图表征各类地图实体",
+    "title_en": "HygMap:  Representing All Types of Map Entities via Heterogeneous Hypergraph",
+    "venue_zh": "人工智能国际联合会议",
+    "venue_full_zh": "人工智能国际联合会议 · 2025",
+    "venue_en": "IJCAI25",
+    "venue_full_en": "IJCAI 2025 (year based on the source PDF filename)",
+    "rank_en": "(CCF Category B)"
   },
   {
     "member_ids": [
@@ -8981,7 +9611,14 @@
       ]
     },
     "source_row": 92,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "用于大规模交通预测的分层多层感知机混合模型",
+    "title_en": "HieraMix: A Hierarchical MLP-Mixer for Large-Scale Traffic Forecasting",
+    "venue_zh": "人工智能国际联合会议",
+    "venue_full_zh": "人工智能国际联合会议 · 2026",
+    "venue_en": "IJCAI26",
+    "venue_full_en": "IJCAI 2026 (acceptance confirmed by the indexed publication announcement)",
+    "rank_en": "(CCF Category B)"
   },
   {
     "member_ids": [
@@ -9139,7 +9776,14 @@
       "posts": []
     },
     "source_row": 93,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "融合统计设计与推断：稳健可信医疗人工智能的路线图",
+    "title_en": "Integrating statistical design and inference:  A roadmap for robust and trustworthy medical AI",
+    "venue_zh": "创新医学",
+    "venue_full_zh": "创新医学 · 2025",
+    "venue_en": "TIM25",
+    "venue_full_en": "The Innovation Medicine, 3(3):100145, 2025",
+    "rank_en": ""
   },
   {
     "member_ids": [
@@ -9234,7 +9878,14 @@
       ]
     },
     "source_row": 94,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "由人工智能维护的持续交通预测基准",
+    "title_en": "AgentCity: An AI-Maintained Continuous Benchmark  for Traffic Prediction",
+    "venue_zh": "知识发现与数据挖掘大会",
+    "venue_full_zh": "知识发现与数据挖掘大会 · 2026",
+    "venue_en": "KDD26",
+    "venue_full_en": "ACM KDD 2026",
+    "rank_en": "(CCF Category A)"
   },
   {
     "member_ids": [
@@ -9317,7 +9968,14 @@
       ]
     },
     "source_row": 95,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "用于大语言模型参数高效微调的动态位置注意力调制",
+    "title_en": "Dynamic Positional Attention Modulation for Parameter-Efficient Fine-Tuning of Large Language Models",
+    "venue_zh": "知识发现与数据挖掘大会",
+    "venue_full_zh": "知识发现与数据挖掘大会 · 2026",
+    "venue_en": "KDD26",
+    "venue_full_en": "ACM KDD 2026",
+    "rank_en": "(CCF Category A)"
   },
   {
     "member_ids": [
@@ -9388,7 +10046,14 @@
       ]
     },
     "source_row": 96,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "从全球历史中学习：用混合专家模型对宏观经济预测的结构因素建模",
+    "title_en": "Learning from Global History: A Mixture of Experts Approach to Model Structural Factors for Macroeconomic Forecasting",
+    "venue_zh": "知识发现与数据挖掘大会",
+    "venue_full_zh": "知识发现与数据挖掘大会 · 2026",
+    "venue_en": "KDD26",
+    "venue_full_en": "ACM KDD 2026",
+    "rank_en": "(CCF Category A)"
   },
   {
     "member_ids": [
@@ -9460,7 +10125,14 @@
       ]
     },
     "source_row": 97,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "面向配送员与无人机接力的动态多级取送货的序列强化学习",
+    "title_en": "MoE-Pointer: Seq2Seq Reinforcement Learning for Dynamic Multi-Echelon Pickup-and-Delivery with Courier–Drone Relay",
+    "venue_zh": "知识发现与数据挖掘大会",
+    "venue_full_zh": "知识发现与数据挖掘大会 · 2026",
+    "venue_en": "KDD26",
+    "venue_full_en": "ACM KDD 2026",
+    "rank_en": "(CCF Category A)"
   },
   {
     "member_ids": [
@@ -9565,7 +10237,14 @@
       ]
     },
     "source_row": 98,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "面向真实路线规划问题的几何感知视觉语言智能体",
+    "title_en": "See to Solve: A Geometry-Aware Vision-Language Agent for Real-World Routing Problem",
+    "venue_zh": "知识发现与数据挖掘大会",
+    "venue_full_zh": "知识发现与数据挖掘大会 · 2026",
+    "venue_en": "KDD26",
+    "venue_full_en": "ACM KDD 2026",
+    "rank_en": "(CCF Category A)"
   },
   {
     "member_ids": [
@@ -9668,7 +10347,14 @@
       ]
     },
     "source_row": 99,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "机器人移动履约系统的实时订单分配与机器人调度联合优化",
+    "title_en": "SOAR: Real-Time Joint Optimization of Order Allocation and Robot Scheduling in Robotic Mobile Fulfillment Systems",
+    "venue_zh": "知识发现与数据挖掘大会",
+    "venue_full_zh": "知识发现与数据挖掘大会 · 2026",
+    "venue_en": "KDD26",
+    "venue_full_en": "ACM KDD 2026",
+    "rank_en": "(CCF Category A)"
   },
   {
     "member_ids": [
@@ -9775,7 +10461,14 @@
       ]
     },
     "source_row": 100,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "用于时间序列分类和预测的神经多小波分解",
+    "title_en": "Neuralized Multi-Wavelet Decomposition for Time Series Classification and Forecasting",
+    "venue_zh": "知识与数据工程汇刊",
+    "venue_full_zh": "知识与数据工程汇刊 · 2026",
+    "venue_en": "TKDE26",
+    "venue_full_en": "IEEE Transactions on Knowledge and Data Engineering, 38(11):7638 onward, 2026",
+    "rank_en": "(CCF Category A)"
   },
   {
     "member_ids": [
@@ -9882,7 +10575,14 @@
       "posts": []
     },
     "source_row": 101,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "使用多模态融合整合混合式学习行为以预测学生表现",
+    "title_en": "Integrating Blended Learning Behaviors via Multimodal Fusion for Student Performance Prediction",
+    "venue_zh": "学习技术汇刊",
+    "venue_full_zh": "学习技术汇刊 · 2026",
+    "venue_en": "TLT26",
+    "venue_full_en": "IEEE Transactions on Learning Technologies, 2026 (author proof, accepted January 26, 2026)",
+    "rank_en": ""
   },
   {
     "member_ids": [
@@ -9945,6 +10645,44 @@
       "posts": []
     },
     "source_row": 102,
-    "aliases": []
+    "aliases": [],
+    "title_zh": "回归分析教程：从线性模型到深度学习",
+    "title_en": "A Tutorial on Regression Analysis: From Linear Models to Deep Learning--Lecture Notes on Artificial Intelligence",
+    "venue_zh": "预印本",
+    "venue_full_zh": "预印本 · 2025",
+    "venue_en": "arXiv25",
+    "venue_full_en": "arXiv preprint arXiv:2512.04747, 2025.",
+    "rank_en": ""
+  },
+  {
+    "member_ids": [],
+    "author_entries": [],
+    "id": "paper-transichain-gen",
+    "title": "TransiChain-Gen: Adaptive and Constraint-Aware Differential Privacy for Public Transit Trajectories",
+    "authors": "",
+    "venue": "TITS26",
+    "venue_full": "IEEE Transactions on Intelligent Transportation Systems, 2026.",
+    "year": 2026,
+    "status": "accepted",
+    "featured_on_home": true,
+    "doi": "10.1109/TITS.2026.3759537",
+    "groups": [
+      {
+        "primary": "Urban Data-Trajectory",
+        "secondary": []
+      }
+    ],
+    "links": {
+      "pdf": [],
+      "code": [],
+      "posts": []
+    },
+    "aliases": [],
+    "title_zh": "TransiChain-Gen：面向公共交通轨迹的自适应约束感知差分隐私",
+    "title_en": "TransiChain-Gen: Adaptive and Constraint-Aware Differential Privacy for Public Transit Trajectories",
+    "venue_zh": "智能交通系统汇刊",
+    "venue_full_zh": "智能交通系统汇刊 · 2026",
+    "venue_en": "TITS26",
+    "venue_full_en": "IEEE Transactions on Intelligent Transportation Systems, 2026."
   }
 ]

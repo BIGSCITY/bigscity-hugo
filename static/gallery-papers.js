@@ -30,7 +30,7 @@
         if (dialog.open && body.firstElementChild === preview) body.replaceChildren(full);
       } catch {
         if (dialog.open && body.firstElementChild === preview) {
-          caption.textContent = link.dataset.caption + ' · 原图加载失败，可关闭后重试';
+          caption.textContent = link.dataset.caption + (document.documentElement.lang.startsWith('en') ? ' · Full figure unavailable. Close and try again.' : ' · 原图加载失败，可关闭后重试');
         }
       }
     });

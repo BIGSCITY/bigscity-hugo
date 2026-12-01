@@ -1,4 +1,5 @@
 'use strict';
+const siteText=(zh,en)=>document.documentElement.lang.startsWith('en')?en:zh;
 // The same source runs on three ports, including when reached from another machine.
 const ports = {a: 1311, b: 1312, c: 1313};
 document.querySelectorAll('[data-concept]').forEach(link => {
@@ -12,13 +13,13 @@ const menu = document.querySelector('.menu-toggle');
 menu?.addEventListener('click', () => {
   const open = menu.getAttribute('aria-expanded') !== 'true';
   menu.setAttribute('aria-expanded', String(open));
-  menu.setAttribute('aria-label', open ? '收起导航' : '展开导航');
+  menu.setAttribute('aria-label', open ? siteText("收起导航","Close navigation") : siteText("展开导航","Open navigation"));
   nav.classList.toggle('open', open);
 });
 function closeMenu() {
   nav?.classList.remove('open');
   menu?.setAttribute('aria-expanded', 'false');
-  menu?.setAttribute('aria-label', '展开导航');
+  menu?.setAttribute('aria-label', siteText("展开导航","Open navigation"));
 }
 nav?.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
 document.addEventListener('keydown', event => {if (event.key === 'Escape' && nav?.classList.contains('open')) {closeMenu();menu?.focus({preventScroll:true});}});

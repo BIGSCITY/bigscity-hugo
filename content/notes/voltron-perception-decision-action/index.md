@@ -1,15 +1,16 @@
----
-title: 感知、决策与行动的研究接口
-project: voltron
-type: notes
-url: /projects/voltron/perception-decision-action/
-tags:
-- 具身智能
-- 环境交互
-- 感知与行动
-author: MAIRL
-draft: false
----
+{
+  "title": "感知、决策与行动的研究接口",
+  "project": "voltron",
+  "type": "notes",
+  "url": "/projects/voltron/perception-decision-action/",
+  "tags": [
+    "具身智能",
+    "环境交互",
+    "感知与行动"
+  ],
+  "author": "MAIRL",
+  "draft": false
+}
 
 ## 研究背景
 
@@ -38,4 +39,3 @@ draft: false
 - 如何从环境观察中提取任务相关的状态与空间关系？
 - 如何将任务目标转化为可执行的行动，并处理执行反馈？
 - 如何设计可复现的任务、交互记录与评估方法？
-

@@ -1,15 +1,16 @@
----
-title: 本体表示与世界建模
-project: owm
-type: notes
-url: /projects/owm/ontology-and-state/
-tags:
-- 本体表示
-- 世界建模
-- 推理
-author: MAIRL
-draft: false
----
+{
+  "title": "本体表示与世界建模",
+  "project": "owm",
+  "type": "notes",
+  "url": "/projects/owm/ontology-and-state/",
+  "tags": [
+    "本体表示",
+    "世界建模",
+    "推理"
+  ],
+  "author": "MAIRL",
+  "draft": false
+}
 
 ## 研究背景
 
@@ -38,4 +39,3 @@ draft: false
 - 如何用概念、关系与规则组织模型中的世界知识？
 - 如何将状态变化与结构化表示结合，并检验表示的一致性？
 - 结构化知识如何支持推理，以及不同任务之间的知识复用？
-

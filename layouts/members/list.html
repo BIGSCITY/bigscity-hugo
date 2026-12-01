@@ -10,19 +10,19 @@
   {{ if ne .Params.member_id "jingyuan-wang" }}
     {{ $count := $counts.Get .Params.member_id | default 0 }}
     {{ $order := .Params.roster_order | default 999999 }}
-    {{ $key := printf "%09d-%06d-%s" (sub 999999999 $count) (int $order) (.Params.name_en | default .Title) }}
+    {{ $key := printf "%09d-%06d-%s" (sub 999999999 $count) (int $order) .Title }}
     {{ $member := merge (index $catalog.memberMap .Params.member_id) (dict "paper_count" $count) }}
     {{ $ranked = $ranked | append (dict "key" $key "member" $member) }}
   {{ end }}
 {{ end }}
-<section class="page-title wrap"><p class="institution">MAIRL / PEOPLE</p><h1>成员 <span>Members</span></h1></section>
+<section class="page-title wrap"><p class="institution">{{ i18n "ui_090" }}</p><h1>{{ i18n "ui_008" }}</h1></section>
 {{ with index $catalog.memberMap "jingyuan-wang" }}
-<section class="wrap members-lead" aria-label="实验室主任">
+<section class="wrap members-lead" aria-label="{{ i18n "ui_036" }}">
   <div class="director-feature">{{ partial "member-card.html" . }}</div>
 </section>
 {{ end }}
 <section class="wrap member-directory" id="members">
-  <div class="section-heading"><h2>成员与校友 <span>按论文数量排序</span></h2></div>
+  <div class="section-heading"><h2>{{ i18n "ui_037" }} <span>{{ i18n "ui_038" }}</span></h2></div>
   <div class="member-directory-grid">
     {{ range first 29 (sort $ranked "key") }}{{ partial "member-card.html" .member }}{{ end }}
   </div>

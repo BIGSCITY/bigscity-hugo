@@ -1,0 +1,5 @@
+{{- $papers := slice -}}
+{{- range hugo.Data.publications_database -}}
+  {{- $papers = $papers | append (partial "paper-display.html" .) -}}
+{{- end -}}
+{{- return $papers -}}

@@ -1,0 +1,21 @@
+{{- $paper := . -}}
+{{- $en := eq site.Language.Lang "en" -}}
+{{- $title := cond $en (default .title .title_en) (default .title (default (index hugo.Data.paper_titles_zh .title) .title_zh)) -}}
+{{- $venue := cond $en (default .venue .venue_en) (default .venue .venue_zh) -}}
+{{- $venueFull := cond $en (default .venue_full .venue_full_en) (default .venue_full .venue_full_zh) -}}
+{{- $rank := cond $en (default "" .rank_en) (default "" .rank) -}}
+{{- $rankBadges := slice -}}
+{{- range findRE `(?i)\b(?:CCF[[:space:]–-]*(?:中文[[:space:]]*)?A|UTD[[:space:]–-]*24)\b` (default "" .rank) -}}
+  {{- $badge := replaceRE `(?i)^CCF[[:space:]–-]*(?:中文[[:space:]]*)?A$` "CCF-A" (upper .) -}}
+  {{- $badge = replaceRE `^UTD[[:space:]–-]*24$` "UTD24" $badge -}}
+  {{- $rankBadges = $rankBadges | append $badge -}}
+{{- end -}}
+{{- $authors := slice -}}
+{{- range .author_entries -}}
+  {{- $name := .label | default .name -}}
+  {{- if and (not $en) .member_name (findRE `[\p{Han}]` .member_name) -}}
+    {{- $name = print .member_name (cond (strings.HasSuffix $name "*") "*" "") -}}
+  {{- end -}}
+  {{- $authors = $authors | append (merge . (dict "label" $name "url" (partial "local-url.html" .url))) -}}
+{{- end -}}
+{{- return (merge (dict "display_title" $title "display_venue" $venue "display_venue_full" $venueFull "display_rank" $rank "rank_badges" (uniq $rankBadges) "display_authors" $authors) $paper) -}}

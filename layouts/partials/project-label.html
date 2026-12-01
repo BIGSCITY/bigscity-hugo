@@ -1,0 +1,2 @@
+{{- $labels := dict "citys" "ui_212" "owm" "ui_213" "voltron" "ui_214" "aior" "ui_215" -}}
+{{- with index $labels . -}}{{- i18n . -}}{{- end -}}

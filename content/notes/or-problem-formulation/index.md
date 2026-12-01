@@ -1,17 +1,19 @@
----
-title: 从问题定义到求解评估
-project: aior
-type: notes
-url: /projects/aior/problem-formulation/
-tags:
-- 组合优化
-- 运筹学
-- 智能决策
-author: MAIRL
-draft: false
-aliases:
-- /projects/or/problem-formulation/
----
+{
+  "title": "从问题定义到求解评估",
+  "project": "aior",
+  "type": "notes",
+  "url": "/projects/aior/problem-formulation/",
+  "tags": [
+    "组合优化",
+    "运筹学",
+    "智能决策"
+  ],
+  "author": "MAIRL",
+  "draft": false,
+  "aliases": [
+    "/projects/or/problem-formulation/"
+  ]
+}
 
 ## 研究背景
 

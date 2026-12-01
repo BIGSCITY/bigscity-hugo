@@ -1,12 +1,9 @@
 baseURL = 'http://localhost:1313/'
 title = 'Managerial AI Research Lab'
-locale = 'zh-CN'
+defaultContentLanguage = 'zh'
 disableKinds = ['taxonomy', 'term', 'RSS', 'sitemap']
 publishDir = 'dist'
 buildFuture = false
-
-[params]
-email = 'jywang@buaa.edu.cn'
 
 [markup.goldmark.renderer]
 unsafe = false
@@ -30,3 +27,27 @@ target = 'data/publication_labels.json'
 [[module.mounts]]
 source = 'static/paper-figures'
 target = 'assets/paper-figures'
+
+[languages.zh]
+  locale = 'zh-CN'
+  label = '中文'
+  title = '管理人工智能研究实验室'
+  weight = 1
+
+[languages.en]
+  locale = 'en'
+  label = 'English'
+  title = 'Managerial AI Research Lab'
+  weight = 2
+
+[[module.mounts]]
+source = "data/paper_titles_zh.json"
+target = "data/paper_titles_zh.json"
+
+[[module.mounts]]
+source = "data/publication_labels_zh.json"
+target = "data/publication_labels_zh.json"
+
+[[module.mounts]]
+source = "data/publication_labels_en.json"
+target = "data/publication_labels_en.json"
