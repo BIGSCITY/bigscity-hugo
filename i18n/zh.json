@@ -685,5 +685,11 @@
   },
   "publicationAuthorRole_both": {
     "other": "共同一作兼通讯"
+  },
+  "publicationCode": {
+    "other": "代码"
+  },
+  "publicationAll": {
+    "other": "全部"
   }
 }

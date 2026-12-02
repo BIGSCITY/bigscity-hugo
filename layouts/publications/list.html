@@ -1,10 +1,26 @@
 {{ define "main" }}
 {{ $ccfBConferences := slice "CIKM" "EMNLP" "ICDM" }}
 {{ $papers := slice }}
+{{ $rankedVenues := dict }}
+{{ $memberIDs := slice }}
+{{ range where site.RegularPages "Section" "members" }}
+  {{ $memberIDs = $memberIDs | append .Params.member_id }}
+{{ end }}
+{{ $language := site.Language.Lang }}
+{{ $categoryLabels := dict }}
+{{ range hugo.Data.publication_labels.categories }}
+  {{ $categoryLabels = merge $categoryLabels (dict .id (index . $language)) }}
+{{ end }}
 {{ range partial "papers-for-language.html" . }}
-  {{ $venue := replaceRE "[0-9]+$" "" .venue }}
+  {{ $venue := .venue_key }}
   {{ $isCCFBConference := and (in $ccfBConferences $venue) (gt (len (findRE `(?i)\bCCF[[:space:]–-]*B\b` (default "" .rank))) 0) }}
-  {{ $papers = $papers | append (merge . (dict "resource_badges" (partial "publication-resource-badges.html" .links) "ccf_b_conference" (cond $isCCFBConference $venue ""))) }}
+  {{ $rankedVenue := "" }}
+  {{ if .rank_badges }}
+    {{ $rankedVenue = $venue }}
+    {{ $rankedVenues = merge $rankedVenues (dict $venue .venue_name) }}
+  {{ end }}
+  {{ $topics := partial "publication-topics.html" . }}
+  {{ $papers = $papers | append (merge . (dict "topics" $topics "resource_badges" (partial "publication-resource-badges.html" .links) "ranked_venue" $rankedVenue "ccf_b_conference" (cond $isCCFBConference $venue ""))) }}
 {{ end }}
 <section class="publication-app wrap" aria-labelledby="publications-title">
 <header class="publication-heading">
@@ -15,35 +31,43 @@
     <button type="button" data-paper-view="ranking" aria-pressed="false">{{ i18n "publicationByRanking" }}</button>
   </div>
 </header>
-<div class="author-role-legend" aria-label="{{ i18n "publicationAuthorRoles" }}">
-  <span>{{ i18n "publicationAuthorRoles" }}</span>
-  {{ range slice "equal" "corresponding" "both" }}
-    <span class="author-role author-role-{{ . }}">{{ i18n (print "publicationAuthorRole_" .) }}</span>
-  {{ end }}
-</div>
 <div class="publication-tools" hidden>
   <div class="publication-rank-filter" role="group" aria-label="{{ i18n "publicationRank" }}" hidden>
-    <button type="button" data-rank="CCF-A" aria-pressed="true">CCF-A</button>
+    <button type="button" data-rank="all" aria-pressed="true">{{ i18n "publicationAll" }}</button>
+    <button type="button" data-rank="CCF-A" aria-pressed="false">CCF-A</button>
     <button type="button" data-rank="UTD24" aria-pressed="false">UTD24</button>
+    {{ range $key, $label := $rankedVenues }}
+    <button type="button" data-rank="venue:{{ $key }}" aria-pressed="false">{{ $label }}</button>
+    {{ end }}
     {{ range $ccfBConferences }}
     <button type="button" data-rank="{{ . }}" aria-pressed="false">{{ . }}</button>
     {{ end }}
   </div>
   <div class="primary-filters" role="group" aria-label="{{ i18n "ui_057" }}"></div>
-  <div class="chosen-secondaries" aria-label="{{ i18n "ui_058" }}" hidden></div>
   <div class="author-context" hidden><span></span><button type="button" data-author-clear aria-label="{{ i18n "ui_056" }}">×</button></div>
 </div>
 <div class="publication-results" id="paper-results" tabindex="-1">
 {{ range sort $papers "year" "desc" }}
 <article class="publication-row" id="{{ .id }}">
-  <h3>{{ .display_title }}</h3>
-  <p class="authors">{{ range $i, $author := .display_authors }}{{ if $i }}<span class="author-comma">, </span>{{ end }}<a class="publication-author{{ with .role_label }} author-role author-role-{{ $author.role }}{{ end }}" href="{{ .url }}"{{ with .role_label }} title="{{ . }}" aria-label="{{ $author.label }} · {{ . }}"{{ end }}>{{ .label }}</a>{{ end }}</p>
-  <div class="paper-highlights">
-    {{ range .resource_badges }}<a class="paper-chip chip-resource chip-resource-{{ .kind }}" href="{{ .url }}" target="_blank" rel="noopener">{{ .label }}</a>{{ end }}
-    {{ range .groups }}{{ range .secondary }}<span class="paper-chip chip-secondary">{{ . }}</span>{{ end }}{{ end }}
+  <div class="publication-meta">
+    <span class="paper-chip chip-venue" title="{{ .display_venue_full }}">{{ .display_venue_line }}</span>
     {{ range .rank_badges }}<span class="paper-chip chip-rank">{{ . }}</span>{{ end }}
   </div>
-  <p class="publication-venue-line" title="{{ .display_venue_full }}">{{ .display_venue_line }}</p>
+  <div class="publication-copy">
+    <h3>{{ .display_title }}</h3>
+    <p class="authors">{{ range $i, $author := .display_authors }}{{ if $i }}<span class="author-comma">, </span>{{ end }}<a class="publication-author{{ if eq .member_id "jingyuan-wang" }} author-director{{ else if in $memberIDs .member_id }} author-member{{ end }}" href="{{ .url }}">{{ .label }}</a>{{ end }}</p>
+    <div class="paper-highlights">
+      {{ range .resource_badges }}
+        <a class="paper-chip chip-resource chip-resource-{{ .kind }}" href="{{ .url }}" target="_blank" rel="noopener">{{ .label }}</a>
+      {{ end }}
+      {{ range .topics.categories }}
+        <span class="paper-chip chip-primary">{{ index $categoryLabels . }}</span>
+      {{ end }}
+      {{ range .topics.secondary }}
+        <span class="paper-chip chip-secondary">{{ . }}</span>
+      {{ end }}
+    </div>
+  </div>
 </article>
 {{ end }}
 </div>

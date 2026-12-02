@@ -20,8 +20,21 @@
   {{- if $roleLabel -}}{{- $name = .name | default $name -}}{{- end -}}
   {{- $authors = $authors | append (merge . (dict "label" $name "url" (partial "local-url.html" $url) "role_label" $roleLabel)) -}}
 {{- end -}}
-{{- $venueLine := .venue -}}
+{{- $venueKey := .venue | default "" -}}
 {{- with .year -}}
-  {{- $venueLine = printf "%s %d" (strings.TrimSuffix (printf "%02d" (mod . 100)) $venueLine) (int .) -}}
+  {{- $venueKey = strings.TrimSuffix (printf "%02d" (mod . 100)) $venueKey -}}
 {{- end -}}
-{{- return (merge (dict "display_venue_line" $venueLine "display_title" .title "display_venue" .venue "display_venue_full" (default "" .venue_full) "display_rank" (default "" .rank) "rank_badges" (uniq $rankBadges) "display_authors" $authors) $paper) -}}
+{{- $venueName := $venueKey -}}
+{{- $venueFull := .venue_full | default "" -}}
+{{- if and (in $rankBadges "UTD24") $venueFull -}}
+  {{- $venueName = replaceRE "[,(].*$" "" $venueFull | strings.TrimSpace -}}
+{{- else if and (findRE `(?i)^IEEE Transactions\b|^IEEE Trans[.]` $venueFull) (not (hasPrefix $venueKey "IEEE ")) -}}
+  {{- $venueName = printf "IEEE %s" $venueKey -}}
+{{- end -}}
+{{- $venueLine := $venueName -}}
+{{- with .year -}}
+  {{- $venueLine = printf "%s %d" $venueName (int .) -}}
+{{- end -}}
+{{- $displayVenue := .venue -}}
+{{- if ne $venueName $venueKey -}}{{- $displayVenue = $venueLine -}}{{- end -}}
+{{- return (merge (dict "venue_key" $venueKey "venue_name" $venueName "display_venue_line" $venueLine "display_title" .title "display_venue" $displayVenue "display_venue_full" $venueFull "display_rank" (default "" .rank) "rank_badges" (uniq $rankBadges) "display_authors" $authors) $paper) -}}

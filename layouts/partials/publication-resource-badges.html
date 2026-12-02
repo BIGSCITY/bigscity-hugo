@@ -6,15 +6,24 @@
     {{- $badges = $badges | append (dict "url" . "label" $label "kind" "paper") -}}
   {{- end -}}
 {{- end -}}
+{{- $code := slice -}}
 {{- range .code -}}
   {{- if findRE "^https?://" . -}}
-    {{- $badges = $badges | append (dict "url" . "label" (i18n "ui_069") "kind" "code") -}}
+    {{- $code = $code | append . -}}
   {{- end -}}
+{{- end -}}
+{{- range first 1 $code -}}
+  {{- $badges = $badges | append (dict "url" . "label" (i18n "publicationCode") "kind" "code") -}}
 {{- end -}}
 {{- range .posts -}}
   {{- if findRE "^https?://" . -}}
     {{- $badges = $badges | append (dict "url" . "label" (i18n "ui_070") "kind" "article") -}}
     {{- break -}}
+  {{- end -}}
+{{- end -}}
+{{- if gt (len $code) 1 -}}
+  {{- range after 1 $code -}}
+    {{- $badges = $badges | append (dict "url" . "label" (i18n "ui_069") "kind" "code") -}}
   {{- end -}}
 {{- end -}}
 {{- return $badges -}}

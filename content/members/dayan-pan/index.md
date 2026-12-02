@@ -1,6 +1,7 @@
 {
   "roster_order": 15,
-  "title": "Dayan Pan",
+  "title": "潘达岩",
+  "name_en": "Dayan Pan",
   "member_id": "dayan-pan",
   "role": "成员",
   "group": "members",

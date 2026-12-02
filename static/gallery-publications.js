@@ -5,9 +5,9 @@
  const root=document.querySelector('.publication-app');if(!root)return;
  const papers=JSON.parse(document.querySelector('#publication-data').textContent);
  const results=root.querySelector('.publication-results');
+ const rows=new Map([...results.children].map(row=>[row.id,row]));
  const viewSwitch=root.querySelector('.view-switch');
  const topicFilters=root.querySelector('.primary-filters');
- const subtopics=root.querySelector('.chosen-secondaries');
  const rankFilters=root.querySelector('.publication-rank-filter');
  const rankButtons=[...rankFilters.querySelectorAll('[data-rank]')];
  const memberNames=new Map();
@@ -15,11 +15,13 @@
   for(const a of p.author_entries||[])if(a.member_id&&!memberNames.has(a.member_id))memberNames.set(a.member_id,(p.display_authors||[]).find(b=>b.member_id===a.member_id)?.label?.replace(/[*†]+$/,'')||a.name);
  }
  const labelConfig=JSON.parse(document.querySelector('#publication-labels').textContent);
- const categoryRows=labelConfig.rows.map(row=>({...row,title:t(row.title,row.title_en),labels:t(row.labels,row.labels_en)}));
- const primaryLabels=new Map(categoryRows.flatMap(row=>Object.entries(row.labels)));
- const primaryLabel=key=>primaryLabels.get(key)||key;
- const secondaryLabels=labels=>[...new Set(labels.flatMap(label=>label.split(/[;；]/)).map(label=>label.trim()).filter(Boolean).map(label=>Object.hasOwn(labelConfig.secondary,label)?labelConfig.secondary[label]:label))];
- const years=[...new Set(papers.map(p=>p.year).filter(Boolean))].sort((a,b)=>b-a).map(String);
+ const categories=labelConfig.categories;
+ const categoryOrder=new Map(categories.map(({id},index)=>[id,index]));
+ const firstIndividualYear=2017;
+ const earlierYears=`before-${firstIndividualYear}`;
+ const yearBucket=year=>!year?'unknown':year<firstIndividualYear?earlierYears:String(year);
+ const numericYears=[...new Set(papers.map(p=>p.year).filter(Boolean))].sort((a,b)=>b-a);
+ const years=[...new Set(numericYears.map(yearBucket))];
  if(papers.some(p=>!p.year))years.push('unknown');
  const rankOptions=rankButtons.map(button=>button.dataset.rank);
  const views=['year','category','ranking'];
@@ -30,10 +32,12 @@
   const params=new URLSearchParams(location.search);
   state=defaults();
   const view=params.get('view');
-  const category=params.get('category');
-  const year=params.get('year');
+  const categoryParam=params.get('category');
+  const category=Object.hasOwn(labelConfig.aliases,categoryParam)?labelConfig.aliases[categoryParam]:categoryParam;
+  const yearParam=params.get('year');
+  const year=/^\d{4}$/.test(yearParam)?yearBucket(Number(yearParam)):yearParam;
   const rank=params.get('rank');
-  if(primaryLabels.has(category)||category==='uncategorized')state.category=category;
+  if(categoryOrder.has(category))state.category=category;
   if(years.includes(year))state.year=year;
   if(rankOptions.includes(rank))state.rank=rank;
   if(views.includes(view))state.view=view;
@@ -50,36 +54,15 @@
   for(const key of ['author','member'])if(state[key])url.searchParams.set(key,state[key]);
   history.replaceState(null,'',url);
  }
- const groups=p=>p.groups.length?p.groups:[{primary:'uncategorized',secondary:[]}];
  const sorted=ps=>[...ps].sort((a,b)=>(b.year||0)-(a.year||0)||(a.source_row??Number.MAX_SAFE_INTEGER)-(b.source_row??Number.MAX_SAFE_INTEGER));
- const primaryMatch=(p,c)=>c==='all'||groups(p).some(g=>g.primary===c);
+ const primaryMatch=(p,c)=>c==='all'||p.topics.categories.includes(c);
  const authorKey=value=>String(value||'').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
  const personMatch=p=>(!state.member||(p.member_ids||[]).includes(state.member))&&(!state.author||(p.author_entries||[]).some(a=>[a.name,...(a.aliases||[])].some(name=>authorKey(name)===authorKey(state.author))));
- function authorMarkup(p){
-  return (p.display_authors||[]).map(a=>{
-   const roleClass=a.role_label?` author-role author-role-${esc(a.role)}`:'';
-   const hint=a.role_label|| (a.url.includes('/members/')?t('成员介绍','Member profile'):t('相关论文','Related papers'));
-   return `<a class="publication-author${a.member_id?' linked-member':''}${roleClass}" href="${esc(a.url)}" title="${esc(hint)}"${a.role_label?` aria-label="${esc(a.label)} · ${esc(a.role_label)}"`:''}>${esc(a.label)}</a>`;
-  }).join('<span class="author-comma">, </span>')||esc(p.authors);
- }
-
- const yearOf=p=>String(p.year||'unknown');
- const yearLabel=key=>key==='unknown'?t('年份待补','Year unavailable'):key;
- const topicCounts=pool=>{
-  const counts=new Map();
-  for(const paper of pool){
-   for(const key of new Set(groups(paper).map(group=>group.primary))){
-    counts.set(key,(counts.get(key)||0)+1);
-   }
-  }
-  return counts;
+ const yearLabel=key=>{
+  if(key===earlierYears)return t(`${firstIndividualYear} 年以前`,`Before ${firstIndividualYear}`);
+  return key==='unknown'?t('年份待补','Year unavailable'):key;
  };
- const cityTopic=key=>key==='AI for Urban Management'||key.startsWith('Urban Data-');
- const topicOrder=counts=>(a,b)=>
-  (a==='uncategorized')-(b==='uncategorized')||
-  cityTopic(b)-cityTopic(a)||
-  (counts.get(b)||0)-(counts.get(a)||0)||(a>b)-(a<b);
- function renderFilters(pool,counts){
+ function renderFilters(){
   const focused=topicFilters.contains(document.activeElement)?document.activeElement.dataset:null;
   const view=state.view;
   for(const button of viewSwitch.querySelectorAll('button')){
@@ -89,6 +72,7 @@
   rankFilters.hidden=view!=='ranking';
   for(const button of rankButtons)button.setAttribute('aria-pressed',button.dataset.rank===state.rank);
   topicFilters.classList.toggle('is-year',view==='year');
+  topicFilters.classList.toggle('is-category',view==='category');
   if(view!=='ranking'){
    const type=view==='year'?'year':'category';
    topicFilters.setAttribute('aria-label',type==='year'?t('按年份筛选论文','Filter papers by year'):t('按主题筛选论文','Filter papers by category'));
@@ -97,43 +81,15 @@
    if(view==='year'){
     topicFilters.innerHTML=all+years.map(year=>button(year,yearLabel(year))).join('');
    }else{
-    topicFilters.innerHTML=`<div class="publication-filter-options">${all}</div>`
-     +categoryRows.map(row=>{
-      const keys=Object.keys(row.labels).filter(key=>counts.has(key)).sort(topicOrder(counts));
-      if(!keys.length)return '';
-      return `<div class="publication-filter-row" role="group" aria-label="${esc(row.title)}"><span class="publication-filter-name" aria-hidden="true">${esc(row.title)}</span><div class="publication-filter-options">${keys.map(key=>button(key,primaryLabel(key))).join('')}</div></div>`;
-     }).join('');
+    topicFilters.innerHTML=all+categories.map(({id,zh,en})=>button(id,t(zh,en))).join('');
    }
    if(focused){
     [...topicFilters.querySelectorAll('button')].find(el=>el.dataset[type]===focused[type])?.focus({preventScroll:true});
    }
   }
-  const labels=view==='category'&&state.category!=='all'?secondaryLabels(pool.flatMap(p=>
-   groups(p).filter(group=>group.primary===state.category).flatMap(group=>group.secondary)
-  )):[];
-  subtopics.hidden=labels.length===0;
-  subtopics.innerHTML=labels.map(label=>`<span>${esc(label)}</span>`).join('');
  }
  function clearPaperAnchor(){
   if(location.hash)history.replaceState(null,'',location.pathname+location.search);
- }
- function topicBadges(p){
-  return p.groups.map(group=>
-   `<span class="taxonomy-pair"><span class="paper-chip chip-primary">${esc(primaryLabel(group.primary))}</span>${secondaryLabels(group.secondary).map(label=>`<span class="paper-chip chip-secondary">${esc(label)}</span>`).join('')}</span>`
-  ).join('');
- }
- const rankBadges=p=>(p.rank_badges||[]).map(rank=>`<span class="paper-chip chip-rank">${esc(rank)}</span>`).join('');
- function row(p){
-  const id=esc(p.id);
-  const resources=p.resource_badges.map(({label,url,kind})=>
-   `<a class="paper-chip chip-resource chip-resource-${esc(kind)}" href="${esc(url)}" target="_blank" rel="noopener">${esc(label)}</a>`
-  ).join('');
-  return `<article class="publication-row" id="${id}">
-   <h3>${esc(p.display_title)}</h3>
-   <p class="authors">${authorMarkup(p)}</p>
-   <div class="paper-highlights">${resources}${topicBadges(p)}${rankBadges(p)}</div>
-   <p class="publication-venue-line" title="${esc(p.display_venue_full)}">${esc(p.display_venue_line)}</p>
-  </article>`;
  }
  function render(update=true){
   const context=root.querySelector('.author-context');
@@ -141,21 +97,19 @@
   const authorName=state.member?(memberNames.get(state.member)||state.member):state.author;
   context.querySelector('span').textContent=t(`${authorName} 的论文`,`Publications by ${authorName}`);
   const pool=papers.filter(personMatch);
-  const counts=topicCounts(pool);
-  renderFilters(pool,counts);
+  renderFilters();
   const selected=sorted(pool.filter(p=>{
-   if(state.view==='year')return state.year==='all'||yearOf(p)===state.year;
+   if(state.view==='year')return state.year==='all'||yearBucket(p.year)===state.year;
    if(state.view==='category')return primaryMatch(p,state.category);
+   if(state.rank==='all')return true;
+   if(state.rank.startsWith('venue:'))return p.ranked_venue===state.rank.slice(6);
    return p.rank_badges.includes(state.rank)||p.ccf_b_conference===state.rank;
   }));
   if(state.view==='category'&&state.category==='all'){
-   const compareTopics=topicOrder(counts);
-   const firstTopics=new Map(selected.map(paper=>[
-    paper.id,groups(paper).map(group=>group.primary).sort(compareTopics)[0]
-   ]));
-   selected.sort((a,b)=>compareTopics(firstTopics.get(a.id),firstTopics.get(b.id)));
+   const firstTopic=paper=>Math.min(...paper.topics.categories.map(id=>categoryOrder.get(id)));
+   selected.sort((a,b)=>firstTopic(a)-firstTopic(b));
   }
-  results.innerHTML=selected.map(row).join('');
+  results.replaceChildren(...selected.map(p=>rows.get(p.id)));
   root.querySelector('.publication-empty').hidden=selected.length>0;
   if(update)writeState();
  }

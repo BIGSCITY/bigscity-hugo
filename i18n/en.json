@@ -686,5 +686,11 @@
   },
   "publicationAuthorRole_both": {
     "other": "Equal & corresponding"
+  },
+  "publicationCode": {
+    "other": "Code"
+  },
+  "publicationAll": {
+    "other": "All"
   }
 }

@@ -3,7 +3,8 @@
 <div class="starfield-region"><div class="starfield-space" aria-hidden="true"><canvas id="stars" aria-hidden="true"></canvas><div class="field-shade"></div></div><div class="starfield-content">
 <section class="starfield-hero spotlight-surface" aria-label="{{ i18n "ui_014" }}">
   <section class="hero-copy" aria-labelledby="hero-title">
-    <h1 id="hero-title">{{ .Title }} <span class="hero-brand">({{ site.Params.labBrand }})</span></h1>
+    <h1 id="hero-title">{{ site.Params.labDisplayName }}</h1>
+    <p class="hero-lab-name">{{ .Title }}</p>
     <p class="intro">{{ .Params.intro }}</p>
   </section>
   <div class="hero-footer">

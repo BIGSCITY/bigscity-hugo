@@ -1,6 +1,7 @@
 {
   "roster_order": 12,
-  "title": "Kai Feng",
+  "title": "冯恺",
+  "name_en": "Kai Feng",
   "member_id": "kai-feng",
   "role": "成员",
   "group": "members",

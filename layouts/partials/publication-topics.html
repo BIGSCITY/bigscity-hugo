@@ -1,0 +1,33 @@
+{{- $config := hugo.Data.publication_labels -}}
+{{- $language := site.Language.Lang -}}
+{{- $override := index $config.overrides .id -}}
+{{- $categories := slice -}}
+{{- $secondary := slice -}}
+{{- range .groups -}}
+  {{- $category := index $config.aliases .primary | default "other" -}}
+  {{- if and (eq .primary "AI Foundational Technology") (in .secondary "联邦学习") -}}
+    {{- $category = "other" -}}
+  {{- end -}}
+  {{- $categories = $categories | append $category -}}
+  {{- with index $config.secondary_groups .primary -}}
+    {{- $secondary = $secondary | append (index . $language) -}}
+  {{- end -}}
+  {{- range .secondary -}}
+    {{- range split (replace . "；" ";") ";" -}}
+      {{- $key := strings.TrimSpace . -}}
+      {{- $label := index $config.secondary $key | default $key -}}
+      {{- if eq $language "en" -}}
+        {{- $label = index $config.secondary_en $label | default $label -}}
+      {{- end -}}
+      {{- with $label -}}{{- $secondary = $secondary | append . -}}{{- end -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}
+{{- with $override -}}
+  {{- $categories = slice .category -}}
+  {{- with .secondary_group -}}
+    {{- $secondary = $secondary | append (index (index $config.secondary_groups .) $language) -}}
+  {{- end -}}
+{{- end -}}
+{{- if not $categories -}}{{- $categories = slice "other" -}}{{- end -}}
+{{- return (dict "categories" (uniq $categories) "secondary" (uniq $secondary)) -}}

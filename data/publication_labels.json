@@ -1,56 +1,93 @@
 {
-  "rows": [
+  "categories": [
     {
-      "title": "AI+",
-      "labels": {
-        "AI for Health Management": "AI + 健康",
-        "AI for Finance": "AI + 金融",
-        "AI for Urban Management": "AI + 城市",
-        "AI for Operational Research": "AI + 运筹",
-        "AI for Education": "AI + 教育"
-      },
-      "title_en": "AI+",
-      "labels_en": {
-        "AI for Health Management": "AI + Health",
-        "AI for Finance": "AI + Finance",
-        "AI for Urban Management": "AI + Cities",
-        "AI for Operational Research": "AI + Optimization",
-        "AI for Education": "AI + Education"
-      }
+      "id": "urban-computing",
+      "zh": "城市计算",
+      "en": "Urban Computing"
     },
     {
-      "title": "时空",
-      "labels": {
-        "Urban Data-Traffic Prediction": "交通预测",
-        "Urban Data-Trajectory": "轨迹分析",
-        "Urban Data-Representation Learning": "表征学习"
-      },
-      "title_en": "Spatiotemporal",
-      "labels_en": {
-        "Urban Data-Traffic Prediction": "Traffic Forecasting",
-        "Urban Data-Trajectory": "Trajectory Analysis",
-        "Urban Data-Representation Learning": "Representation Learning"
-      }
+      "id": "spatial-temporal-data",
+      "zh": "时空数据挖掘",
+      "en": "Spatial Temporal Data"
     },
     {
-      "title": "基础方法",
-      "labels": {
-        "人工智能理论": "人工智能理论",
-        "AI Foundational Technology": "人工智能基础技术",
-        "Time Series": "时间序列",
-        "Survey & Tutorials": "综述与教程",
-        "AI for 异常检测": "异常检测"
-      },
-      "title_en": "Foundations",
-      "labels_en": {
-        "人工智能理论": "AI Theory",
-        "AI Foundational Technology": "AI Foundations",
-        "Time Series": "Time Series",
-        "Survey & Tutorials": "Surveys and Tutorials",
-        "AI for 异常检测": "Anomaly Detection"
-      }
+      "id": "operations-research",
+      "zh": "人工智能与运筹优化",
+      "en": "AI for Operations Research"
+    },
+    {
+      "id": "e-health",
+      "zh": "数字健康",
+      "en": "E-health"
+    },
+    {
+      "id": "quantitative-finance",
+      "zh": "量化金融",
+      "en": "Quantitative Finance"
+    },
+    {
+      "id": "large-language-models",
+      "zh": "大语言模型",
+      "en": "Large Language Models"
+    },
+    {
+      "id": "deep-learning-theory",
+      "zh": "深度学习理论",
+      "en": "Deep Learning Theory"
+    },
+    {
+      "id": "surveys",
+      "zh": "综述",
+      "en": "Surveys"
+    },
+    {
+      "id": "other",
+      "zh": "其他",
+      "en": "Other"
     }
   ],
+  "aliases": {
+    "AI for Urban Management": "urban-computing",
+    "Urban Data-Traffic Prediction": "spatial-temporal-data",
+    "Urban Data-Representation Learning": "spatial-temporal-data",
+    "Urban Data-Trajectory": "spatial-temporal-data",
+    "Time Series": "spatial-temporal-data",
+    "AI for Operational Research": "operations-research",
+    "AI for Health Management": "e-health",
+    "AI for Finance": "quantitative-finance",
+    "AI Foundational Technology": "large-language-models",
+    "人工智能理论": "deep-learning-theory",
+    "Survey & Tutorials": "surveys",
+    "AI for Education": "other",
+    "AI for 异常检测": "other",
+    "uncategorized": "other"
+  },
+  "secondary_groups": {
+    "Urban Data-Traffic Prediction": {
+      "zh": "交通预测",
+      "en": "Traffic Forecasting"
+    },
+    "Urban Data-Representation Learning": {
+      "zh": "表征学习",
+      "en": "Representation Learning"
+    },
+    "Urban Data-Trajectory": {
+      "zh": "轨迹分析",
+      "en": "Trajectory Analysis"
+    },
+    "Time Series": {
+      "zh": "时间序列",
+      "en": "Time Series"
+    },
+    "AI for Education": {
+      "zh": "智慧教育",
+      "en": "Education"
+    },
+    "AI for 异常检测": {
+      "zh": "异常检测",
+      "en": "Anomaly Detection"
+    }
+  },
   "secondary": {
     "AI Diagnosis": "人工智能辅助诊断",
     "COVID-19": "新冠疫情",
@@ -77,5 +114,28 @@
     "POI表征": "兴趣点表征",
     "AI Tutorials": "人工智能教程",
     "Medical AI": "医疗人工智能"
+  },
+  "overrides": {
+    "paper-db-7231b6cd73bc": {
+      "category": "e-health"
+    },
+    "paper-db-a98d0da68466": {
+      "category": "e-health"
+    },
+    "paper-db-db184485a4f6": {
+      "category": "large-language-models"
+    },
+    "paper-db-fa13e7ec3a32": {
+      "category": "e-health"
+    },
+    "paper-db-6f222fb8efa6": {
+      "category": "spatial-temporal-data",
+      "secondary_group": "Urban Data-Traffic Prediction"
+    }
+  },
+  "secondary_en": {
+    "交通预测": "Traffic Forecasting",
+    "智慧教育": "Education",
+    "联邦学习": "Federated Learning"
   }
 }

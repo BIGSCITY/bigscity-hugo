@@ -7,6 +7,7 @@ buildFuture = false
 
 [params]
 labBrand = "BIGSCITY"
+labDisplayName = "BIGSCity Lab"
 
 [markup.goldmark.renderer]
 unsafe = false
@@ -31,6 +32,8 @@ target = 'content/members'
 files = [
   '_index*.md',
   'jingyuan-wang/**',
+  'dayan-pan/**',
+  'kai-feng/**',
   'jiawei-cheng/**',
   'wentao-zhang/**',
   'yilong-zhou/**',
