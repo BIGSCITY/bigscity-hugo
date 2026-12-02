@@ -7,7 +7,7 @@ buildFuture = false
 
 [params]
 labBrand = "BIGSCITY"
-labDisplayName = "BIGSCity Lab"
+labDisplayName = "BIGSCity"
 
 [markup.goldmark.renderer]
 unsafe = false

@@ -36,7 +36,12 @@
   const category=Object.hasOwn(labelConfig.aliases,categoryParam)?labelConfig.aliases[categoryParam]:categoryParam;
   const yearParam=params.get('year');
   const year=/^\d{4}$/.test(yearParam)?yearBucket(Number(yearParam)):yearParam;
-  const rank=params.get('rank');
+  const rankParam=params.get('rank');
+  let rank=rankParam;
+  if(!rankOptions.includes(rankParam)){
+   if(['venue:MS','venue:JF'].includes(rankParam))rank='UTD24';
+   else if(rankParam?.startsWith('venue:')||['CIKM','EMNLP','ICDM'].includes(rankParam))rank='other';
+  }
   if(categoryOrder.has(category))state.category=category;
   if(years.includes(year))state.year=year;
   if(rankOptions.includes(rank))state.rank=rank;
@@ -57,7 +62,7 @@
  const sorted=ps=>[...ps].sort((a,b)=>(b.year||0)-(a.year||0)||(a.source_row??Number.MAX_SAFE_INTEGER)-(b.source_row??Number.MAX_SAFE_INTEGER));
  const primaryMatch=(p,c)=>c==='all'||p.topics.categories.includes(c);
  const authorKey=value=>String(value||'').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu,'');
- const personMatch=p=>(!state.member||(p.member_ids||[]).includes(state.member))&&(!state.author||(p.author_entries||[]).some(a=>[a.name,...(a.aliases||[])].some(name=>authorKey(name)===authorKey(state.author))));
+ const personMatch=p=>(!state.member||(p.member_ids||[]).includes(state.member))&&(!state.author||(p.author_entries||[]).some(a=>[a.name,a.name_en,...(a.aliases||[])].filter(Boolean).some(name=>authorKey(name)===authorKey(state.author))));
  const yearLabel=key=>{
   if(key===earlierYears)return t(`${firstIndividualYear} 年以前`,`Before ${firstIndividualYear}`);
   return key==='unknown'?t('年份待补','Year unavailable'):key;
@@ -102,8 +107,8 @@
    if(state.view==='year')return state.year==='all'||yearBucket(p.year)===state.year;
    if(state.view==='category')return primaryMatch(p,state.category);
    if(state.rank==='all')return true;
-   if(state.rank.startsWith('venue:'))return p.ranked_venue===state.rank.slice(6);
-   return p.rank_badges.includes(state.rank)||p.ccf_b_conference===state.rank;
+   if(state.rank==='CCF-A'||state.rank==='UTD24')return p.rank_badges.includes(state.rank);
+   return p.venue_filter===state.rank;
   }));
   if(state.view==='category'&&state.category==='all'){
    const firstTopic=paper=>Math.min(...paper.topics.categories.map(id=>categoryOrder.get(id)));

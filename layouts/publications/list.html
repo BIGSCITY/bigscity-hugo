@@ -1,7 +1,6 @@
 {{ define "main" }}
-{{ $ccfBConferences := slice "CIKM" "EMNLP" "ICDM" }}
+{{ $listedVenues := slice "TPAMI" "TKDE" "TMC" "TOIS" "KDD" "NeurIPS" "ICML" "ICLR" "AAAI" "ICDE" "VLDB" "UbiComp" }}
 {{ $papers := slice }}
-{{ $rankedVenues := dict }}
 {{ $memberIDs := slice }}
 {{ range where site.RegularPages "Section" "members" }}
   {{ $memberIDs = $memberIDs | append .Params.member_id }}
@@ -12,15 +11,14 @@
   {{ $categoryLabels = merge $categoryLabels (dict .id (index . $language)) }}
 {{ end }}
 {{ range partial "papers-for-language.html" . }}
-  {{ $venue := .venue_key }}
-  {{ $isCCFBConference := and (in $ccfBConferences $venue) (gt (len (findRE `(?i)\bCCF[[:space:]–-]*B\b` (default "" .rank))) 0) }}
-  {{ $rankedVenue := "" }}
-  {{ if .rank_badges }}
-    {{ $rankedVenue = $venue }}
-    {{ $rankedVenues = merge $rankedVenues (dict $venue .venue_name) }}
+  {{ $venueFilter := "other" }}
+  {{ if in .rank_badges "UTD24" }}
+    {{ $venueFilter = "UTD24" }}
+  {{ else if in $listedVenues .venue_key }}
+    {{ $venueFilter = print "venue:" .venue_key }}
   {{ end }}
   {{ $topics := partial "publication-topics.html" . }}
-  {{ $papers = $papers | append (merge . (dict "topics" $topics "resource_badges" (partial "publication-resource-badges.html" .links) "ranked_venue" $rankedVenue "ccf_b_conference" (cond $isCCFBConference $venue ""))) }}
+  {{ $papers = $papers | append (merge . (dict "topics" $topics "resource_badges" (partial "publication-resource-badges.html" .links) "venue_filter" $venueFilter)) }}
 {{ end }}
 <section class="publication-app wrap" aria-labelledby="publications-title">
 <header class="publication-heading">
@@ -36,12 +34,10 @@
     <button type="button" data-rank="all" aria-pressed="true">{{ i18n "publicationAll" }}</button>
     <button type="button" data-rank="CCF-A" aria-pressed="false">CCF-A</button>
     <button type="button" data-rank="UTD24" aria-pressed="false">UTD24</button>
-    {{ range $key, $label := $rankedVenues }}
-    <button type="button" data-rank="venue:{{ $key }}" aria-pressed="false">{{ $label }}</button>
+    {{ range $listedVenues }}
+    <button type="button" data-rank="venue:{{ . }}" aria-pressed="false">{{ . }}</button>
     {{ end }}
-    {{ range $ccfBConferences }}
-    <button type="button" data-rank="{{ . }}" aria-pressed="false">{{ . }}</button>
-    {{ end }}
+    <button type="button" data-rank="other" aria-pressed="false">{{ index $categoryLabels "other" }}</button>
   </div>
   <div class="primary-filters" role="group" aria-label="{{ i18n "ui_057" }}"></div>
   <div class="author-context" hidden><span></span><button type="button" data-author-clear aria-label="{{ i18n "ui_056" }}">×</button></div>

@@ -1,6 +1,6 @@
-<!doctype html><html lang="{{ site.Language.Locale }}" data-prefix="{{ strings.TrimSuffix "/" (urls.Parse site.BaseURL).Path }}" data-site-root="{{ (urls.Parse site.Home.Permalink).Path }}"><head>
+<!doctype html><html data-theme="light" lang="{{ site.Language.Locale }}" data-prefix="{{ strings.TrimSuffix "/" (urls.Parse site.BaseURL).Path }}" data-site-root="{{ (urls.Parse site.Home.Permalink).Path }}"><head>
 {{ partial "google-analytics.html" . }}
-<script src="/gallery-theme.js?v=apple2"></script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>{{ if not .IsHome }}{{ if eq .Section "members" }}{{ .Title }}{{ else }}{{ .Title }}{{ end }} · {{ end }}{{ site.Title }}</title><meta name="description" content="{{ i18n "ui_211" }}"><meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8"><meta name="theme-color" content="#F2F2F7"><script src="/gallery-theme.js?v=3"></script><meta name="viewport" content="width=device-width,initial-scale=1"><title>{{ if not .IsHome }}{{ if eq .Section "members" }}{{ .Title }}{{ else }}{{ .Title }}{{ end }} · {{ end }}{{ site.Title }}</title><meta name="description" content="{{ i18n "ui_211" }}"><meta name="robots" content="noindex,nofollow">
 <link rel="icon" href="/art/favicon.svg">
 <link rel="stylesheet" href="/css/design.css">
 <script defer src="/site.js"></script>
@@ -8,9 +8,9 @@
 <link rel="stylesheet" href="/css/experience.css">
 <script defer src="/experience.js?v=8"></script>
 {{ $papersCSS := "css/gallery-publications.css?v=12" }}
-{{ $papersJS := "gallery-publications.js?v=25" }}
+{{ $papersJS := "gallery-publications.js?v=27" }}
 {{ if .IsHome }}
-<link rel="stylesheet" href="/css/gallery-hero.css?v=6">
+<link rel="stylesheet" href="/css/gallery-hero.css?v=9">
 <script defer src="/gallery-hero.js?v=5"></script>
 {{ end }}
 {{ if eq .Section "publications" }}
@@ -20,15 +20,15 @@
 <link rel="stylesheet" href="/css/gallery-news.css?v=1">
 <link rel="stylesheet" href="/css/gallery-theme.css?v=3">
 <link rel="stylesheet" href="/aurora.css?v=2">
-<script defer src="/aurora.js?v=2"></script><meta name="theme-color" content="#000000">
+<script defer src="/aurora.js?v=2"></script>
 <link rel="stylesheet" href="/polish.css?v=1">
 <link rel="stylesheet" href="/materials.css?v=2">
 <link rel="stylesheet" href="/effects.css?v=1">
 <script defer src="/effects.js?v=1"></script>
-<link rel="stylesheet" href="/showcase.css?v=16">
+<link rel="stylesheet" href="/showcase.css?v=17">
 <link rel="stylesheet" href="/apple-theme.css?v=2">
 <link rel="stylesheet" href="{{ "css/mairl-proportions.css" | absURL }}">
-<link rel="stylesheet" href="{{ "css/bilingual-layout.css?v=6" | absURL }}">
+<link rel="stylesheet" href="{{ "css/bilingual-layout.css?v=11" | absURL }}">
 {{ range .AllTranslations }}<link rel="alternate" hreflang="{{ .Language.Locale }}" href="{{ .Permalink }}">{{ end }}
 </head><body class="gallery{{ if .IsHome }} home-page{{ end }}"><a class="skip-link" href="#main">{{ i18n "ui_001" }}</a>
 <header class="site-header"><a class="brand" href="{{ site.Home.RelPermalink }}" aria-label="{{ i18n "ui_002" }}">{{ site.Params.labBrand }}</a><button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="{{ i18n "ui_003" }}">{{ i18n "ui_004" }} <svg class="menu-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg><svg class="menu-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6"/></svg></button><nav class="main-nav" id="main-nav" aria-label="{{ i18n "ui_005" }}"><a href="{{ partial "local-url.html" "/projects/" }}"{{ if eq .Section "projects" }} aria-current="page"{{ end }}>{{ i18n "ui_006" }}</a><a href="{{ partial "local-url.html" "/publications/" }}"{{ if eq .Section "publications" }} aria-current="page"{{ end }}>{{ i18n "ui_007" }}</a><a href="{{ partial "local-url.html" "/members/" }}"{{ if eq .Section "members" }} aria-current="page"{{ end }}>{{ i18n "ui_008" }}</a></nav>

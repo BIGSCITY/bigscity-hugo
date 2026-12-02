@@ -164,7 +164,7 @@ html[data-theme=light] .gallery {
   --filter-selected-line: #444;
   --paper-tag-fill: #6c757d;
   --paper-tag-ink: #fff;
-  --publication-red-fill: linear-gradient(135deg, #b31b1b, #d63333);
+  --publication-red-fill: linear-gradient(135deg, #af3d48, #b94c55);
   --publication-red-ink: #fff;
   --publication-red-line: transparent;
   --publication-blue-fill: linear-gradient(135deg, #1258a5, #176dc9);
@@ -212,7 +212,7 @@ html[data-theme="light"] .gallery .publication-app {
 .gallery .publication-app .publication-rank-filter {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 6px;
 }
 
 .gallery .publication-app :is(.view-switch, .primary-filters, .publication-rank-filter)[hidden] {
@@ -231,6 +231,10 @@ html[data-theme="light"] .gallery .publication-app {
   font-weight: 500;
   line-height: 1.5;
   cursor: pointer;
+}
+
+.gallery .publication-app .publication-rank-filter button {
+  padding-inline: 10px;
 }
 
 .gallery .publication-app .view-switch button {
@@ -353,7 +357,7 @@ html[data-theme="light"] .gallery .publication-app {
   text-decoration: none;
 }
 
-.gallery .publication-app :is(.paper-highlights .chip-resource-paper, .publication-meta .paper-chip) {
+.gallery .publication-app .publication-meta .paper-chip {
   border: 1px solid var(--publication-red-line);
   background: var(--publication-red-fill);
   color: var(--publication-red-ink);

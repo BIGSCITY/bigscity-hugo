@@ -2837,7 +2837,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "name_en": "Jingyuan Wang"
       },
       {
         "name": "葛逸清",
@@ -2847,7 +2848,8 @@
         "member_name": null,
         "aliases": [
           "葛逸清"
-        ]
+        ],
+        "name_en": "Yiqing Ge"
       },
       {
         "name": "汤珂",
@@ -2857,7 +2859,8 @@
         "member_name": null,
         "aliases": [
           "汤珂"
-        ]
+        ],
+        "name_en": "Ke Tang"
       },
       {
         "name": "邓雅琳",
@@ -2871,7 +2874,8 @@
           "Deng Yalin",
           "Deng-Yalin",
           "邓雅琳"
-        ]
+        ],
+        "name_en": "Yalin Deng"
       }
     ],
     "id": "paper-db-4fd760b1431c",
@@ -2898,7 +2902,7 @@
     "source_row": 27,
     "aliases": [],
     "title_zh": "调整期货交易规则可以降低投资者杠杆吗？",
-    "title_en": "Can Changes to Futures Trading Rules Reduce Investor Leverage?",
+    "title_en": "Can Adjustments of Futures Trading Rules Reduce Investor’s Leverage?",
     "venue_zh": "《管理科学学报》",
     "venue_full_zh": "《管理科学学报》 · 2021",
     "venue_en": "Journal of Management Sciences in China",
@@ -6012,7 +6016,8 @@
         "member_name": null,
         "aliases": [
           "吴俊杰"
-        ]
+        ],
+        "name_en": "Junjie Wu"
       },
       {
         "name": "郑凌方",
@@ -6022,7 +6027,8 @@
         "member_name": null,
         "aliases": [
           "郑凌方"
-        ]
+        ],
+        "name_en": "Lingfang Zheng"
       },
       {
         "name": "杜文宇",
@@ -6032,7 +6038,8 @@
         "member_name": null,
         "aliases": [
           "杜文宇"
-        ]
+        ],
+        "name_en": "Wenyu Du"
       },
       {
         "name": "王静远",
@@ -6049,7 +6056,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "name_en": "Jingyuan Wang"
       }
     ],
     "id": "paper-db-8ada24bdbe02",
@@ -6076,7 +6084,7 @@
     "source_row": 57,
     "aliases": [],
     "title_zh": "从风险预测到风险溯源：大数据赋能城市安全管理的行动设计研究",
-    "title_en": "From Risk Prediction to Risk Tracing: An Action Design Study of Big Data for Urban Safety Management",
+    "title_en": "From Risk Predicting to Risk Tracing: An Action Design Research on Big Data-Enabled Urban Security Management",
     "venue_zh": "《管理世界》",
     "venue_full_zh": "《管理世界》 · 2020",
     "venue_en": "Management World",
@@ -6274,7 +6282,8 @@
         "member_name": null,
         "aliases": [
           "吴俊杰"
-        ]
+        ],
+        "name_en": "Junjie Wu"
       },
       {
         "name": "刘冠男",
@@ -6284,7 +6293,8 @@
         "member_name": null,
         "aliases": [
           "刘冠男"
-        ]
+        ],
+        "name_en": "Guannan Liu"
       },
       {
         "name": "王静远",
@@ -6301,7 +6311,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "name_en": "Jingyuan Wang"
       },
       {
         "name": "左源",
@@ -6311,7 +6322,8 @@
         "member_name": null,
         "aliases": [
           "左源"
-        ]
+        ],
+        "name_en": "Yuan Zuo"
       },
       {
         "name": "部慧",
@@ -6321,7 +6333,8 @@
         "member_name": null,
         "aliases": [
           "部慧"
-        ]
+        ],
+        "name_en": "Hui Bu"
       },
       {
         "name": "林浩",
@@ -6331,7 +6344,8 @@
         "member_name": null,
         "aliases": [
           "林浩"
-        ]
+        ],
+        "name_en": "Hao Lin"
       }
     ],
     "id": "paper-db-b665e67a3106",
@@ -6356,7 +6370,7 @@
     "source_row": 59,
     "aliases": [],
     "title_zh": "数据智能：趋势与挑战",
-    "title_en": "Data Intelligence: Trends and Challenges",
+    "title_en": "Data intelligence: Trends and challenges",
     "venue_zh": "《系统工程理论与实践》",
     "venue_full_zh": "《系统工程理论与实践》 · 2020",
     "venue_en": "Systems Engineering — Theory & Practice",
@@ -6621,7 +6635,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "name_en": "Jingyuan Wang"
       },
       {
         "name": "李超",
@@ -6631,7 +6646,8 @@
         "member_name": null,
         "aliases": [
           "李超"
-        ]
+        ],
+        "name_en": "Chao Li"
       },
       {
         "name": "熊璋",
@@ -6641,7 +6657,8 @@
         "member_name": null,
         "aliases": [
           "熊璋"
-        ]
+        ],
+        "name_en": "Zhang Xiong"
       },
       {
         "name": "单志广",
@@ -6651,14 +6668,15 @@
         "member_name": null,
         "aliases": [
           "单志广"
-        ]
+        ],
+        "name_en": "Zhiguang Shan"
       }
     ],
     "id": "paper-db-85b308802431",
     "title": "以数据为中心的智慧城市研究综述",
     "authors": "王静远, 李超, 熊璋, and 单志广",
     "venue": "《计算机研究与发展》14",
-    "venue_full": "《计算机研究与发展》, 51(2):1–21，2014.",
+    "venue_full": "《计算机研究与发展》, 51(2):239–259，2014.",
     "year": 2014,
     "rank": "（计算机科学中文顶刊，CCF中文A类期刊）",
     "groups": [
@@ -6684,11 +6702,11 @@
     "source_row": 62,
     "aliases": [],
     "title_zh": "以数据为中心的智慧城市研究综述",
-    "title_en": "A Data-Centric Survey of Smart Cities",
+    "title_en": "Survey of Data-Centric Smart City",
     "venue_zh": "《计算机研究与发展》",
     "venue_full_zh": "《计算机研究与发展》 · 2014",
     "venue_en": "Journal of Computer Research and Development",
-    "venue_full_en": "Journal of Computer Research and Development, 51(2):1–21，2014.",
+    "venue_full_en": "Journal of Computer Research and Development, 51(2):239–259，2014.",
     "rank_en": "(Leading Chinese-language computer science journal, CCF Category A Chinese-language journal)"
   },
   {
@@ -8114,91 +8132,6 @@
     "venue_en": "UbiComp18",
     "venue_full_en": "In Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies (Ubicomp 2018), pages 112:1–112:24, Singapore, 2018.",
     "rank_en": "(CCF Category A)\n(Top-ranked ubiquitous computing conference, ACM flagship ubiquitous computing conference)"
-  },
-  {
-    "member_ids": [
-      "yu-mu",
-      "kai-feng",
-      "jingyuan-wang"
-    ],
-    "author_entries": [
-      {
-        "name": "Yu Mu",
-        "label": "Yu Mu",
-        "url": "/members/yu-mu/",
-        "member_id": "yu-mu",
-        "member_name": "Yu Mu",
-        "aliases": [
-          "Yu Mu",
-          "Yu-Mu",
-          "Mu Yu",
-          "Mu-Yu"
-        ]
-      },
-      {
-        "name": "Kai Feng",
-        "label": "Kai Feng",
-        "url": "/members/kai-feng/",
-        "member_id": "kai-feng",
-        "member_name": "Kai Feng",
-        "aliases": [
-          "Kai Feng",
-          "Kai-Feng",
-          "Feng Kai",
-          "Feng-Kai"
-        ]
-      },
-      {
-        "name": "Ying Yang",
-        "label": "Ying Yang",
-        "url": "/publications/?author=Ying%20Yang",
-        "member_id": null,
-        "member_name": null,
-        "aliases": [
-          "Ying Yang"
-        ]
-      },
-      {
-        "name": "Jingyuan Wang",
-        "label": "Jingyuan Wang",
-        "url": "/members/jingyuan-wang/",
-        "member_id": "jingyuan-wang",
-        "member_name": "王静远",
-        "aliases": [
-          "王静远",
-          "Jingyuan Wang",
-          "Jingyuan-Wang",
-          "Wang Jingyuan",
-          "Wang-Jingyuan",
-          "王静远老师",
-          "王静远教授",
-          "J. Wang"
-        ]
-      }
-    ],
-    "id": "paper-db-fa13e7ec3a32",
-    "title": "Applying deep learning for adverse pregnancy outcome detection with pre-pregnancy health data",
-    "authors": "Yu Mu, Kai Feng, Ying Yang, and Jingyuan Wang",
-    "venue": "DMKD18",
-    "venue_full": "In Proceedings of the 2018 International Conference on Data Mining and Knowledge Discovery (DMKD 2018), volume 189, pages 1–6, Beijing, China, 2018.",
-    "year": 2018,
-    "rank": "（该论文获得DMKD2018的最佳学生论文奖，申请人为论文指导教师）",
-    "groups": [],
-    "tags_raw": "",
-    "links": {
-      "pdf": [],
-      "code": [],
-      "posts": []
-    },
-    "source_row": 77,
-    "aliases": [],
-    "title_zh": "利用孕前健康数据和深度学习筛查不良妊娠结局",
-    "title_en": "Applying deep learning for adverse pregnancy outcome detection with pre-pregnancy health data",
-    "venue_zh": "数据挖掘与知识发现大会",
-    "venue_full_zh": "数据挖掘与知识发现大会 · 2018",
-    "venue_en": "DMKD18",
-    "venue_full_en": "In Proceedings of the 2018 International Conference on Data Mining and Knowledge Discovery (DMKD 2018), volume 189, pages 1–6, Beijing, China, 2018.",
-    "rank_en": "(Best Student Paper Award at DMKD 2018. The applicant supervised the paper.)"
   },
   {
     "member_ids": [

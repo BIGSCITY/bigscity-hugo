@@ -1,9 +1,11 @@
 {{- $paper := . -}}
 {{- $rankBadges := slice -}}
-{{- range findRE `(?i)\b(?:CCF[[:space:]–-]*(?:中文[[:space:]]*)?A|UTD[[:space:]–-]*24)\b` (default "" .rank) -}}
-  {{- $badge := replaceRE `(?i)^CCF[[:space:]–-]*(?:中文[[:space:]]*)?A$` "CCF-A" (upper .) -}}
+{{- range findRE `(?i)\b(?:CCF[[:space:]–-]*A|UTD[[:space:]–-]*24)\b` (default "" .rank) -}}
+  {{- $badge := replaceRE `(?i)^CCF[[:space:]–-]*A$` "CCF-A" (upper .) -}}
   {{- $badge = replaceRE `^UTD[[:space:]–-]*24$` "UTD24" $badge -}}
-  {{- $rankBadges = $rankBadges | append $badge -}}
+  {{- if not (and (eq $badge "CCF-A") (hasPrefix $paper.venue "《")) -}}
+    {{- $rankBadges = $rankBadges | append $badge -}}
+  {{- end -}}
 {{- end -}}
 {{- $authors := slice -}}
 {{- range .author_entries -}}
@@ -18,6 +20,7 @@
     {{- $roleLabel = i18n (print "publicationAuthorRole_" .) -}}
   {{- end -}}
   {{- if $roleLabel -}}{{- $name = .name | default $name -}}{{- end -}}
+  {{- $name = .name_en | default $name -}}
   {{- $authors = $authors | append (merge . (dict "label" $name "url" (partial "local-url.html" $url) "role_label" $roleLabel)) -}}
 {{- end -}}
 {{- $venueKey := .venue | default "" -}}
@@ -28,13 +31,28 @@
 {{- $venueFull := .venue_full | default "" -}}
 {{- if and (in $rankBadges "UTD24") $venueFull -}}
   {{- $venueName = replaceRE "[,(].*$" "" $venueFull | strings.TrimSpace -}}
-{{- else if and (findRE `(?i)^IEEE Transactions\b|^IEEE Trans[.]` $venueFull) (not (hasPrefix $venueKey "IEEE ")) -}}
-  {{- $venueName = printf "IEEE %s" $venueKey -}}
+  {{- $venueName = strings.TrimPrefix "The " $venueName -}}
 {{- end -}}
+{{- $chineseJournalAbbreviations := dict
+  "《管理科学学报》" "JMSC"
+  "《管理世界》" "MW"
+  "《系统工程理论与实践》" "SETP"
+  "《计算机研究与发展》" "JCRD"
+-}}
+{{- with index $chineseJournalAbbreviations $venueKey -}}
+  {{- $venueName = . -}}
+  {{- if eq site.Language.Lang "en" -}}
+    {{- $venueFull = $paper.venue_full_en | default $venueFull -}}
+  {{- end -}}
+{{- end -}}
+{{- if and (eq $venueKey "ACL") (hasPrefix $venueFull "Findings") -}}
+  {{- $venueName = "ACL Findings" -}}
+{{- end -}}
+{{- $displayTitle := .title_en | default .title -}}
 {{- $venueLine := $venueName -}}
 {{- with .year -}}
   {{- $venueLine = printf "%s %d" $venueName (int .) -}}
 {{- end -}}
 {{- $displayVenue := .venue -}}
 {{- if ne $venueName $venueKey -}}{{- $displayVenue = $venueLine -}}{{- end -}}
-{{- return (merge (dict "venue_key" $venueKey "venue_name" $venueName "display_venue_line" $venueLine "display_title" .title "display_venue" $displayVenue "display_venue_full" $venueFull "display_rank" (default "" .rank) "rank_badges" (uniq $rankBadges) "display_authors" $authors) $paper) -}}
+{{- return (merge (dict "venue_key" $venueKey "venue_name" $venueName "display_venue_line" $venueLine "display_title" $displayTitle "display_venue" $displayVenue "display_venue_full" $venueFull "display_rank" (default "" .rank) "rank_badges" (uniq $rankBadges) "display_authors" $authors) $paper) -}}

@@ -31,9 +31,9 @@
       "en": "Large Language Models"
     },
     {
-      "id": "deep-learning-theory",
-      "zh": "深度学习理论",
-      "en": "Deep Learning Theory"
+      "id": "machine-learning-theory",
+      "zh": "机器学习理论",
+      "en": "Machine Learning Theory"
     },
     {
       "id": "surveys",
@@ -56,11 +56,12 @@
     "AI for Health Management": "e-health",
     "AI for Finance": "quantitative-finance",
     "AI Foundational Technology": "large-language-models",
-    "人工智能理论": "deep-learning-theory",
+    "人工智能理论": "machine-learning-theory",
     "Survey & Tutorials": "surveys",
     "AI for Education": "other",
     "AI for 异常检测": "other",
-    "uncategorized": "other"
+    "uncategorized": "other",
+    "deep-learning-theory": "machine-learning-theory"
   },
   "secondary_groups": {
     "Urban Data-Traffic Prediction": {
@@ -124,9 +125,6 @@
     },
     "paper-db-db184485a4f6": {
       "category": "large-language-models"
-    },
-    "paper-db-fa13e7ec3a32": {
-      "category": "e-health"
     },
     "paper-db-6f222fb8efa6": {
       "category": "spatial-temporal-data",
