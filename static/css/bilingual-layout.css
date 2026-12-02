@@ -31,7 +31,7 @@
 }
 
 .gallery .starfield-hero h1 {
-  max-inline-size: min(100%, 22ch);
+  max-inline-size: min(100%, 1080px);
   overflow-wrap: anywhere;
   margin-block-end: clamp(18px, 3.5svh, 34px);
 }
@@ -77,6 +77,11 @@ html[lang="en"] .gallery .hero-directions {
 }
 
 @media (max-width: 370px) {
+  .gallery .site-header .brand {
+    font-size: 21px;
+    letter-spacing: -.04em;
+  }
+
   .gallery .site-header {
     gap: 6px;
     padding-inline: 4%;
@@ -91,4 +96,23 @@ html[lang="en"] .gallery .hero-directions {
   .gallery .site-header [data-theme-label] {
     display: none;
   }
+}
+
+.gallery .starfield-hero h1 .hero-brand {
+  display: inline-block;
+  white-space: nowrap;
+}
+
+.gallery .project-summary {
+  max-inline-size: 70ch;
+  margin-block: clamp(24px, 4vw, 48px) 0;
+}
+
+.gallery .project-summary p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.gallery .project-summary + .project-related {
+  margin-top: clamp(28px, 5vw, 60px);
 }

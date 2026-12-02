@@ -30,20 +30,4 @@
   "draft": false
 }
 
-## Overview
-
-We study enterprise knowledge, business processes, and operational data to understand how AI can support analysis and management decisions.
-
-## Research questions
-
-### Enterprise knowledge
-
-How can we organize enterprise documents, concepts, and rules so they can be found, verified, and reused?
-
-### Business processes
-
-How can process records reveal bottlenecks and anomalies, and how can we verify that the model’s explanations match real operations?
-
-### Operational decisions
-
-How can model-based analysis compare management options and assess their risks and outcomes using verifiable measures?
+We study how AI can make company documents, business rules, and process records easier to retrieve and verify. We use operational data to identify bottlenecks and anomalies and compare the outcomes and risks of management decisions against measurable criteria.

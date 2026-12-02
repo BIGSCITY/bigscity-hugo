@@ -30,24 +30,4 @@
   "draft": false
 }
 
-## Overview
-
-We study how embodied agents perceive their surroundings, understand tasks, plan actions, and respond to feedback in service settings.
-
-## Research questions
-
-### Perception and state
-
-How can observations reveal the states and spatial relationships that matter to a task?
-
-### Planning and action
-
-How can an agent turn task goals into executable actions and respond to feedback during execution?
-
-### Simulation and real-world environments
-
-How can we design reproducible tasks, interaction logs, and evaluation methods?
-
-## Technical notes
-
-[Research Interfaces for Perception, Decision, and Action](/en/projects/voltron/perception-decision-action/)
+We study how embodied agents identify task-relevant states and spatial relationships, turn service goals into actionable plans, and adapt to feedback. We design tasks in simulation and real environments, record interactions, and evaluate how the agents perform.

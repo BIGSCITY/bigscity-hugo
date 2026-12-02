@@ -92,8 +92,6 @@ html[data-theme="light"] .gallery .paper-gallery {--paper-surface:#f7faff;--pape
   --pub-accent:var(--accent);--pub-primary:var(--accent);--pub-blue:var(--theme-secondary);
 }
 .gallery .view-switch,.gallery .paper-search-label input {background:var(--panel);border-color:var(--line);color:var(--ink)}
-.gallery .view-switch button[aria-pressed="true"] {background:var(--accent)!important;color:var(--bg)!important}
-.gallery .view-switch button[aria-pressed="false"] {color:var(--muted)!important}
 .gallery .paper-search-label input::placeholder {color:var(--muted)}
 .gallery .primary-filters button {border-color:var(--line);background:var(--theme-chip)}
 .gallery .primary-filters button:hover {background:var(--theme-hover);border-color:var(--accent)}

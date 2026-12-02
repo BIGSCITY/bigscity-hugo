@@ -34,11 +34,7 @@ html[data-theme="dark"] .gallery {
   --paper-tag-active:#17314D; --paper-tag-stroke:#38383A;
 }
 
-html[data-theme] .gallery :is(
-  .starfield-hero .primary,
-  .publication-app .view-switch button[aria-pressed=true],
-  .publication-app .primary-filters button[aria-pressed=true]
-) {
+html[data-theme] .gallery .starfield-hero .primary {
   background: var(--accent) !important;
   color: var(--theme-on-accent) !important;
   border-color: var(--accent);

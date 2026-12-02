@@ -1,22 +1,22 @@
 {{ define "main" }}
 {{ $papers := partial "papers-for-language.html" . }}
 <section class="publication-app wrap" aria-labelledby="publications-title">
-<header class="publication-heading"><h1 id="publications-title">{{ i18n "ui_007" }}</h1></header>
-<div class="publication-tools" hidden>
-  <div class="publication-toolbar">
-    <label class="paper-search-label">
-      <span>{{ i18n "ui_054" }}</span>
-      <input id="paper-search" name="q" spellcheck="false" type="search" placeholder="{{ i18n "ui_055" }}" autocomplete="off">
-    </label>
-    <label class="publication-filter">
-      <span>{{ i18n "publicationYear" }}</span>
-      <select id="paper-year" name="year"></select>
-    </label>
+<header class="publication-heading">
+  <h1 id="publications-title">{{ i18n "ui_007" }}{{ if eq site.Language.Lang "zh" }} <span lang="en">Publications</span>{{ end }}</h1>
+  <div class="view-switch" role="group" aria-label="{{ i18n "publicationView" }}" hidden>
+    <button type="button" data-paper-view="year" aria-pressed="true">{{ i18n "publicationByYear" }}</button>
+    <button type="button" data-paper-view="category" aria-pressed="false">{{ i18n "publicationByCategory" }}</button>
+    <button type="button" data-paper-view="ranking" aria-pressed="false">{{ i18n "publicationByRanking" }}</button>
   </div>
-  <div class="primary-filters" role="group" aria-label="{{ i18n "publicationTopic" }}"></div>
-  <div class="chosen-secondaries" hidden></div>
+</header>
+<div class="publication-tools" hidden>
+  <div class="publication-rank-filter" role="group" aria-label="{{ i18n "publicationRank" }}" hidden>
+    <button type="button" data-rank="CCF-A" aria-pressed="true">CCF-A</button>
+    <button type="button" data-rank="UTD24" aria-pressed="false">UTD24</button>
+  </div>
+  <div class="primary-filters" role="group" aria-label="{{ i18n "ui_057" }}"></div>
+  <div class="chosen-secondaries" aria-label="{{ i18n "ui_058" }}" hidden></div>
   <div class="author-context" hidden><span></span><button type="button" data-author-clear aria-label="{{ i18n "ui_056" }}">×</button></div>
-  <p class="publication-status sr-only" role="status" aria-live="polite"></p>
 </div>
 <div class="publication-results" id="paper-results" tabindex="-1">
 {{ range sort $papers "year" "desc" }}
@@ -25,16 +25,14 @@
   <div class="paper-highlights">
     <span class="paper-chip chip-venue" title="{{ .display_venue_full }}">{{ .display_venue }}</span>
     {{ range .rank_badges }}<span class="paper-chip chip-rank">{{ . }}</span>{{ end }}
-    {{ if eq .status "accepted" }}<span class="paper-chip chip-venue">{{ i18n "publicationAccepted" }}</span>{{ end }}
   </div>
 </article>
 {{ end }}
 </div>
-<nav class="paper-pagination" hidden></nav>
 <div class="publication-empty" hidden><h2>{{ i18n "ui_059" }}</h2><p>{{ i18n "ui_060" }}</p><button id="empty-reset">{{ i18n "ui_061" }}</button></div><div class="publication-toast" role="status" aria-live="polite"></div>
 <dialog class="paper-detail-dialog spotlight-surface" aria-labelledby="paper-detail-title">
 <header class="paper-detail-heading"><h2 id="paper-detail-title"></h2><button type="button" data-paper-detail-close aria-label="{{ i18n "ui_062" }}"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></header><div class="paper-detail-body"></div></dialog>
 <dialog class="citation-dialog" aria-label="{{ i18n "ui_063" }}"><div><h2>{{ i18n "ui_063" }}</h2><button data-close aria-label="{{ i18n "ui_064" }}">×</button></div><textarea readonly aria-label="{{ i18n "ui_065" }}"></textarea><p>{{ i18n "ui_066" }}</p></dialog></section>
 <script id="publication-data" type="application/json">{{ $papers | jsonify | safeJS }}</script>
-<script id="publication-labels" type="application/json">{{ index hugo.Data (print "publication_labels_" site.Language.Lang) | jsonify | safeJS }}</script>
+<script id="publication-labels" type="application/json">{{ hugo.Data.publication_labels | jsonify | safeJS }}</script>
 {{ end }}

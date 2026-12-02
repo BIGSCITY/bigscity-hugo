@@ -3,7 +3,7 @@
     "other": "Skip to content"
   },
   "ui_002": {
-    "other": "MAIRL home"
+    "other": "BIGSCITY home"
   },
   "ui_003": {
     "other": "Open navigation"
@@ -29,9 +29,6 @@
   "ui_010": {
     "other": "Search"
   },
-  "ui_011": {
-    "other": "Contact"
-  },
   "ui_012": {
     "other": "Switch to light mode"
   },
@@ -39,7 +36,7 @@
     "other": "Light"
   },
   "ui_014": {
-    "other": "About MAIRL research"
+    "other": "About BIGSCITY research"
   },
   "ui_015": {
     "other": "Research areas"
@@ -65,17 +62,11 @@
   "ui_022": {
     "other": "Close figure"
   },
-  "ui_023": {
-    "other": "Research and collaboration"
-  },
-  "ui_024": {
-    "other": "Academic research · Open-source projects · Interdisciplinary collaboration"
-  },
   "ui_025": {
     "other": "Back to top ↑"
   },
   "ui_026": {
-    "other": "Explore MAIRL"
+    "other": "Explore BIGSCITY"
   },
   "ui_027": {
     "other": "Close search"
@@ -152,9 +143,6 @@
   "ui_051": {
     "other": "Related publications"
   },
-  "ui_052": {
-    "other": "Technical notes"
-  },
   "ui_053": {
     "other": "Read"
   },
@@ -177,7 +165,7 @@
     "other": "No matching publications"
   },
   "ui_060": {
-    "other": "Try another keyword or reset the filters."
+    "other": "Try a different filter or reset the filters."
   },
   "ui_061": {
     "other": "Reset filters"
@@ -235,33 +223,6 @@
   },
   "ui_079": {
     "other": "Figure 3"
-  },
-  "ui_080": {
-    "other": "Figures come from the papers and their official repositories. Select a figure to enlarge it, or open the paper to read more."
-  },
-  "ui_081": {
-    "other": "Representation, Reasoning, and Action"
-  },
-  "ui_082": {
-    "other": "Make the structure of the world"
-  },
-  "ui_083": {
-    "other": "knowledge we can explore."
-  },
-  "ui_084": {
-    "other": "Model the world."
-  },
-  "ui_085": {
-    "other": "Explore what's possible."
-  },
-  "ui_086": {
-    "other": "Research at MAIRL"
-  },
-  "ui_087": {
-    "other": "Ideas become possibilities."
-  },
-  "ui_088": {
-    "other": "Managerial AI Research Lab"
   },
   "ui_089": {
     "other": "Projects and resources"
@@ -630,7 +591,7 @@
     "other": "Statistical Tests for Replacing Human Decision Makers with Algorithms"
   },
   "ui_211": {
-    "other": "The Managerial AI Research Lab studies modeling, optimization, and action for decisions in urban management, enterprise management, embodied intelligence, and operations research."
+    "other": "Smart City Big Data Intelligence Lab. We use AI to improve city management, production, and services, making urban life easier."
   },
   "ui_212": {
     "other": "AI for Urban Management"
@@ -689,5 +650,26 @@
   },
   "publicationYear": {
     "other": "Publication year"
+  },
+  "publicationView": {
+    "other": "Browse publications"
+  },
+  "publicationByYear": {
+    "other": "By Year"
+  },
+  "publicationByCategory": {
+    "other": "By Category"
+  },
+  "publicationByRanking": {
+    "other": "By Ranking"
+  },
+  "publicationRank": {
+    "other": "Paper ranking"
+  },
+  "ui_086": {
+    "other": "Research at MAIRL"
+  },
+  "ui_087": {
+    "other": "Ideas become possibilities."
   }
 }

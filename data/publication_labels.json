@@ -1,24 +1,55 @@
 {
   "rows": [
-    {"title": "AI 应用", "labels": {
-      "AI for Health Management": "AI + 健康管理",
-      "AI for Finance": "AI + 金融",
-      "AI for Urban Management": "AI + 城市管理",
-      "AI for Operational Research": "AI + 运筹优化",
-      "AI for 异常检测": "AI + 异常检测",
-      "AI for Education": "AI + 教育"
-    }},
-    {"title": "城市数据", "labels": {
-      "Urban Data-Traffic Prediction": "交通预测",
-      "Urban Data-Trajectory": "轨迹分析",
-      "Urban Data-Representation Learning": "表征学习"
-    }},
-    {"title": "基础与方法", "labels": {
-      "人工智能理论": "人工智能理论",
-      "AI Foundational Technology": "人工智能基础技术",
-      "Time Series": "时间序列",
-      "Survey & Tutorials": "综述与教程"
-    }}
+    {
+      "title": "AI+",
+      "labels": {
+        "AI for Health Management": "AI + 健康",
+        "AI for Finance": "AI + 金融",
+        "AI for Urban Management": "AI + 城市",
+        "AI for Operational Research": "AI + 运筹",
+        "AI for Education": "AI + 教育"
+      },
+      "title_en": "AI+",
+      "labels_en": {
+        "AI for Health Management": "AI + Health",
+        "AI for Finance": "AI + Finance",
+        "AI for Urban Management": "AI + Cities",
+        "AI for Operational Research": "AI + Optimization",
+        "AI for Education": "AI + Education"
+      }
+    },
+    {
+      "title": "时空",
+      "labels": {
+        "Urban Data-Traffic Prediction": "交通预测",
+        "Urban Data-Trajectory": "轨迹分析",
+        "Urban Data-Representation Learning": "表征学习"
+      },
+      "title_en": "Spatiotemporal",
+      "labels_en": {
+        "Urban Data-Traffic Prediction": "Traffic Forecasting",
+        "Urban Data-Trajectory": "Trajectory Analysis",
+        "Urban Data-Representation Learning": "Representation Learning"
+      }
+    },
+    {
+      "title": "基础方法",
+      "labels": {
+        "人工智能理论": "人工智能理论",
+        "AI Foundational Technology": "人工智能基础技术",
+        "Time Series": "时间序列",
+        "Survey & Tutorials": "综述与教程",
+        "AI for 异常检测": "异常检测"
+      },
+      "title_en": "Foundations",
+      "labels_en": {
+        "人工智能理论": "AI Theory",
+        "AI Foundational Technology": "AI Foundations",
+        "Time Series": "Time Series",
+        "Survey & Tutorials": "Surveys and Tutorials",
+        "AI for 异常检测": "Anomaly Detection"
+      }
+    }
   ],
   "secondary": {
     "AI Diagnosis": "人工智能辅助诊断",

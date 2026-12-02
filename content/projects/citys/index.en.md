@@ -57,20 +57,4 @@
   ]
 }
 
-## Overview
-
-We use urban data and spatiotemporal models to study traffic, mobility, and city operations and inform management decisions.
-
-## Research questions
-
-### Urban data
-
-How can we describe the relationship between spatial structure, individual trajectories, and aggregate traffic conditions?
-
-### Urban representations
-
-How can we combine static structure and dynamic states to learn urban representations that work across tasks?
-
-### Urban analytics
-
-How should we compare predictive performance, generalization, and experimental reproducibility across urban analysis methods?
+We study how urban infrastructure shapes movement using road networks, travel trajectories, and traffic conditions. Spatiotemporal modeling and representation learning support traffic forecasting, mobility analysis, and monitoring to inform city management.

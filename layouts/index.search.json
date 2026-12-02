@@ -6,6 +6,6 @@
   {{- $names := slice -}}{{- range .display_authors -}}{{- $names = $names | append .label -}}{{- end -}}
   {{- $text := .display_venue_full -}}
   {{- if $names }}{{ $text = printf "%s · %s" (delimit $names ", ") $text }}{{ end -}}
-  {{- $entries = $entries | append (dict "title" .display_title "type" "publications" "text" $text "aliases" (printf "%s %s %s %s %s" .title .title_en .title_zh .authors (default "" .doi)) "url" (partial "local-url.html" (printf "/publications/#%s" .id))) -}}
+  {{- $entries = $entries | append (dict "title" .display_title "type" "publications" "text" $text "aliases" (default "" .doi) "url" (partial "local-url.html" (printf "/publications/#%s" .id))) -}}
 {{- end -}}
 {{- $entries | jsonify | safeJS -}}

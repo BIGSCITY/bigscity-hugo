@@ -30,24 +30,4 @@
   "draft": false
 }
 
-## Overview
-
-We combine machine learning and operations research to study routing, scheduling, and resource allocation under complex constraints.
-
-## Research questions
-
-### Problem formulation
-
-How can a single problem formulation express the objective, constraints, and decision variables?
-
-### Learning and search
-
-How can learned models be combined with heuristic search, exact solvers, and optimization algorithms?
-
-### Evaluation methods
-
-How should we compare methods on feasibility, solution quality, runtime, and generalization to new instances?
-
-## Technical notes
-
-[From Problem Formulation to Solver Evaluation](/en/projects/aior/problem-formulation/)
+We combine machine learning and operations research to study routing, scheduling, and resource allocation under complex constraints. We explore how learning can guide search and optimization, and compare methods by feasibility, solution quality, computational cost, and performance across problem instances.
