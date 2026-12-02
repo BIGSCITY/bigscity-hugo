@@ -15,13 +15,13 @@
     "other": "Main navigation"
   },
   "ui_006": {
-    "other": "Open-source projects"
+    "other": "Projects"
   },
   "ui_007": {
     "other": "Publications"
   },
   "ui_008": {
-    "other": "People"
+    "other": "Team"
   },
   "ui_009": {
     "other": "Open site search"
@@ -99,7 +99,7 @@
     "other": "Lab director"
   },
   "ui_037": {
-    "other": "Members and alumni"
+    "other": "Current Students"
   },
   "ui_038": {
     "other": "Sorted by publication count"
@@ -661,7 +661,7 @@
     "other": "By Category"
   },
   "publicationByRanking": {
-    "other": "By Ranking"
+    "other": "By Publication"
   },
   "publicationRank": {
     "other": "Paper ranking"
@@ -671,5 +671,20 @@
   },
   "ui_087": {
     "other": "Ideas become possibilities."
+  },
+  "teamMembers": {
+    "other": "Lab Members"
+  },
+  "publicationAuthorRoles": {
+    "other": "Author roles"
+  },
+  "publicationAuthorRole_equal": {
+    "other": "Equal contribution"
+  },
+  "publicationAuthorRole_corresponding": {
+    "other": "Corresponding author"
+  },
+  "publicationAuthorRole_both": {
+    "other": "Equal & corresponding"
   }
 }

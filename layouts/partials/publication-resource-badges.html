@@ -1,0 +1,20 @@
+{{- $badges := slice -}}
+{{- range .pdf -}}
+  {{- $url := urls.Parse . -}}
+  {{- if in (slice "http" "https") $url.Scheme -}}
+    {{- $label := cond (in (slice "arxiv.org" "www.arxiv.org") $url.Hostname) "arXiv" "PDF" -}}
+    {{- $badges = $badges | append (dict "url" . "label" $label "kind" "paper") -}}
+  {{- end -}}
+{{- end -}}
+{{- range .code -}}
+  {{- if findRE "^https?://" . -}}
+    {{- $badges = $badges | append (dict "url" . "label" (i18n "ui_069") "kind" "code") -}}
+  {{- end -}}
+{{- end -}}
+{{- range .posts -}}
+  {{- if findRE "^https?://" . -}}
+    {{- $badges = $badges | append (dict "url" . "label" (i18n "ui_070") "kind" "article") -}}
+    {{- break -}}
+  {{- end -}}
+{{- end -}}
+{{- return $badges -}}

@@ -8,6 +8,20 @@
 {{- $authors := slice -}}
 {{- range .author_entries -}}
   {{- $name := .label | default .name -}}
-  {{- $authors = $authors | append (merge . (dict "label" $name "url" (partial "local-url.html" .url))) -}}
+  {{- $url := .url -}}
+  {{- if and (hasPrefix $url "/members/") (not (site.GetPage $url)) -}}
+    {{- $memberID := .member_id | default (path.Base $url) -}}
+    {{- $url = printf "/publications/?member=%s" ($memberID | urlquery) -}}
+  {{- end -}}
+  {{- $roleLabel := "" -}}
+  {{- with .role -}}
+    {{- $roleLabel = i18n (print "publicationAuthorRole_" .) -}}
+  {{- end -}}
+  {{- if $roleLabel -}}{{- $name = .name | default $name -}}{{- end -}}
+  {{- $authors = $authors | append (merge . (dict "label" $name "url" (partial "local-url.html" $url) "role_label" $roleLabel)) -}}
 {{- end -}}
-{{- return (merge (dict "display_title" .title "display_venue" .venue "display_venue_full" (default "" .venue_full) "display_rank" (default "" .rank) "rank_badges" (uniq $rankBadges) "display_authors" $authors) $paper) -}}
+{{- $venueLine := .venue -}}
+{{- with .year -}}
+  {{- $venueLine = printf "%s %d" (strings.TrimSuffix (printf "%02d" (mod . 100)) $venueLine) (int .) -}}
+{{- end -}}
+{{- return (merge (dict "display_venue_line" $venueLine "display_title" .title "display_venue" .venue "display_venue_full" (default "" .venue_full) "display_rank" (default "" .rank) "rank_badges" (uniq $rankBadges) "display_authors" $authors) $paper) -}}

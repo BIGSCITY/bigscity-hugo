@@ -22,7 +22,34 @@ isPlainText = true
 [[module.mounts]]
 source = 'content'
 target = 'content'
-files = ['! notes/**']
+files = ['! notes/**', '! members/**']
+
+# Public roster from the member workbook and the approved additions.
+[[module.mounts]]
+source = 'content/members'
+target = 'content/members'
+files = [
+  '_index*.md',
+  'jingyuan-wang/**',
+  'jiawei-cheng/**',
+  'wentao-zhang/**',
+  'yilong-zhou/**',
+  'yixuan-huang/**',
+  'xie-yu/**',
+  'ying-pang/**',
+  'yichuan-zhang/**',
+  'yifan-yang/**',
+  'zetong-zhou/**',
+  'fanhao-mu/**',
+  'hongkang-su/**',
+  'junhua-chen/**',
+  'peiyu-wang/**',
+  'zehua-liu/**',
+  'rui-bai/**',
+  'yibang-tang/**',
+  'zhongyuan-wu/**',
+  'yongyao-wang/**',
+]
 
 [[module.mounts]]
 source = 'data/publications_database.json'

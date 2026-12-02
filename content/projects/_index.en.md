@@ -1,5 +1,5 @@
 {
-  "title": "Open-Source Projects"
+  "title": "Projects"
 }
 
 

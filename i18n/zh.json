@@ -15,13 +15,13 @@
     "other": "主导航"
   },
   "ui_006": {
-    "other": "开源项目"
+    "other": "项目"
   },
   "ui_007": {
     "other": "论文"
   },
   "ui_008": {
-    "other": "成员"
+    "other": "团队"
   },
   "ui_009": {
     "other": "打开全站搜索"
@@ -99,7 +99,7 @@
     "other": "实验室主任"
   },
   "ui_037": {
-    "other": "成员与校友"
+    "other": "在读学生"
   },
   "ui_038": {
     "other": "按论文数量排序"
@@ -660,7 +660,7 @@
     "other": "按主题"
   },
   "publicationByRanking": {
-    "other": "按分级"
+    "other": "按发表类别"
   },
   "publicationRank": {
     "other": "论文分级"
@@ -670,5 +670,20 @@
   },
   "ui_087": {
     "other": "一起探索新的可能。"
+  },
+  "teamMembers": {
+    "other": "团队成员"
+  },
+  "publicationAuthorRoles": {
+    "other": "作者标注"
+  },
+  "publicationAuthorRole_equal": {
+    "other": "共同一作"
+  },
+  "publicationAuthorRole_corresponding": {
+    "other": "通讯作者"
+  },
+  "publicationAuthorRole_both": {
+    "other": "共同一作兼通讯"
   }
 }

@@ -116,3 +116,104 @@ html[lang="en"] .gallery .hero-directions {
 .gallery .project-summary + .project-related {
   margin-top: clamp(28px, 5vw, 60px);
 }
+
+.gallery.home-page {
+  --home-header-height: 88px;
+}
+
+.gallery .site-header {
+  border-block-end: 0;
+  background: var(--bg);
+  backdrop-filter: none;
+}
+
+.gallery.home-page .site-header {
+  background: transparent;
+}
+
+.gallery.home-page .starfield-region {
+  margin-block-start: calc(-1 * var(--home-header-height));
+}
+
+.gallery.home-page .starfield-space {
+  position: absolute;
+  inset: 0;
+  height: auto;
+  margin: 0;
+}
+
+.gallery.home-page .starfield-content .starfield-hero {
+  min-block-size: 100svh;
+  padding-block-start: var(--home-header-height);
+}
+
+.gallery.home-page .starfield-hero .intro {
+  margin-block-end: 0;
+}
+
+@media (min-width: 701px) and (min-height: 600px) {
+  .gallery.home-page .starfield-hero .hero-copy {
+    padding-block-end: clamp(72px, 14svh, 162px);
+  }
+}
+
+@media (max-width: 700px) {
+  .gallery.home-page {
+    --home-header-height: 72px;
+  }
+}
+
+@media (max-width: 1100px) {
+  .gallery .site-header .main-nav {
+    border-block-end: 0;
+  }
+
+  .gallery .site-header .main-nav.open {
+    box-shadow: 0 8px 16px var(--theme-shadow);
+  }
+}
+
+.gallery .member-directory-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(24px, 3vw, 44px) clamp(20px, 3vw, 36px);
+}
+
+.gallery .student-profile-link {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(14px, 1.65vw, 24px);
+  min-inline-size: 0;
+  padding-block: clamp(16px, 1.75vw, 26px) clamp(16px, 2vw, 30px);
+  border-block-start: 1px solid var(--line);
+  color: var(--ink);
+}
+
+.gallery .student-profile-link:hover {
+  color: var(--accent);
+}
+
+.gallery .student-profile-name {
+  text-align: center;
+  font-size: clamp(20px, 1.75vw, 25px);
+  font-weight: 650;
+  line-height: 1.3;
+  overflow-wrap: anywhere;
+}
+
+.gallery .student-profile-link :is(.member-avatar, .student-photo) {
+  flex: none;
+  inline-size: 65px;
+  block-size: 65px;
+  margin: 0;
+  border-radius: 50%;
+  object-fit: cover;
+  font-size: 25px;
+  font-weight: 500;
+}
+
+@media (max-width: 750px) {
+  .gallery .member-directory-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

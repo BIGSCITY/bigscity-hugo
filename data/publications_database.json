@@ -39,7 +39,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Danxia Xie",
@@ -149,7 +150,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       }
     ],
     "id": "paper-statistical-tests-for-replacing-human-decision-makers-with-algorithms",
@@ -309,7 +311,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Yu Mou",
@@ -399,7 +402,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Jiahao Ji",
@@ -1393,7 +1397,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Wayne Xin Zhao",
@@ -1813,7 +1818,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Junjie Wu",
@@ -2035,7 +2041,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       }
     ],
     "id": "paper-db-d003ff2d012b",
@@ -2224,7 +2231,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Jiawei Cheng",
@@ -2347,7 +2355,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Honghao Shi",
@@ -2749,7 +2758,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Shengjie Lai",
@@ -2944,7 +2954,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Chao Huang",
@@ -3024,7 +3035,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Xiaohan Jiang",
@@ -3200,7 +3212,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Wayne Xin Zhao",
@@ -3280,7 +3293,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Junjie Wu",
@@ -3387,7 +3401,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Wayne Xin Zhao",
@@ -3476,7 +3491,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Xie Yu",
@@ -3643,7 +3659,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Xin Lu",
@@ -3736,7 +3753,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Ke Tang",
@@ -3931,7 +3949,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Jiahao Ji",
@@ -4034,7 +4053,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Yifan Yang",
@@ -4306,7 +4326,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       }
     ],
     "id": "paper-db-e9162280e29f",
@@ -4382,7 +4403,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Yifan Yang",
@@ -4484,7 +4506,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Yilong Zhou",
@@ -4575,17 +4598,20 @@
   {
     "member_ids": [
       "jingyuan-wang",
-      "yilong-zhou"
+      "yilong-zhou",
+      "zhongyuan-wu"
     ],
     "author_entries": [
       {
         "name": "Zhongyuan Wu",
         "label": "Zhongyuan Wu",
-        "url": "/publications/?author=Zhongyuan%20Wu",
-        "member_id": null,
-        "member_name": null,
+        "url": "/members/zhongyuan-wu/",
+        "member_id": "zhongyuan-wu",
+        "member_name": "吴中源",
         "aliases": [
-          "Zhongyuan Wu"
+          "Zhongyuan Wu",
+          "吴中源",
+          "Wu Zhongyuan"
         ]
       },
       {
@@ -4603,7 +4629,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Zexuan Cheng",
@@ -4742,7 +4769,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Leong Hou U",
@@ -4821,7 +4849,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Yixuan Huang",
@@ -5034,7 +5063,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Yujing Lin",
@@ -5097,7 +5127,8 @@
   {
     "member_ids": [
       "jingyuan-wang",
-      "xie-yu"
+      "xie-yu",
+      "yongyao-wang"
     ],
     "author_entries": [
       {
@@ -5125,16 +5156,19 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Yongyao Wang",
         "label": "Yongyao Wang",
-        "url": "/publications/?author=Yongyao%20Wang",
-        "member_id": null,
-        "member_name": null,
+        "url": "/members/yongyao-wang/",
+        "member_id": "yongyao-wang",
+        "member_name": "王永瑶",
         "aliases": [
-          "Yongyao Wang"
+          "Yongyao Wang",
+          "王永瑶",
+          "Wang Yongyao"
         ]
       },
       {
@@ -5256,7 +5290,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Yichuan Zhang",
@@ -5403,7 +5438,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Yue He",
@@ -5491,7 +5527,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Jiawei Jiang",
@@ -5591,7 +5628,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       }
     ],
     "id": "paper-pdformer-propagation-delay-aware-dynamic-long-range-transformer-for-traffic-flow-prediction",
@@ -5667,7 +5705,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Chao Huang",
@@ -5801,7 +5840,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Zhe Jiang",
@@ -8489,7 +8529,8 @@
         "member_name": null,
         "aliases": [
           "Wayne Xin Zhao"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Jingyuan Wang",
@@ -8679,7 +8720,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Jiawei Cheng",
@@ -8759,7 +8801,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Wayne Xin Zhao",
@@ -8847,7 +8890,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Xiao Han",
@@ -8867,7 +8911,8 @@
         "member_name": null,
         "aliases": [
           "Yue Zhu"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Xiangyu Zhao",
@@ -8877,7 +8922,8 @@
         "member_name": null,
         "aliases": [
           "Xiangyu Zhao"
-        ]
+        ],
+        "role": "corresponding"
       }
     ],
     "id": "paper-contextual-attention-modulation-towards-efficient-multi-task-adaptation-in-large-language-models",
@@ -8952,7 +8998,8 @@
         "member_name": null,
         "aliases": [
           "Wayne Xin Zhao"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Jingyuan Wang",
@@ -9030,7 +9077,8 @@
         "member_name": null,
         "aliases": [
           "Zhipeng Chen"
-        ]
+        ],
+        "role": "equal"
       },
       {
         "name": "Kun Zhou",
@@ -9040,7 +9088,8 @@
         "member_name": null,
         "aliases": [
           "Kun Zhou"
-        ]
+        ],
+        "role": "equal"
       },
       {
         "name": "Wayne Xin Zhao",
@@ -9050,7 +9099,8 @@
         "member_name": null,
         "aliases": [
           "Wayne Xin Zhao"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Jingyuan Wang",
@@ -9135,7 +9185,8 @@
           "Zetong-Zhou",
           "Zhou Zetong",
           "Zhou-Zetong"
-        ]
+        ],
+        "role": "equal"
       },
       {
         "name": "Wentao Zhang",
@@ -9149,7 +9200,8 @@
           "Wentao-Zhang",
           "Zhang Wentao",
           "Zhang-Wentao"
-        ]
+        ],
+        "role": "equal"
       },
       {
         "name": "Jingyuan Wang",
@@ -9166,7 +9218,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Yifan Yang",
@@ -9354,7 +9407,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Zimeng Li",
@@ -9426,7 +9480,8 @@
     "member_ids": [
       "yifan-yang",
       "jingyuan-wang",
-      "xie-yu"
+      "xie-yu",
+      "yibang-tang"
     ],
     "author_entries": [
       {
@@ -9458,7 +9513,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Xie Yu",
@@ -9477,11 +9533,13 @@
       {
         "name": "Yibang Tang",
         "label": "Yibang Tang",
-        "url": "/publications/?author=Yibang%20Tang",
-        "member_id": null,
-        "member_name": null,
+        "url": "/members/yibang-tang/",
+        "member_id": "yibang-tang",
+        "member_name": "唐怡浜",
         "aliases": [
-          "Yibang Tang"
+          "Yibang Tang",
+          "唐怡浜",
+          "Tang Yibang"
         ]
       }
     ],
@@ -9524,18 +9582,22 @@
     "member_ids": [
       "xie-yu",
       "jingyuan-wang",
-      "jiahao-ji"
+      "jiahao-ji",
+      "yongyao-wang"
     ],
     "author_entries": [
       {
         "name": "Yongyao Wang",
         "label": "Yongyao Wang†",
-        "url": "/publications/?author=Yongyao%20Wang",
-        "member_id": null,
-        "member_name": null,
+        "url": "/members/yongyao-wang/",
+        "member_id": "yongyao-wang",
+        "member_name": "王永瑶",
         "aliases": [
-          "Yongyao Wang"
-        ]
+          "Yongyao Wang",
+          "王永瑶",
+          "Wang Yongyao"
+        ],
+        "role": "equal"
       },
       {
         "name": "Xie Yu",
@@ -9549,7 +9611,8 @@
           "Xie-Yu",
           "Yu Xie",
           "Yu-Xie"
-        ]
+        ],
+        "role": "equal"
       },
       {
         "name": "Jingyuan Wang",
@@ -9589,7 +9652,8 @@
         "member_name": null,
         "aliases": [
           "Chao Li"
-        ]
+        ],
+        "role": "corresponding"
       }
     ],
     "id": "paper-db-6f222fb8efa6",
@@ -9634,7 +9698,8 @@
         "member_name": null,
         "aliases": [
           "Qiaochu Wei"
-        ]
+        ],
+        "role": "equal"
       },
       {
         "name": "Miao Cui",
@@ -9644,7 +9709,8 @@
         "member_name": null,
         "aliases": [
           "Miao Cui"
-        ]
+        ],
+        "role": "equal"
       },
       {
         "name": "Zehua Liu",
@@ -9725,7 +9791,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Yuantao Hao",
@@ -9735,7 +9802,8 @@
         "member_name": null,
         "aliases": [
           "Yuantao Hao"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Yongyue Wei",
@@ -9745,7 +9813,8 @@
         "member_name": null,
         "aliases": [
           "Yongyue Wei"
-        ]
+        ],
+        "role": "corresponding"
       }
     ],
     "id": "paper-db-acf8774aaeb3",
@@ -9835,7 +9904,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Xie Yu",
@@ -9922,7 +9992,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Xie Yu",
@@ -10007,7 +10078,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Lin William Cong",
@@ -10057,17 +10129,20 @@
   },
   {
     "member_ids": [
-      "jingyuan-wang"
+      "jingyuan-wang",
+      "rui-bai"
     ],
     "author_entries": [
       {
         "name": "Rui Bai",
         "label": "Rui Bai",
-        "url": "/publications/?author=Rui%20Bai",
-        "member_id": null,
-        "member_name": null,
+        "url": "/members/rui-bai/",
+        "member_id": "rui-bai",
+        "member_name": "白瑞",
         "aliases": [
-          "Rui Bai"
+          "Rui Bai",
+          "白瑞",
+          "Bai Rui"
         ]
       },
       {
@@ -10085,7 +10160,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Lu Zhen",
@@ -10198,7 +10274,8 @@
           "Jiahao-Ji",
           "Ji Jiahao",
           "Ji-Jiahao"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Junjie Wu",
@@ -10250,18 +10327,22 @@
     "member_ids": [
       "yifan-yang",
       "jingyuan-wang",
-      "junhua-chen"
+      "junhua-chen",
+      "yibang-tang"
     ],
     "author_entries": [
       {
         "name": "Yibang Tang",
         "label": "Yibang Tang*",
-        "url": "/publications/?author=Yibang%20Tang",
-        "member_id": null,
-        "member_name": null,
+        "url": "/members/yibang-tang/",
+        "member_id": "yibang-tang",
+        "member_name": "唐怡浜",
         "aliases": [
-          "Yibang Tang"
-        ]
+          "Yibang Tang",
+          "唐怡浜",
+          "Tang Yibang"
+        ],
+        "role": "equal"
       },
       {
         "name": "Yifan Yang",
@@ -10275,7 +10356,8 @@
           "Yifan-Yang",
           "Yang Yifan",
           "Yang-Yifan"
-        ]
+        ],
+        "role": "equal"
       },
       {
         "name": "Jingyuan Wang",
@@ -10292,7 +10374,8 @@
           "王静远老师",
           "王静远教授",
           "J. Wang"
-        ]
+        ],
+        "role": "corresponding"
       },
       {
         "name": "Junhua Chen",
@@ -10359,7 +10442,8 @@
   {
     "member_ids": [
       "jingyuan-wang",
-      "jiahao-ji"
+      "jiahao-ji",
+      "yongyao-wang"
     ],
     "author_entries": [
       {
@@ -10405,11 +10489,13 @@
       {
         "name": "Yongyao Wang",
         "label": "Yongyao Wang",
-        "url": "/publications/?author=Yongyao%20Wang",
-        "member_id": null,
-        "member_name": null,
+        "url": "/members/yongyao-wang/",
+        "member_id": "yongyao-wang",
+        "member_name": "王永瑶",
         "aliases": [
-          "Yongyao Wang"
+          "Yongyao Wang",
+          "王永瑶",
+          "Wang Yongyao"
         ]
       },
       {

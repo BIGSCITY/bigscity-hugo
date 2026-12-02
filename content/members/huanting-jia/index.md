@@ -1,6 +1,6 @@
 {
   "roster_order": 18,
-  "title": "Huanting Jia",
+  "title": "贾焕庭",
   "member_id": "huanting-jia",
   "role": "成员",
   "group": "members",
