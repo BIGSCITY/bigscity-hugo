@@ -16,8 +16,8 @@
   {{ $topics := partial "publication-topics.html" . }}
   {{ $papers = $papers | append (merge . (dict "topics" $topics "venue_filter" $venueFilter)) }}
 {{ end }}
-<section class="publication-app wrap" aria-labelledby="publications-title">
-<header class="publication-heading">
+<section class="publication-app section-index wrap" aria-labelledby="publications-title">
+<header class="publication-heading section-index-heading">
   <h1 id="publications-title">{{ i18n "ui_007" }}</h1>
   <div class="view-switch" role="group" aria-label="{{ i18n "publicationView" }}" hidden>
     <button type="button" data-paper-view="year" aria-pressed="true">{{ i18n "publicationByYear" }}</button>

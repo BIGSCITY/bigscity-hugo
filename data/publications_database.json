@@ -10763,36 +10763,5 @@
     "venue_en": "arXiv25",
     "venue_full_en": "arXiv preprint arXiv:2512.04747, 2025.",
     "rank_en": ""
-  },
-  {
-    "member_ids": [],
-    "author_entries": [],
-    "id": "paper-transichain-gen",
-    "title": "TransiChain-Gen: Adaptive and Constraint-Aware Differential Privacy for Public Transit Trajectories",
-    "authors": "",
-    "venue": "TITS26",
-    "venue_full": "IEEE Transactions on Intelligent Transportation Systems, 2026.",
-    "year": 2026,
-    "status": "accepted",
-    "featured_on_home": true,
-    "doi": "10.1109/TITS.2026.3759537",
-    "groups": [
-      {
-        "primary": "Urban Data-Trajectory",
-        "secondary": []
-      }
-    ],
-    "links": {
-      "pdf": [],
-      "code": [],
-      "posts": []
-    },
-    "aliases": [],
-    "title_zh": "TransiChain-Gen：面向公共交通轨迹的自适应约束感知差分隐私",
-    "title_en": "TransiChain-Gen: Adaptive and Constraint-Aware Differential Privacy for Public Transit Trajectories",
-    "venue_zh": "智能交通系统汇刊",
-    "venue_full_zh": "智能交通系统汇刊 · 2026",
-    "venue_en": "TITS26",
-    "venue_full_en": "IEEE Transactions on Intelligent Transportation Systems, 2026."
   }
 ]

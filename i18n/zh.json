@@ -671,8 +671,14 @@
   "ui_087": {
     "other": "一起探索新的可能。"
   },
+  "projectView": {
+    "other": "查看项目"
+  },
+  "teamFaculty": {
+    "other": "教师"
+  },
   "teamMembers": {
-    "other": "团队成员"
+    "other": "学生"
   },
   "publicationAuthorRoles": {
     "other": "作者标注"

@@ -1,4 +1,5 @@
 {
+  "chapter_title": "AI + 企业管理",
   "title": "人工智能与企业管理",
   "key": "owm",
   "order": 2,

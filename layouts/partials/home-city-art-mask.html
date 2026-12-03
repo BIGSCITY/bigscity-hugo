@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="0" height="0" aria-hidden="true" class="city-hero-art-mask">
+  <filter id="city-hero-paper-mask" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+    <feColorMatrix in="SourceGraphic" values="-1 0 0 0 1 -1 0 0 0 1 -1 0 0 0 1 0 0 0 1 0" result="redInk"/>
+    <feColorMatrix in="SourceGraphic" values="0 -1 0 0 1 0 -1 0 0 1 0 -1 0 0 1 0 0 0 1 0" result="greenInk"/>
+    <feColorMatrix in="SourceGraphic" values="0 0 -1 0 1 0 0 -1 0 1 0 0 -1 0 1 0 0 0 1 0" result="blueInk"/>
+    <feBlend in="redInk" in2="greenInk" mode="lighten" result="redGreenInk"/>
+    <feBlend in="redGreenInk" in2="blueInk" mode="lighten" result="ink"/>
+    <feColorMatrix in="ink" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 6.5 0 0 0 -.33" result="paperMask"/>
+    <feColorMatrix in="SourceGraphic" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 140 0 -64 0 -75.5" result="whiteHighlights"/>
+    <feImage x="0" y="0" width="100%" height="100%" preserveAspectRatio="none" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20848%20463%22%20preserveAspectRatio%3D%22none%22%3E%3Cpath%20fill%3D%22white%22%20d%3D%22M%2061%20291%20C%2086%20258%20101%20228%20127%20207%20C%20160%20176%20173%20142%20219%20122%20L%20195%20124%20C%20230%2093%20278%2065%20315%2055%20C%20346%2044%20372%2048%20405%2049%20C%20430%2053%20449%2062%20470%2068%20C%20499%2065%20531%2073%20565%2075%20C%20605%2075%20648%2081%20680%20101%20C%20696%20111%20697%20132%20683%20160%20C%20718%20168%20771%20156%20789%20162%20C%20787%20182%20752%20205%20747%20216%20C%20771%20223%20779%20241%20773%20263%20C%20774%20278%20743%20292%20764%20310%20C%20779%20320%20750%20342%20726%20371%20C%20706%20392%20661%20401%20633%20410%20C%20612%20414%20573%20438%20535%20429%20C%20494%20431%20476%20434%20454%20426%20C%20420%20420%20400%20420%20359%20426%20C%20318%20436%20296%20443%20269%20432%20C%20230%20421%20196%20419%20162%20402%20C%20126%20387%2090%20365%2075%20346%20C%2065%20329%2049%20317%2061%20291%20Z%22/%3E%3C/svg%3E" result="paintInterior"/>
+    <feGaussianBlur in="paintInterior" stdDeviation="8" result="softInterior"/>
+    <feComposite in="whiteHighlights" in2="paperMask" operator="over" result="highlightMask"/>
+    <feComposite in="softInterior" in2="highlightMask" operator="over" result="combinedMask"/>
+    <feComposite in="SourceGraphic" in2="combinedMask" operator="in"/>
+  </filter>
+</svg>

@@ -61,6 +61,7 @@ const chapters = $$('.chapter-steps article');
 if (chapters.length) {
   const cover = $('[data-chapter-cover]');
   const visual = cover.closest('.chapter-visual');
+  const exhibit = visual.closest('.project-exhibit');
   const header = $('.site-header');
   const title = $('[data-chapter-title]');
   const links = $$('.chapter-nav a');
@@ -70,6 +71,7 @@ if (chapters.length) {
   function centerChapterCover() {
     const coverHeight = cover.offsetHeight;
     if (!coverHeight) return;
+    exhibit?.style.setProperty('--chapter-cover-height', `${coverHeight}px`);
 
     const viewportHeight = document.documentElement.clientHeight;
     const headerHeight = header?.offsetHeight ?? 0;
@@ -89,7 +91,9 @@ if (chapters.length) {
 
   function syncChapter() {
     framePending = false;
-    const marker = window.innerHeight * (window.matchMedia('(max-width: 800px)').matches ? 0.72 : 0.55);
+    const image = cover.getBoundingClientRect();
+    const marker = exhibit && image.height ? image.top + image.height / 2
+      : window.innerHeight * (window.matchMedia('(max-width: 800px)').matches ? 0.72 : 0.55);
     const chapter = chapters.find(item => item.getBoundingClientRect().bottom > marker) || chapters[chapters.length - 1];
     if (chapter === activeChapter) return;
     activeChapter = chapter;

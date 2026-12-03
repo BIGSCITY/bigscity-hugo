@@ -17,7 +17,7 @@
 {{- if $arxiv -}}
   {{- $badges = append $otherPDF $arxiv -}}
 {{- else if $localPDF -}}
-  {{- $badges = $badges | append (dict "url" $localPDF "label" "PDF" "kind" "paper" "download" true) -}}
+  {{- $badges = $badges | append (dict "url" $localPDF "label" "PDF" "kind" "paper") -}}
 {{- else -}}
   {{- $badges = $otherPDF -}}
 {{- end -}}

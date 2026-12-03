@@ -1,4 +1,5 @@
 {
+  "chapter_title": "AI + 城市管理",
   "title": "人工智能与城市管理",
   "key": "citys",
   "order": 1,

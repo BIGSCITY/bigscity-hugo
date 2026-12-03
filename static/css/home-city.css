@@ -119,17 +119,12 @@ html[data-theme="dark"] .city-hero-brushes {
   mask-composite: intersect;
 }
 
-.city-hero-art-dark,
-html[data-theme="dark"] .city-hero-art-light {
-  display: none;
+.city-hero-art-mask {
+  position: absolute;
 }
 
-html[data-theme="dark"] .city-hero-art-dark {
-  display: block;
-  inline-size: min(100%, 57.5rem, 96svh);
-  mask-image:
-    linear-gradient(to right, transparent, black 5%, black 95%, transparent),
-    linear-gradient(to bottom, transparent, black 3%, black 97%, transparent);
+html[data-theme="dark"] .city-hero-art {
+  filter: url(#city-hero-paper-mask);
 }
 
 html[data-theme="dark"] .city-hero {

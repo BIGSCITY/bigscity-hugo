@@ -1,4 +1,5 @@
 {
+  "chapter_title": "AI + 运筹优化",
   "title": "人工智能与运筹优化",
   "key": "aior",
   "order": 4,

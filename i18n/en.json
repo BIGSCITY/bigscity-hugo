@@ -672,8 +672,14 @@
   "ui_087": {
     "other": "Ideas become possibilities."
   },
+  "projectView": {
+    "other": "View project"
+  },
+  "teamFaculty": {
+    "other": "Faculty"
+  },
   "teamMembers": {
-    "other": "Lab Members"
+    "other": "Students"
   },
   "publicationAuthorRoles": {
     "other": "Author roles"

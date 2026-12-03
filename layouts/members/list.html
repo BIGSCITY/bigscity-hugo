@@ -5,21 +5,26 @@
   {{ $surname := index (last 1 (split .Params.member_id "-")) 0 }}
   {{ $members = $members | append (dict "sortKey" (printf "%s-%s" $surname .Params.member_id) "page" .) }}
 {{ end }}
-<section class="page-title wrap"><h1>{{ i18n "ui_008" }}</h1></section>
+<section class="section-index team-index wrap" aria-labelledby="team-title">
+<header class="section-index-heading"><h1 id="team-title">{{ i18n "ui_008" }}</h1></header>
 {{ with index $catalog.memberMap "jingyuan-wang" }}
-<section class="wrap members-lead" aria-label="{{ i18n "ui_036" }}">
+<section class="members-lead" aria-labelledby="faculty-title">
+  <h2 class="team-group-title" id="faculty-title">{{ i18n "teamFaculty" }}</h2>
   <div class="director-feature">{{ partial "member-card.html" . }}</div>
 </section>
 {{ end }}
-<section class="wrap member-directory" id="members">
-  <div class="section-heading"><h2>{{ i18n "teamMembers" }}</h2></div>
+<section class="member-directory" id="members" aria-labelledby="students-title">
+  <h2 class="team-group-title" id="students-title">{{ i18n "teamMembers" }}</h2>
   <div class="member-directory-grid">
     {{ range sort $members "sortKey" }}{{ with .page }}
       <a class="student-profile-link" href="{{ .RelPermalink }}">
-        {{ with .Params.photo }}<img class="member-photo student-photo" src="{{ . }}" alt="" width="65" height="65" loading="lazy">{{ else }}<span class="member-avatar" aria-hidden="true">{{ substr .Title 0 1 }}</span>{{ end }}
+        <span class="student-portrait" aria-hidden="true">
+          {{ with .Params.photo }}<img class="student-photo" src="{{ . }}" alt="" loading="lazy">{{ else }}<span class="member-avatar">{{ substr .Title 0 1 }}</span>{{ end }}
+        </span>
         <span class="student-profile-name">{{ .Title }}</span>
       </a>
     {{ end }}{{ end }}
   </div>
+</section>
 </section>
 {{ end }}
