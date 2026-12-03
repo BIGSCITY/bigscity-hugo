@@ -1,1 +1,37 @@
-{{ define "main" }}{{ $catalog := partial "catalog.html" . }}<article class="project-article wrap"><a class="breadcrumb" href="{{ partial "local-url.html" "/projects/" }}">← {{ i18n "ui_006" }}</a><header class="project-article-heading"><h1>{{ .Title }}</h1></header><img class="project-cover" style="view-transition-name: project-{{ .Params.key }}" src="/art/{{ .Params.key }}-cover.webp" alt="{{ .Params.cover_alt }}" width="1536" height="1024"><div class="project-summary prose">{{ .Content }}</div>{{ $papers := where $catalog.papers "project" .Params.key }}{{ if $papers }}<section class="project-related"><h2>{{ i18n "ui_050" }}</h2>{{ range $papers }}{{ partial "paper-row.html" . }}{{ end }}</section>{{ end }}{{ if in (slice "aior" "citys") .Params.key }}<section class="project-related"><h2>{{ i18n "ui_051" }}</h2>{{ range where $catalog.papers "topic" .Params.topic }}{{ partial "paper-row.html" . }}{{ end }}</section>{{ end }}{{ with .Params.resources }}<section class="project-resources"><h2>{{ i18n "ui_047" }}</h2><div class="project-resource-list">{{ range . }}<article><div><h3><a href="{{ .url }}" target="_blank" rel="noopener">{{ .name }}</a></h3><p>{{ .description }}</p></div><div><a href="{{ .url }}" target="_blank" rel="noopener">{{ i18n "ui_048" }}</a>{{ with .docs }}<a href="{{ . }}" target="_blank" rel="noopener">{{ i18n "ui_049" }}</a>{{ end }}{{ with .paper }}<a href="{{ . }}">{{ i18n "ui_007" }}</a>{{ end }}</div></article>{{ end }}</div></section>{{ end }}</article>{{ end }}
+{{ define "main" }}{{ $catalog := partial "catalog.html" . }}<article class="project-article wrap"><a class="breadcrumb" href="{{ partial "local-url.html" "/projects/" }}">← {{ i18n "ui_006" }}</a><header class="project-article-heading"><h1>{{ .Title }}</h1></header><img class="project-cover" style="view-transition-name: project-{{ .Params.key }}" src="/art/{{ .Params.key }}-cover.webp" alt="{{ .Params.cover_alt }}" width="1536" height="1024"><div class="project-summary prose">{{ .Content }}</div>
+{{ $sections := slice }}
+{{ with where $catalog.papers "project" .Params.key }}
+  {{ $sections = $sections | append (dict "label" "ui_050" "papers" .) }}
+{{ end }}
+{{ if in (slice "aior" "citys") .Params.key }}
+  {{ $sections = $sections | append (dict "label" "ui_051" "papers" (where $catalog.papers "topic" .Params.topic)) }}
+{{ end }}
+{{ if $sections }}
+  {{ $database := dict }}
+  {{ range hugo.Data.publications_database }}
+    {{ $paper := . }}
+    {{ range (slice .id | append .aliases) }}
+      {{ $database = merge $database (dict . $paper) }}
+    {{ end }}
+  {{ end }}
+  {{ $shown := slice }}
+  {{ range $sections }}
+    <section class="project-related">
+      <h2>{{ i18n .label }}</h2>
+      <div class="publication-app publication-results">
+        {{ range .papers }}
+          {{ $key := print "paper-" .id }}
+          {{ with index $database $key }}
+            {{ if not (in $shown .id) }}
+              {{ partial "publication-row.html" (partial "paper-display.html" .) }}
+              {{ $shown = $shown | append .id }}
+            {{ end }}
+          {{ else }}
+            {{ partial "paper-row.html" . }}
+          {{ end }}
+        {{ end }}
+      </div>
+    </section>
+  {{ end }}
+{{ end }}
+{{ with .Params.resources }}<section class="project-resources"><h2>{{ i18n "ui_047" }}</h2><div class="project-resource-list">{{ range . }}<article><div><h3><a href="{{ .url }}" target="_blank" rel="noopener">{{ .name }}</a></h3><p>{{ .description }}</p></div><div><a href="{{ .url }}" target="_blank" rel="noopener">{{ i18n "ui_048" }}</a>{{ with .docs }}<a href="{{ . }}" target="_blank" rel="noopener">{{ i18n "ui_049" }}</a>{{ end }}{{ with .paper }}<a href="{{ . }}">{{ i18n "ui_007" }}</a>{{ end }}</div></article>{{ end }}</div></section>{{ end }}</article>{{ end }}

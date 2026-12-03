@@ -113,6 +113,12 @@ html[data-theme="dark"] .gallery .site-header {
   margin-top: clamp(28px, 5vw, 60px);
 }
 
+.gallery .project-related .publication-results {
+  max-width: none;
+  margin-block-start: 20px;
+  padding: 0;
+}
+
 .gallery .member-directory-grid {
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: clamp(24px, 3vw, 44px) clamp(20px, 3vw, 36px);

@@ -1,10 +1,6 @@
 {{ define "main" }}
 {{ $listedVenues := slice "TPAMI" "TKDE" "TMC" "TOIS" "KDD" "NeurIPS" "ICML" "ICLR" "AAAI" "ICDE" "VLDB" "UbiComp" }}
 {{ $papers := slice }}
-{{ $memberIDs := slice }}
-{{ range where site.RegularPages "Section" "members" }}
-  {{ $memberIDs = $memberIDs | append .Params.member_id }}
-{{ end }}
 {{ $language := site.Language.Lang }}
 {{ $categoryLabels := dict }}
 {{ range hugo.Data.publication_labels.categories }}
@@ -18,7 +14,7 @@
     {{ $venueFilter = print "venue:" .venue_key }}
   {{ end }}
   {{ $topics := partial "publication-topics.html" . }}
-  {{ $papers = $papers | append (merge . (dict "topics" $topics "resource_badges" (partial "publication-resource-badges.html" .links) "venue_filter" $venueFilter)) }}
+  {{ $papers = $papers | append (merge . (dict "topics" $topics "venue_filter" $venueFilter)) }}
 {{ end }}
 <section class="publication-app wrap" aria-labelledby="publications-title">
 <header class="publication-heading">
@@ -44,27 +40,7 @@
 </div>
 <div class="publication-results" id="paper-results" tabindex="-1">
 {{ range sort $papers "year" "desc" }}
-<article class="publication-row" id="{{ .id }}">
-  <div class="publication-meta">
-    <span class="paper-chip chip-venue" title="{{ .display_venue_full }}">{{ .display_venue_line }}</span>
-    {{ range .rank_badges }}<span class="paper-chip chip-rank">{{ . }}</span>{{ end }}
-  </div>
-  <div class="publication-copy">
-    <h3>{{ .display_title }}</h3>
-    <p class="authors">{{ range $i, $author := .display_authors }}{{ if $i }}<span class="author-comma">, </span>{{ end }}<a class="publication-author{{ if eq .member_id "jingyuan-wang" }} author-director{{ else if in $memberIDs .member_id }} author-member{{ end }}" href="{{ .url }}">{{ .label }}</a>{{ end }}</p>
-    <div class="paper-highlights">
-      {{ range .resource_badges }}
-        <a class="paper-chip chip-resource chip-resource-{{ .kind }}" href="{{ .url }}"{{ if .download }} download{{ else }} target="_blank" rel="noopener"{{ end }}>{{ .label }}</a>
-      {{ end }}
-      {{ range .topics.categories }}
-        <span class="paper-chip chip-primary">{{ index $categoryLabels . }}</span>
-      {{ end }}
-      {{ range .topics.secondary }}
-        <span class="paper-chip chip-secondary">{{ . }}</span>
-      {{ end }}
-    </div>
-  </div>
-</article>
+  {{ partial "publication-row.html" . }}
 {{ end }}
 </div>
 <div class="publication-empty" hidden><h2>{{ i18n "ui_059" }}</h2><p>{{ i18n "ui_060" }}</p><button id="empty-reset">{{ i18n "ui_061" }}</button></div></section>
