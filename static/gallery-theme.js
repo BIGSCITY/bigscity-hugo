@@ -13,8 +13,8 @@
     if (persist) { try { localStorage.setItem(key, theme); } catch {} }
     document.querySelectorAll('[data-theme-toggle]').forEach(button => {
       const dark = theme === 'dark';
-      const action = dark ? themeText("切换为浅色模式","Switch to light mode") : themeText("切换为深色模式","Switch to dark mode");
-      button.setAttribute('aria-pressed', String(dark));
+      const action = dark ? themeText("切换到白天模式","Switch to light mode") : themeText("切换到夜间模式","Switch to dark mode");
+      button.setAttribute('aria-label', action);
       button.title = action;
     });
     window.dispatchEvent(new CustomEvent('mairl-theme-change', {detail: {theme}}));

@@ -43,8 +43,12 @@ html[data-theme="light"] .gallery {
 }
 .gallery .theme-toggle[hidden] {display:none}
 .gallery .theme-toggle:hover {background:var(--theme-hover)}
-.theme-moon,html[data-theme="light"] .theme-sun {display:none}
-html[data-theme="light"] .theme-moon {display:block}
+html[data-theme="dark"] .theme-toggle .theme-moon,
+html[data-theme="light"] .theme-toggle .theme-sun {display:none}
+.theme-toggle-labels {display:inline-grid}
+.theme-toggle-labels > span {grid-area:1 / 1}
+html[data-theme="dark"] .theme-label-dark,
+html[data-theme="light"] .theme-label-light {visibility:hidden}
 .gallery .main-nav {gap:clamp(13px,1.4vw,22px)}
 .gallery .theme-toggle:focus-visible {outline:2px solid var(--accent);outline-offset:4px}
 

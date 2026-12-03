@@ -14,6 +14,23 @@ html {
   backdrop-filter: none;
 }
 
+.gallery .site-header .brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  min-block-size: 44px;
+}
+
+.gallery .site-header .brand-icon {
+  inline-size: 44px;
+  block-size: auto;
+}
+
+.gallery .site-header .brand-wordmark {
+  inline-size: 124px;
+  block-size: auto;
+}
+
 .gallery .site-header .main-nav {
   gap: 25px;
 }
@@ -37,10 +54,6 @@ html {
 .gallery .site-header .main-nav > a[aria-current="page"] > span,
 .gallery .site-header .main-nav > a::after {
   font-weight: 800;
-}
-
-.gallery .site-header .theme-moon {
-  display: block;
 }
 
 .gallery .site-header .language-toggle {
@@ -84,14 +97,21 @@ html {
     padding-inline: 10px;
     min-height: 34px;
   }
+
+  .gallery .site-header .brand {
+    gap: 8px;
+  }
+
+  .gallery .site-header .brand-icon {
+    inline-size: 31px;
+  }
+
+  .gallery .site-header .brand-wordmark {
+    inline-size: clamp(66px, 21vw, 100px);
+  }
 }
 
 @media (max-width: 400px) {
-  .gallery .site-header .brand {
-    font-size: 21px;
-    letter-spacing: -.04em;
-  }
-
   .gallery .site-header {
     gap: 6px;
     padding-inline: 4%;
