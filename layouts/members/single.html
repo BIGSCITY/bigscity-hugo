@@ -1,5 +1,6 @@
 {{ define "main" }}
 {{ $papers := where hugo.Data.publications_database "member_ids" "intersect" (slice .Params.member_id) }}
+{{ $affiliation := .Params.organization | default .Params.position }}
 <article class="member-profile section-index wrap">
   <a class="breadcrumb" href="{{ partial "local-url.html" "/members/" }}">← {{ i18n "ui_008" }}</a>
   <header class="member-profile-heading">
@@ -10,11 +11,17 @@
     {{ end }}
     <div class="member-profile-copy">
       <h1>{{ .Title }}</h1>
-      {{ with .Params.organization | default .Params.position }}<p class="member-profile-fact">{{ . }}</p>{{ end }}
-      {{ with .Params.degree }}<p class="member-profile-fact">{{ . }}</p>{{ end }}
-      {{ with .Params.research }}<p class="member-profile-fact"><strong>{{ i18n "publicationTopic" }}</strong> {{ . }}</p>{{ end }}
+      {{ if or $affiliation .Params.degree }}
+        <div class="member-profile-credentials">
+          {{ with $affiliation }}<p>{{ . }}</p>{{ end }}
+          {{ with .Params.degree }}<p class="member-profile-degree">{{ . }}</p>{{ end }}
+        </div>
+      {{ end }}
     </div>
     <div class="member-profile-detail">
+      {{ with .Params.research }}
+        <p class="member-profile-research"><strong>{{ i18n "publicationTopic" }}</strong> {{ . }}</p>
+      {{ end }}
       {{ with .Content }}<div class="member-bio prose">{{ . }}</div>{{ end }}
       <div class="member-links">
         {{ with .Params.homepage }}
