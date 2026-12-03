@@ -419,8 +419,9 @@ html {
   margin-block-end: 0;
 }
 
-.gallery .member-card .member-links {
-  align-items: center;
+.gallery .member-card .member-details-link {
+  font-size: 1rem;
+  font-weight: 600;
 }
 
 .gallery .member-profile .member-links {
