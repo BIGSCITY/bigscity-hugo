@@ -6,7 +6,7 @@
   "role": "Director",
   "position": "Professor · Beihang University",
   "email_display": "jywang at buaa dot edu dot cn",
-  "homepage": "https://www.bigscity.net/jingyuan-wang/",
+  "homepage": "https://sem.buaa.edu.cn/info/1201/13554.htm",
   "dblp": "https://dblp.org/pid/75/5135-1.html",
   "github": "",
   "scholar": "https://scholar.google.com/citations?user=qsLImx8AAAAJ&hl=zh-CN&oi=sra",
@@ -17,7 +17,8 @@
     "Jingyuan Wang",
     "王静远"
   ],
-  "photo": "/photos/jingyuan-wang-portrait.jpg"
+  "photo": "/photos/jingyuan-wang-portrait.jpg",
+  "summary": "Jingyuan Wang is a professor in the School of Computer Science and Engineering and the School of Economics and Management at Beihang University. He leads BIGSCity and studies data mining and machine learning for smart cities and spatiotemporal data analytics."
 }
 
-Jingyuan Wang is a professor in the School of Computer Science and Engineering at Beihang University. He received his PhD in computer science from Tsinghua University in 2011. His research includes artificial intelligence, data mining, and urban computing.
+Jingyuan Wang received the PhD degree from the Department of Computer Science and Technology, Tsinghua University. He is currently a professor with the School of Computer Science and Engineering and the School of Economics and Management, Beihang University. He is also the head of the Beihang Interest Group on SmartCity (BIGSCity). His research interests include data mining and machine learning, with a particular focus on smart cities and spatiotemporal data analytics. He was the recipient of several prestigious academic honors and awards, including NSFC Distinguished Young Scholar, NSFC Excellent Young Scholar, Beijing Young Scholar Award, and First Prize of the Ministry of Education’s Technological Invention Award.

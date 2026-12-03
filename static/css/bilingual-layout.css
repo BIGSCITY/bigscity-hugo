@@ -276,8 +276,8 @@ html {
 }
 
 .gallery .student-portrait {
-  display: grid;
-  place-items: center;
+  position: relative;
+  display: block;
   aspect-ratio: 4 / 5;
   overflow: hidden;
   border: 1px solid var(--line);
@@ -295,18 +295,22 @@ html {
 }
 
 .gallery .student-portrait .student-photo {
+  position: absolute;
+  inset: 0;
   inline-size: 100%;
   block-size: 100%;
   object-fit: cover;
 }
 
 .gallery .student-portrait .member-avatar {
+  --avatar-size: clamp(52px, 6vw, 82px);
+  position: absolute;
+  inset: 0;
   display: grid;
   place-items: center;
-  inline-size: clamp(52px, 6vw, 82px);
-  block-size: auto;
-  aspect-ratio: 1;
-  margin: 0;
+  inline-size: var(--avatar-size);
+  block-size: var(--avatar-size);
+  margin: auto;
   border: 1px solid var(--line);
   border-radius: 50%;
   background: var(--panel);
@@ -351,15 +355,17 @@ html {
 
 .gallery .member-profile-heading {
   display: grid;
-  grid-template-columns: clamp(96px, 13vw, 150px) minmax(0, 1fr);
+  grid-template-columns: clamp(96px, 12vw, 150px) minmax(0, 1fr);
+  grid-template-rows: auto 1fr;
   align-items: start;
-  gap: clamp(16px, 3vw, 40px);
+  gap: 14px clamp(18px, 3.2vw, 42px);
   padding-block: clamp(16px, 2.5vw, 30px);
   margin: 0;
   border-block-start: 1px solid var(--line);
 }
 
 .gallery .member-profile-heading > :is(.member-photo, .member-monogram) {
+  grid-row: 1 / span 2;
   inline-size: 100%;
   block-size: auto;
   aspect-ratio: 4 / 5;
@@ -376,20 +382,18 @@ html {
   font-size: clamp(1.75rem, 4vw, 3rem);
 }
 
-.gallery .member-profile-copy > .institution {
-  margin: 0 0 4px;
-  font-size: .75rem;
-  font-weight: 650;
-}
-
 .gallery .member-profile-copy > h1 {
-  margin: 0 0 5px;
-  font-size: clamp(1.65rem, 3.4vw, 2.75rem);
+  margin: 0 0 7px;
+  font-size: clamp(1.65rem, 3vw, 2.5rem);
   font-weight: 650;
   line-height: 1.12;
 }
 
-.gallery .member-profile-position,
+.gallery .member-profile-position {
+  font-size: clamp(.875rem, 1.15vw, 1rem);
+  line-height: 1.5;
+}
+
 .gallery .member-profile .member-bio {
   font-size: .9375rem;
   line-height: 1.65;
@@ -415,8 +419,9 @@ html {
 }
 
 .gallery .member-profile .member-bio {
-  max-inline-size: 66ch;
-  margin-block-start: 12px;
+  grid-column: 2;
+  max-inline-size: 70ch;
+  margin: 0;
 }
 
 .gallery .member-publications {
@@ -424,6 +429,8 @@ html {
 }
 
 .gallery .member-publications > .section-heading {
+  flex-wrap: wrap;
+  gap: 8px 16px;
   margin-block-end: 12px;
 }
 
@@ -438,7 +445,20 @@ html {
 
 @media (max-width: 540px) {
   .gallery .member-profile-heading {
-    grid-template-columns: 76px minmax(0, 1fr);
+    grid-template-columns: 84px minmax(0, 1fr);
+    grid-template-rows: auto;
+  }
+
+  .gallery .member-profile-heading > :is(.member-photo, .member-monogram) {
+    grid-row: 1;
+  }
+
+  .gallery .member-profile-copy {
+    align-self: center;
+  }
+
+  .gallery .member-profile .member-bio {
+    grid-column: 1 / -1;
   }
 
   .gallery .member-profile .member-links {

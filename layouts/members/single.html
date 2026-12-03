@@ -9,7 +9,6 @@
       <div class="member-monogram" aria-hidden="true">{{ substr .Title 0 1 }}</div>
     {{ end }}
     <div class="member-profile-copy">
-      {{ with .Params.role }}<p class="institution">{{ . }}</p>{{ end }}
       <h1>{{ .Title }}</h1>
       {{ with .Params.position }}<p class="member-profile-position">{{ . }}</p>{{ end }}
       {{ if or .Params.homepage .Params.github .Params.dblp .Params.scholar .Params.email .Params.email_display }}
@@ -22,8 +21,8 @@
           {{ with .Params.email_display }}<span>{{ . }}</span>{{ end }}
         </div>
       {{ end }}
-      {{ with .Content }}<div class="member-bio prose">{{ . }}</div>{{ end }}
     </div>
+    {{ with .Content }}<div class="member-bio prose">{{ . }}</div>{{ end }}
   </header>
   {{ if $papers }}
     <section class="member-publications">

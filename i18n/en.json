@@ -105,7 +105,7 @@
     "other": "Sorted by publication count"
   },
   "ui_039": {
-    "other": "Profile"
+    "other": "Details"
   },
   "ui_040": {
     "other": "Website"
@@ -679,7 +679,7 @@
     "other": "Faculty"
   },
   "teamMembers": {
-    "other": "Students"
+    "other": "Members"
   },
   "publicationAuthorRoles": {
     "other": "Author roles"

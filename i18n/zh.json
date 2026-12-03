@@ -105,7 +105,7 @@
     "other": "按论文数量排序"
   },
   "ui_039": {
-    "other": "个人介绍"
+    "other": "详细信息"
   },
   "ui_040": {
     "other": "主页"
@@ -639,7 +639,7 @@
     "other": "代码主页"
   },
   "dblpProfile": {
-    "other": "书目索引"
+    "other": "DBLP"
   },
   "publicationAccepted": {
     "other": "已录用"
@@ -678,7 +678,7 @@
     "other": "教师"
   },
   "teamMembers": {
-    "other": "学生"
+    "other": "成员"
   },
   "publicationAuthorRoles": {
     "other": "作者标注"

@@ -3,7 +3,7 @@
 {{- $memberMap := dict -}}
 {{- range sort (where site.RegularPages "Section" "members") "Params.order" -}}
   {{- $p := .Params -}}
-  {{- $member := dict "id" $p.member_id "name" .Title "name_en" ($p.name_en | default "") "role" ($p.role | default "") "position" ($p.position | default "") "email" ($p.email | default "") "homepage" ($p.homepage | default "") "github" ($p.github | default "") "scholar" ($p.scholar | default "") "dblp" ($p.dblp | default "") "photo" ($p.photo | default "") "bio" .RawContent "url" .RelPermalink "author_names" ($p.author_names | default slice) "group" ($p.group | default "faculty") "cohort" ($p.cohort | default "") "degree" ($p.degree | default "") "research" ($p.research | default "") "organization" ($p.organization | default "") "organization_url" ($p.organization_url | default "") -}}
+  {{- $member := dict "id" $p.member_id "name" .Title "name_en" ($p.name_en | default "") "role" ($p.role | default "") "position" ($p.position | default "") "email" ($p.email | default "") "homepage" ($p.homepage | default "") "github" ($p.github | default "") "scholar" ($p.scholar | default "") "dblp" ($p.dblp | default "") "photo" ($p.photo | default "") "bio" ($p.summary | default .RawContent) "url" .RelPermalink "author_names" ($p.author_names | default slice) "group" ($p.group | default "faculty") "cohort" ($p.cohort | default "") "degree" ($p.degree | default "") "research" ($p.research | default "") "organization" ($p.organization | default "") "organization_url" ($p.organization_url | default "") -}}
   {{- $members = $members | append $member -}}
   {{- $memberMap = merge $memberMap (dict $p.member_id $member) -}}
 {{- end -}}
