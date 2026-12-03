@@ -116,8 +116,10 @@ html[data-theme="dark"] .gallery:not(.home-page) .site-header {
 }
 
 .gallery .project-summary {
-  max-inline-size: 64rem;
-  margin-block: clamp(24px, 4vw, 48px) 0;
+  max-inline-size: 46rem;
+  margin-block: clamp(24px, 3.2vw, 40px) 0;
+  font-size: clamp(1rem, 1.25vw, 1.0625rem);
+  line-height: 1.7;
   margin-inline: auto;
 }
 
@@ -140,14 +142,68 @@ html[data-theme="dark"] .gallery:not(.home-page) .site-header {
 }
 
 .gallery .project-index-header {
+  inline-size: 88%;
   padding-block-end: 0;
 }
 
-.gallery :is(.chapter-steps, .project-article-heading) .project-chapter-title {
-  font-size: clamp(30px, 4vw, 57px);
-  font-weight: 400;
+.gallery .chapter-steps .project-chapter-title {
+  font-size: clamp(30px, 3.05vw, 44px);
+  font-weight: 600;
   line-height: 1.15;
-  letter-spacing: -.035em;
+  letter-spacing: -.025em;
+  text-wrap: balance;
+}
+
+.gallery .project-exhibit .chapter-steps .text-link {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 44px;
+  padding-block: 0;
+  color: var(--accent);
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.gallery .project-article {
+  padding-block-start: clamp(22px, 3.2vw, 44px);
+}
+
+.gallery .project-article > .breadcrumb {
+  margin-block-end: clamp(16px, 2vw, 26px);
+}
+
+.gallery .project-article-heading {
+  max-inline-size: 52rem;
+  margin: 0 auto clamp(22px, 3vw, 34px);
+  text-align: center;
+}
+
+.gallery .project-article-heading .project-chapter-title {
+  margin: 0;
+  font-size: clamp(2rem, 4.15vw, 3.5rem);
+  font-weight: 620;
+  line-height: 1.1;
+  letter-spacing: -.03em;
+  text-wrap: balance;
+}
+
+.gallery .project-lead {
+  max-inline-size: 36em;
+  margin: clamp(9px, 1.3vw, 16px) auto 0;
+  color: var(--muted);
+  font-size: clamp(1.0625rem, 1.55vw, 1.375rem);
+  font-weight: 500;
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+
+.gallery .project-article .project-cover {
+  max-block-size: min(520px, 60svh);
+}
+
+.gallery .project-article :is(.project-related, .project-resources) > h2 {
+  font-size: clamp(1.5rem, 2.2vw, 2rem);
+  font-weight: 620;
 }
 
 .gallery .team-index .director-feature .member-card {
@@ -279,7 +335,11 @@ html[data-theme="dark"] .gallery:not(.home-page) .site-header {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .gallery :is(.chapter-steps, .project-article-heading) .project-chapter-title {
-    font-size: clamp(28px, 7vw, 42px);
+  .gallery .chapter-steps .project-chapter-title {
+    font-size: clamp(1.625rem, 6.8vw, 1.875rem);
+  }
+
+  .gallery .project-article-heading .project-chapter-title {
+    font-size: clamp(2rem, 8.5vw, 2.125rem);
   }
 }

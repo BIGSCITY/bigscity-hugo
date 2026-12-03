@@ -1,4 +1,6 @@
-{{ define "main" }}{{ $catalog := partial "catalog.html" . }}<article class="project-article wrap"><a class="breadcrumb" href="{{ partial "local-url.html" "/projects/" }}">← {{ i18n "ui_006" }}</a><header class="project-article-heading"><h1 class="project-chapter-title">{{ .Params.chapter_title | default .Title }}</h1></header><img class="project-cover" style="view-transition-name: project-{{ .Params.key }}" src="/art/{{ .Params.key }}-cover.webp" alt="{{ .Params.cover_alt }}" width="1536" height="1024"><div class="project-summary prose">{{ .Content }}</div>
+{{ define "main" }}{{ $catalog := partial "catalog.html" . }}<article class="project-article wrap"><a class="breadcrumb" href="{{ partial "local-url.html" "/projects/" }}">← {{ i18n "ui_006" }}</a><header class="project-article-heading"><h1 class="project-chapter-title">{{ .Params.chapter_title | default .Title }}</h1>
+{{ with .Params.description }}<p class="project-lead">{{ . }}</p>{{ end }}
+</header><img class="project-cover" style="view-transition-name: project-{{ .Params.key }}" src="/art/{{ .Params.key }}-cover.webp" alt="{{ .Params.cover_alt }}" width="1536" height="1024"><div class="project-summary prose">{{ .Content }}</div>
 {{ $sections := slice }}
 {{ with where $catalog.papers "project" .Params.key }}
   {{ $sections = $sections | append (dict "label" "ui_050" "papers" .) }}
