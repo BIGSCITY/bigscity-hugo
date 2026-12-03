@@ -1,10 +1,10 @@
 {
-  "title": "AI for Enterprise Management",
+  "title": "AI for Management",
   "key": "owm",
   "order": 2,
   "category": "Ontology-based world models",
   "cover_alt": "Production lines, mobile robots, and a scheduling display in an automated factory. AI-generated illustration.",
-  "category_en": "AI FOR ENTERPRISE MANAGEMENT",
+  "category_en": "AI FOR MANAGEMENT",
   "description": "We study enterprise knowledge, business processes, and operational data to understand how AI can support analysis and management decisions.",
   "tags": [
     "Enterprise knowledge",

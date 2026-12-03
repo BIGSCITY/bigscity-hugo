@@ -1,10 +1,10 @@
 {
-  "title": "Embodied Intelligence for Services",
+  "title": "Agentic Embodied AI",
   "key": "voltron",
   "order": 3,
   "category": "Embodied intelligence",
   "cover_alt": "A humanoid service robot picking up apples by a supermarket produce shelf. AI-generated illustration.",
-  "category_en": "EMBODIED INTELLIGENCE FOR SERVICES",
+  "category_en": "AGENTIC EMBODIED AI",
   "description": "We study how embodied agents perceive their surroundings, understand tasks, plan actions, and respond to feedback in service settings.",
   "tags": [
     "Embodied intelligence",

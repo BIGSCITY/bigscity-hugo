@@ -1,10 +1,10 @@
 {
-  "title": "AI for Operations Research",
+  "title": "AI-native Operations Research",
   "key": "aior",
   "order": 4,
   "category": "AI-driven combinatorial optimization",
   "cover_alt": "A teal profile layered with a decision tree, candidate routes, and task schedules. AI-generated illustration.",
-  "category_en": "AI FOR OPERATIONS RESEARCH",
+  "category_en": "AI-NATIVE OPERATIONS RESEARCH",
   "description": "We combine machine learning and operations research to study routing, scheduling, and resource allocation under complex constraints.",
   "tags": [
     "Combinatorial optimization",

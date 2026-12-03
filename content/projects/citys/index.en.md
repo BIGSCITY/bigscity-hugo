@@ -1,10 +1,10 @@
 {
-  "title": "AI for Urban Management",
+  "title": "Urban Computing",
   "key": "citys",
   "order": 1,
   "category": "Urban systems",
   "cover_alt": "City waterfront at dusk with blue data trails along the water. AI-generated illustration.",
-  "category_en": "AI FOR URBAN MANAGEMENT",
+  "category_en": "URBAN COMPUTING",
   "description": "We use urban data and spatiotemporal models to study traffic, mobility, and city operations and inform management decisions.",
   "tags": [
     "Urban computing",

@@ -591,19 +591,19 @@
     "other": "Statistical Tests for Replacing Human Decision Makers with Algorithms"
   },
   "ui_211": {
-    "other": "Smart City Big Data Intelligence Lab. Innovative AI and Big Data Technologies for Smarter Management, Production, Services, and Living in Modern Cities."
+    "other": "BIGSCity Lab · Bigdata Intelligence research Group on Smart Cities. Innovative AI and Big Data Technologies for Smarter Management, Production, Services, and Living in Modern Cities."
   },
   "ui_212": {
-    "other": "AI for Urban Management"
+    "other": "Urban Computing"
   },
   "ui_213": {
-    "other": "AI for Enterprise Management"
+    "other": "AI for Management"
   },
   "ui_214": {
-    "other": "Embodied Intelligence for Services"
+    "other": "Agentic Embodied AI"
   },
   "ui_215": {
-    "other": "AI for Operations Research"
+    "other": "AI-native Operations Research"
   },
   "paperCount": {
     "one": "{{ .Count }} paper",

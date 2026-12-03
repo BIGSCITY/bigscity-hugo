@@ -1,5 +1,5 @@
 baseURL = 'http://localhost:1313/'
-title = 'Smart City Big Data Intelligence Lab'
+title = 'BIGSCity Lab · Bigdata Intelligence research Group on Smart Cities'
 defaultContentLanguage = 'zh'
 disableKinds = ['taxonomy', 'term', 'RSS', 'sitemap']
 publishDir = 'dist'
@@ -69,11 +69,9 @@ target = 'assets/paper-figures'
 [languages.zh]
   locale = 'zh-CN'
   label = '中文'
-  title = '智慧城市大数据智能实验室'
   weight = 1
 
 [languages.en]
   locale = 'en'
   label = 'English'
-  title = 'Smart City Big Data Intelligence Lab'
   weight = 2

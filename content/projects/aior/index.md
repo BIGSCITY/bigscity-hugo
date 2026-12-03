@@ -1,11 +1,10 @@
 {
-  "chapter_title": "AI + 运筹优化",
-  "title": "人工智能与运筹优化",
+  "title": "AI 原生运筹学",
   "key": "aior",
   "order": 4,
   "category": "人工智能驱动的组合优化",
   "cover_alt": "青绿色人物侧影与决策树、候选路径和任务排程图叠合（人工智能生成场景示意）",
-  "category_en": "AI FOR OPERATIONS RESEARCH",
+  "category_en": "AI-NATIVE OPERATIONS RESEARCH",
   "description": "结合机器学习与运筹优化，研究路径规划、任务调度和复杂约束下的资源分配。",
   "tags": [
     "组合优化",
