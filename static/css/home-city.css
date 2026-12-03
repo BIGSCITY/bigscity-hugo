@@ -96,20 +96,25 @@ html[data-theme="dark"] .city-hero-brushes {
 }
 
 .city-hero-art {
-  display: block;
+  --hero-light-image: url("../art/home-city-transparent-light-1200.webp");
+  --hero-dark-image: url("../art/home-city-transparent-dark-1200.webp");
   inline-size: min(100%, 46rem, 79svh);
-  block-size: auto;
+  aspect-ratio: 1586 / 992;
   margin-inline: auto;
+  background: var(--hero-light-image) center / contain no-repeat;
 }
 
-.city-hero-art-dark,
-html[data-theme="dark"] .city-hero-art-light {
-  display: none;
-}
-
-html[data-theme="dark"] .city-hero-art-dark {
-  display: block;
+html[data-theme="dark"] .city-hero-art {
   inline-size: min(100%, 48rem, 82svh);
+  aspect-ratio: 1752 / 897;
+  background-image: var(--hero-dark-image);
+}
+
+@media (max-width: 700px) {
+  .city-hero-art {
+    --hero-light-image: url("../art/home-city-transparent-light-680.webp");
+    --hero-dark-image: url("../art/home-city-transparent-dark-680.webp");
+  }
 }
 
 html[data-theme="dark"] .city-hero {

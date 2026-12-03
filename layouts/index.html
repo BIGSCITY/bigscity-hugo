@@ -8,8 +8,7 @@
 </div>
 <section class="city-hero" aria-labelledby="hero-title">
   <div class="city-hero-feature">
-    <img class="city-hero-art city-hero-art-light" src="{{ "art/home-city-transparent-light.webp" | relURL }}" width="1586" height="992" alt="" fetchpriority="high">
-    <img class="city-hero-art city-hero-art-dark" src="{{ "art/home-city-transparent-dark.webp" | relURL }}" width="1752" height="897" alt="">
+    <div class="city-hero-art" aria-hidden="true"></div>
     <h1 id="hero-title">{{ site.Params.labDisplayName }}</h1>
     <p class="city-hero-name">{{ .Title }}</p>
     <p class="city-hero-intro">{{ .Params.intro }}</p>
