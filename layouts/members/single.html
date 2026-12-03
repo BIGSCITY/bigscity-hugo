@@ -10,19 +10,25 @@
     {{ end }}
     <div class="member-profile-copy">
       <h1>{{ .Title }}</h1>
-      {{ with .Params.position }}<p class="member-profile-position">{{ . }}</p>{{ end }}
-      {{ if or .Params.homepage .Params.github .Params.dblp .Params.scholar .Params.email .Params.email_display }}
-        <div class="member-links">
-          {{ with .Params.homepage }}<a href="{{ . }}" target="_blank" rel="noopener">{{ i18n "ui_044" }}</a>{{ end }}
-          {{ with .Params.github }}<a href="{{ . }}" target="_blank" rel="noopener">{{ i18n "githubProfile" }}</a>{{ end }}
-          {{ with .Params.dblp }}<a href="{{ . }}" target="_blank" rel="noopener">{{ i18n "dblpProfile" }}</a>{{ end }}
-          {{ with .Params.scholar }}<a href="{{ . }}" target="_blank" rel="noopener">{{ i18n "ui_220" }}</a>{{ end }}
-          {{ with .Params.email }}<a href="mailto:{{ . }}">{{ i18n "ui_041" }}</a>{{ end }}
-          {{ with .Params.email_display }}<span>{{ . }}</span>{{ end }}
-        </div>
-      {{ end }}
+      {{ with .Params.organization | default .Params.position }}<p class="member-profile-fact">{{ . }}</p>{{ end }}
+      {{ with .Params.degree }}<p class="member-profile-fact">{{ . }}</p>{{ end }}
+      {{ with .Params.research }}<p class="member-profile-fact"><strong>{{ i18n "publicationTopic" }}</strong> {{ . }}</p>{{ end }}
     </div>
-    {{ with .Content }}<div class="member-bio prose">{{ . }}</div>{{ end }}
+    <div class="member-profile-detail">
+      {{ with .Content }}<div class="member-bio prose">{{ . }}</div>{{ end }}
+      <div class="member-links">
+        {{ with .Params.homepage }}
+          <a class="member-homepage" href="{{ . }}" target="_blank" rel="noopener">{{ i18n "ui_044" }}</a>
+        {{ else }}
+          <button class="member-homepage" type="button" disabled>{{ i18n "ui_044" }}</button>
+        {{ end }}
+        {{ with .Params.github }}<a href="{{ . }}" target="_blank" rel="noopener">{{ i18n "githubProfile" }}</a>{{ end }}
+        {{ with .Params.dblp }}<a href="{{ . }}" target="_blank" rel="noopener">{{ i18n "dblpProfile" }}</a>{{ end }}
+        {{ with .Params.scholar }}<a href="{{ . }}" target="_blank" rel="noopener">{{ i18n "ui_220" }}</a>{{ end }}
+        {{ with .Params.email }}<a href="mailto:{{ . }}">{{ i18n "ui_041" }}</a>{{ end }}
+        {{ with .Params.email_display }}<span>{{ . }}</span>{{ end }}
+      </div>
+    </div>
   </header>
   {{ if $papers }}
     <section class="member-publications">

@@ -389,28 +389,48 @@ html {
   line-height: 1.12;
 }
 
-.gallery .member-profile-position {
+.gallery .member-profile-fact {
+  margin: 0;
   font-size: clamp(.875rem, 1.15vw, 1rem);
   line-height: 1.5;
 }
 
+.gallery .member-profile-fact + .member-profile-fact {
+  margin-block-start: 2px;
+}
+
+.gallery .member-profile-fact strong {
+  font-weight: 650;
+}
+
+.gallery .member-profile-detail {
+  grid-column: 2;
+  min-inline-size: 0;
+}
+
 .gallery .member-profile .member-bio {
+  max-inline-size: 50rem;
+  margin: 0;
   font-size: .9375rem;
   line-height: 1.65;
 }
 
-.gallery .member-profile-position,
 .gallery .member-profile .member-bio > :last-child {
   margin-block-end: 0;
 }
 
 .gallery .member-profile .member-links {
+  align-items: center;
   gap: 4px 15px;
-  margin-block-start: 8px;
+  margin-block-start: 0;
   font-size: .8125rem;
 }
 
-.gallery .member-profile .member-links a {
+.gallery .member-profile .member-bio + .member-links {
+  margin-block-start: 12px;
+}
+
+.gallery .member-profile .member-links a:not(.member-homepage) {
   color: var(--accent);
 }
 
@@ -418,10 +438,24 @@ html {
   text-decoration: underline;
 }
 
-.gallery .member-profile .member-bio {
-  grid-column: 2;
-  max-inline-size: 70ch;
-  margin: 0;
+.gallery .member-profile .member-homepage {
+  min-block-size: 32px;
+}
+
+.gallery .member-homepage::before {
+  content: "";
+  flex: none;
+  inline-size: 1em;
+  block-size: 1em;
+  background: currentColor;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='white' stroke-width='1.45' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m1.5 7.5 6.5-5 6.5 5M3.5 6v7.5h3v-4h3v4h3V6'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+
+.gallery .member-profile .member-homepage:disabled {
+  color: var(--muted);
+  background: var(--panel);
+  border-color: var(--line);
+  cursor: default;
 }
 
 .gallery .member-publications {
@@ -457,7 +491,7 @@ html {
     align-self: center;
   }
 
-  .gallery .member-profile .member-bio {
+  .gallery .member-profile-detail {
     grid-column: 1 / -1;
   }
 
