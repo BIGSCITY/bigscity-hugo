@@ -415,7 +415,8 @@ html[data-theme="light"] .gallery .publication-app {
   gap: 7px;
 }
 
-.gallery .publication-app .authors :is(.author-director, .author-member) {
+.gallery .publication-app .authors .author-director,
+.gallery .member-publications .publication-app .authors .author-member {
   font-weight: 650;
 }
 
@@ -423,11 +424,11 @@ html[data-theme="light"] .gallery .publication-app {
   color: var(--accent);
 }
 
-.gallery .publication-app .authors .author-member {
+.gallery .member-publications .publication-app .authors .author-member {
   color: #a78bfa;
 }
 
-html[data-theme="light"] .gallery .publication-app .authors .author-member {
+html[data-theme="light"] .gallery .member-publications .publication-app .authors .author-member {
   color: #6743ad;
 }
 

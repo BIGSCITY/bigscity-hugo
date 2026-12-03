@@ -6,8 +6,7 @@
   "degree": "硕士研究生",
   "research": "时空数据挖掘",
   "organization": "北京航空航天大学计算机学院",
-  "position": "硕士研究生 · 北京航空航天大学计算机学院",
-  "photo": "/photos/yongyao-wang.png"
+  "position": "硕士研究生 · 北京航空航天大学计算机学院"
 }
 
 王永瑶现于北京航空航天大学计算机学院攻读硕士学位，研究方向为时空数据挖掘。

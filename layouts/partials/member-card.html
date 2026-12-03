@@ -13,6 +13,12 @@
     {{ with .bio }}<div class="member-card-bio">{{ . | markdownify }}</div>{{ end }}
     <div class="member-links">
       <a class="member-details-link" href="{{ .url }}">{{ i18n "ui_039" }}</a>
+      {{ with .dblp }}
+        <a class="member-resource member-dblp" href="{{ . }}" target="_blank" rel="noopener">{{ i18n "dblpProfile" }}</a>
+      {{ end }}
+      {{ with .scholar }}
+        <a class="member-resource member-scholar" href="{{ . }}" target="_blank" rel="noopener">{{ i18n "ui_220" }}</a>
+      {{ end }}
     </div>
   </div>
 </article>

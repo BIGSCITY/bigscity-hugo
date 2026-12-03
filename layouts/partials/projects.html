@@ -2,9 +2,11 @@
 {{ if $projects }}
 <section class="wrap chapter-experience" id="research-exhibits" aria-labelledby="projects-title">
   <div class="chapter-visual">
-    {{ with index $projects 0 }}
-    <img class="chapter-cover" data-chapter-cover src="{{ printf "art/%s-cover.webp" .Params.key | relURL }}" alt="{{ .Params.cover_alt }}" width="1536" height="1024">
-    {{ end }}
+    <div class="chapter-cover chapter-cover-stage" data-chapter-cover>
+      {{ range $i, $project := $projects }}
+      <img class="chapter-cover-slide{{ if eq $i 0 }} active{{ end }}" data-chapter-slide="chapter-{{ .Params.order }}" src="{{ printf "art/%s-cover.webp" .Params.key | relURL }}" alt="{{ .Params.cover_alt }}" width="1536" height="1024"{{ if gt $i 0 }} aria-hidden="true"{{ end }}>
+      {{ end }}
+    </div>
     <div class="chapter-head">
       <span data-chapter-title>{{ with index $projects 0 }}{{ .Params.chapter_title | default .Title }}{{ end }}</span>
       <nav class="chapter-nav" aria-label="{{ i18n "ui_006" }}">

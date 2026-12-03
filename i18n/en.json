@@ -594,7 +594,7 @@
     "other": "Statistical Tests for Replacing Human Decision Makers with Algorithms"
   },
   "ui_211": {
-    "other": "BIGSCity · Bigdata Intelligence research Group on Smart Cities. Innovative AI and Big Data Technologies for Smarter Management, Production, Services, and Living in Modern Cities."
+    "other": "BIGSCity · Big Data Intelligence Group for Smart Cities. Innovative AI and Big Data Technologies for Smarter Management, Production, Services, and Living in Modern Cities."
   },
   "ui_212": {
     "other": "Urban Computing"
@@ -679,7 +679,7 @@
     "other": "View project"
   },
   "teamFaculty": {
-    "other": "Faculty"
+    "other": "Director"
   },
   "teamMembers": {
     "other": "Members"
@@ -701,5 +701,8 @@
   },
   "publicationAll": {
     "other": "All"
+  },
+  "navJoin": {
+    "other": "Join Us"
   }
 }

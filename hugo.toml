@@ -1,5 +1,5 @@
 baseURL = 'http://localhost:1313/'
-title = 'BIGSCity · Bigdata Intelligence research Group on Smart Cities'
+title = 'BIGSCity · Big Data Intelligence Group for Smart Cities'
 defaultContentLanguage = 'zh'
 defaultContentLanguageInSubdir = true
 disableDefaultLanguageRedirect = true

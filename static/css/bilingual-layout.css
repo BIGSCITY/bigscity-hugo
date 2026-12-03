@@ -4,31 +4,67 @@ html {
 
 .gallery {
   --site-header-font: Manrope, "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  position: relative;
+  isolation: isolate;
 }
 
 .gallery .site-header {
   --type-font: var(--site-header-font);
   block-size: 78px;
   border-block-end: 0;
-  background: var(--bg);
+  background: transparent;
+  -webkit-backdrop-filter: none;
   backdrop-filter: none;
+}
+
+.gallery:not(.home-page) .site-header::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 -32px 0;
+  z-index: -1;
+  pointer-events: none;
+  background: linear-gradient(
+    to bottom,
+    color-mix(in srgb, var(--bg) 92%, transparent) 0%,
+    color-mix(in srgb, var(--bg) 76%, transparent) 56%,
+    transparent 100%
+  );
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  -webkit-mask-image: linear-gradient(to bottom, black 56%, transparent 100%);
+  mask-image: linear-gradient(to bottom, black 56%, transparent 100%);
+  opacity: 0;
+  transition: opacity .24s ease;
+}
+
+.gallery:not(.home-page) .site-header.is-scrolled::before {
+  opacity: 1;
 }
 
 .gallery .site-header .brand {
   display: inline-flex;
   align-items: center;
-  gap: 11px;
+  gap: 10px;
   min-block-size: 44px;
 }
 
 .gallery .site-header .brand-icon {
-  inline-size: 44px;
+  display: block;
+  flex: none;
+  inline-size: 36px;
   block-size: auto;
 }
 
-.gallery .site-header .brand-wordmark {
-  inline-size: 124px;
-  block-size: auto;
+html:not([data-theme="dark"]) .gallery .site-header .brand-icon-dark {
+  display: none;
+}
+
+html[data-theme="dark"] .gallery .site-header .brand-icon-light {
+  display: none;
+}
+
+.gallery .site-header .brand-wordmark-text {
+  line-height: 1;
 }
 
 .gallery .site-header .main-nav {
@@ -103,11 +139,7 @@ html {
   }
 
   .gallery .site-header .brand-icon {
-    inline-size: 31px;
-  }
-
-  .gallery .site-header .brand-wordmark {
-    inline-size: clamp(66px, 21vw, 100px);
+    inline-size: 30px;
   }
 }
 
@@ -115,6 +147,15 @@ html {
   .gallery .site-header {
     gap: 6px;
     padding-inline: 4%;
+  }
+
+  .gallery .site-header .brand {
+    font-size: 21px;
+    letter-spacing: -.04em;
+  }
+
+  .gallery .site-header .brand-icon {
+    inline-size: 26px;
   }
 }
 
@@ -280,14 +321,16 @@ html {
 }
 
 .gallery .student-profile-link {
-  display: grid;
-  grid-template-rows: auto 1fr;
+  display: flex;
+  align-items: center;
+  gap: 12px;
   min-inline-size: 0;
-  padding: 8px;
+  padding: 10px 14px;
   border: 1px solid var(--line);
   border-radius: 12px;
   background: var(--panel);
   color: var(--ink);
+  transition: border-color 0.2s ease, color 0.2s ease;
 }
 
 .gallery .student-profile-link:is(:hover, :focus-visible) {
@@ -297,46 +340,41 @@ html {
 
 .gallery .student-portrait {
   position: relative;
-  display: block;
-  aspect-ratio: 4 / 5;
+  flex: none;
+  display: grid;
+  place-items: center;
+  inline-size: 38px;
+  block-size: 38px;
   overflow: hidden;
   border: 1px solid var(--line);
-  border-radius: 7px;
+  border-radius: 50%;
+  background: var(--bg);
 }
 
 .gallery .student-profile-name {
-  align-self: center;
-  padding: 13px 4px;
-  text-align: center;
-  font-size: clamp(16px, 1.35vw, 20px);
-  font-weight: 650;
+  min-inline-size: 0;
+  padding: 0;
+  text-align: start;
+  font-size: clamp(14.5px, 1.15vw, 16px);
+  font-weight: 600;
   line-height: 1.3;
   overflow-wrap: anywhere;
 }
 
 .gallery .student-portrait .student-photo {
-  position: absolute;
-  inset: 0;
   inline-size: 100%;
   block-size: 100%;
   object-fit: cover;
 }
 
 .gallery .student-portrait .member-avatar {
-  --avatar-size: clamp(52px, 6vw, 82px);
-  position: absolute;
-  inset: 0;
   display: grid;
   place-items: center;
-  inline-size: var(--avatar-size);
-  block-size: var(--avatar-size);
-  margin: auto;
-  border: 1px solid var(--line);
-  border-radius: 50%;
-  background: var(--panel);
+  inline-size: 100%;
+  block-size: 100%;
   color: var(--muted);
-  font-size: clamp(24px, 3vw, 38px);
-  font-weight: 500;
+  font-size: 0.95rem;
+  font-weight: 600;
 }
 
 @media (max-width: 1050px) {
@@ -471,9 +509,61 @@ html {
   margin-block-end: 0;
 }
 
+.gallery .member-card .member-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 10px;
+}
+
 .gallery .member-card .member-details-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-inline-end: 8px;
+  color: var(--accent);
   font-size: 1rem;
   font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1.5px;
+  text-decoration-color: color-mix(in srgb, currentColor 38%, transparent);
+  transition: text-decoration-color 0.2s ease;
+}
+
+.gallery .member-card .member-details-link::after {
+  content: "→";
+  font-size: 0.95em;
+  transition: transform 0.2s ease;
+}
+
+.gallery .member-card .member-details-link:is(:hover, :focus-visible) {
+  text-decoration-color: currentColor;
+}
+
+.gallery .member-card .member-details-link:is(:hover, :focus-visible)::after {
+  transform: translateX(3px);
+}
+
+.gallery .member-card .member-resource {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-block-size: 30px;
+  padding: 4px 11px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--panel);
+  color: var(--muted);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  line-height: 1.2;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.gallery .member-card .member-resource:is(:hover, :focus-visible) {
+  border-color: var(--accent);
+  color: var(--accent);
 }
 
 .gallery .member-profile .member-links {
@@ -586,5 +676,206 @@ html {
 
   .gallery .member-profile .member-links {
     overflow-wrap: anywhere;
+  }
+}
+
+/* Site-wide oil-paint brushstroke ambient backdrop */
+.city-hero-brushes {
+  display: block;
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.city-hero-brushes span {
+  position: absolute;
+  display: block;
+  background-size: 100% 100%;
+}
+
+.city-brush-left {
+  inset-block-start: -44px;
+  inset-inline-start: 0;
+  inline-size: clamp(380px, 46vw, 720px);
+  aspect-ratio: 433 / 138;
+  background-image: url("../art/home-day-brush-left.webp");
+  mask-image: linear-gradient(to right, black 50%, transparent), linear-gradient(to bottom, black 42%, transparent);
+  mask-composite: intersect;
+}
+
+.city-brush-right {
+  inset-block-end: min(11vw, 175px);
+  inset-inline-end: 0;
+  inline-size: clamp(86px, 9.5vw, 160px);
+  aspect-ratio: 87 / 255;
+  background-image: url("../art/home-day-brush-right.webp");
+  mask-image: linear-gradient(to left, black, transparent), linear-gradient(to bottom, transparent, black 16%, black 83%, transparent);
+  mask-composite: intersect;
+}
+
+.city-brush-bottom {
+  inset-block-end: 0;
+  inset-inline-end: 0;
+  inline-size: clamp(540px, 78vw, 1280px);
+  aspect-ratio: 916 / 220;
+  background-image: url("../art/home-day-brush-bottom.webp");
+  mask-image: linear-gradient(to top, black 52%, transparent), linear-gradient(to left, black 72%, transparent);
+  mask-composite: intersect;
+}
+
+html[data-theme="light"] .city-hero-brushes {
+  opacity: .92;
+  mix-blend-mode: multiply;
+}
+
+html[data-theme="dark"] .city-brush-left {
+  background-image: url("../art/home-night-brush-left.webp");
+}
+
+html[data-theme="dark"] .city-brush-right {
+  background-image: url("../art/home-night-brush-right.webp");
+}
+
+html[data-theme="dark"] .city-brush-bottom {
+  aspect-ratio: 916 / 170;
+  background-image: url("../art/home-night-brush-bottom.webp");
+  mask-image: linear-gradient(to top, black 48%, transparent), linear-gradient(to left, black 72%, transparent);
+}
+
+/* Inner pages (publications, projects, team, etc.): fixed & gently softened */
+body.gallery:not(.home-page) .city-hero-brushes {
+  position: fixed;
+  filter: blur(9px);
+}
+
+html[data-theme="light"] body.gallery:not(.home-page) .city-hero-brushes {
+  opacity: .85;
+}
+
+html[data-theme="dark"] body.gallery:not(.home-page) .city-hero-brushes {
+  opacity: .88;
+}
+
+/* Join Us page */
+.gallery .join-page {
+  max-inline-size: 980px;
+}
+
+.gallery .join-subtitle {
+  margin: 12px 0 0;
+  color: var(--muted);
+  font-size: clamp(1rem, 1.4vw, 1.18rem);
+  font-weight: 500;
+}
+
+.gallery .join-areas {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 26px 0 32px;
+}
+
+.gallery .join-area-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 7px 15px;
+  border-radius: 999px;
+  border: 1px solid color-mix(in srgb, var(--accent) 28%, var(--line));
+  background: color-mix(in srgb, var(--panel) 76%, transparent);
+  color: var(--accent);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.gallery .join-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  margin-block-start: 28px;
+}
+
+.gallery .join-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 28px 30px;
+  border: 1px solid color-mix(in srgb, var(--line) 82%, transparent);
+  border-radius: 18px;
+  background: color-mix(in srgb, var(--panel) 78%, transparent);
+}
+
+.gallery .join-card-tag {
+  margin: 0;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: .04em;
+  text-transform: uppercase;
+}
+
+.gallery .join-card h2 {
+  margin: 0;
+  color: var(--ink);
+  font-size: clamp(1.12rem, 1.5vw, 1.32rem);
+  font-weight: 650;
+  line-height: 1.4;
+}
+
+.gallery .join-card-body {
+  margin: 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+.gallery .join-inline-email {
+  color: var(--accent);
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--accent) 45%, transparent);
+  text-underline-offset: 3px;
+}
+
+.gallery .join-inline-email:hover {
+  text-decoration-color: currentColor;
+}
+
+.gallery .join-contact {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px 14px;
+  margin-block-start: 24px;
+}
+
+.gallery .join-contact-label {
+  color: var(--muted);
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.gallery .join-email-text {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 42px;
+  padding: 8px 20px;
+  border-radius: 999px;
+  background: var(--accent);
+  color: var(--theme-on-accent, #ffffff);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+@media (max-width: 760px) {
+  .gallery .join-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .gallery .join-card {
+    padding: 22px 20px;
   }
 }

@@ -79,3 +79,10 @@ document.querySelectorAll('[data-paper-browser]').forEach(browser => {
   update();
   if(location.hash.startsWith('#paper-'))requestAnimationFrame(()=>document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView({block:'center'}));
 });
+(() => {
+  const header = document.querySelector('.site-header');
+  if (!header) return;
+  const syncHeader = () => header.classList.toggle('is-scrolled', window.scrollY > 12);
+  syncHeader();
+  window.addEventListener('scroll', syncHeader, {passive: true});
+})();

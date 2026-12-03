@@ -1,11 +1,6 @@
 {{ define "main" }}
 {{ if eq site.Language.Lang "zh" }}{{ partial "chinese-legacy-urls.html" . }}{{ end }}
 {{ $projects := sort (where (where site.RegularPages "Section" "projects") "Params.featured" true) "Params.order" }}
-<div class="city-hero-brushes" aria-hidden="true">
-  <span class="city-brush-left"></span>
-  <span class="city-brush-right"></span>
-  <span class="city-brush-bottom"></span>
-</div>
 <section class="city-hero" aria-labelledby="hero-title">
   <div class="city-hero-feature">
     <div class="city-hero-art" aria-hidden="true"></div>
@@ -16,7 +11,9 @@
   <nav class="city-hero-directions" aria-label="{{ i18n "ui_015" }}">
     <ul role="list">
       {{ range $projects }}
-      <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
+      {{ $label := .Title }}
+      {{ range where .Translations "Language.Lang" "en" }}{{ $label = .Title }}{{ end }}
+      <li><a href="{{ .RelPermalink }}">{{ $label }}</a></li>
       {{ end }}
     </ul>
   </nav>

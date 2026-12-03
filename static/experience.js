@@ -60,12 +60,14 @@ function frame(now){const dt=Math.min(50,now-last);last=now;if(playing){simTime=
 const chapters = $$('.chapter-steps article');
 if (chapters.length) {
   const cover = $('[data-chapter-cover]');
+  const slides = $$('[data-chapter-slide]', cover);
   const visual = cover.closest('.chapter-visual');
   const exhibit = visual.closest('.project-exhibit');
   const header = $('.site-header');
   const title = $('[data-chapter-title]');
   const links = $$('.chapter-nav a');
   let activeChapter;
+  let titleAnim;
   let framePending = false;
 
   function centerChapterCover() {
@@ -76,10 +78,13 @@ if (chapters.length) {
     const viewportHeight = document.documentElement.clientHeight;
     const headerHeight = header?.offsetHeight ?? 0;
     const gap = 16;
-    const centerTop = (headerHeight + viewportHeight - coverHeight) / 2;
-    const maxTop = viewportHeight - visual.offsetHeight - gap;
+    const visualHeight = visual.offsetHeight || coverHeight;
+    const centerTop = (headerHeight + viewportHeight - visualHeight) / 2;
+    const maxTop = viewportHeight - visualHeight - gap;
     const top = Math.max(headerHeight + gap, Math.min(centerTop, maxTop));
     visual.style.setProperty('--chapter-sticky-top', `${top}px`);
+    exhibit?.style.setProperty('--chapter-sticky-top', `${top}px`);
+    document.documentElement.style.setProperty('--project-sticky-top', `${top}px`);
   }
 
   const visualSize = new ResizeObserver(centerChapterCover);
@@ -96,11 +101,35 @@ if (chapters.length) {
       : window.innerHeight * (window.matchMedia('(max-width: 800px)').matches ? 0.72 : 0.55);
     const chapter = chapters.find(item => item.getBoundingClientRect().bottom > marker) || chapters[chapters.length - 1];
     if (chapter === activeChapter) return;
+    const isSwitch = Boolean(activeChapter);
     activeChapter = chapter;
-    const chapterImage = chapter.querySelector('.chapter-inline-cover');
-    cover.src = chapterImage.src;
-    cover.alt = chapterImage.alt;
-    title.textContent = chapter.dataset.title;
+    if (slides.length) {
+      slides.forEach(slide => {
+        const active = slide.dataset.chapterSlide === chapter.id;
+        slide.classList.toggle('active', active);
+        if (active) slide.removeAttribute('aria-hidden');
+        else slide.setAttribute('aria-hidden', 'true');
+      });
+    } else {
+      const chapterImage = chapter.querySelector('.chapter-inline-cover');
+      if (chapterImage) {
+        cover.src = chapterImage.src;
+        cover.alt = chapterImage.alt;
+      }
+    }
+    if (title) {
+      title.textContent = chapter.dataset.title;
+      if (isSwitch && !reduce && typeof title.animate === 'function') {
+        titleAnim?.cancel();
+        titleAnim = title.animate(
+          [
+            { opacity: 0, transform: 'translateY(6px)' },
+            { opacity: 1, transform: 'translateY(0)' }
+          ],
+          { duration: 360, easing: 'cubic-bezier(0.22, 1, 0.36, 1)' }
+        );
+      }
+    }
     chapters.forEach(item => item.classList.toggle('active', item === chapter));
     for (const link of links) {
       const active = link.hash === '#' + chapter.id;

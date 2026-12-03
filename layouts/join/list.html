@@ -1,0 +1,31 @@
+{{ define "main" }}
+<section class="section-index join-page wrap" aria-labelledby="join-title">
+  <header class="section-index-heading">
+    <h1 id="join-title">{{ .Title }}</h1>
+  </header>
+
+  {{ with .Params.areas }}
+  <div class="join-areas" aria-label="{{ $.Params.areas_label }}">
+    {{ range . }}
+      <span class="join-area-pill">{{ . }}</span>
+    {{ end }}
+  </div>
+  {{ end }}
+
+  <div class="join-grid">
+    {{ range .Params.tracks }}
+    <article class="join-card">
+      <h2>{{ .title }}</h2>
+      <p class="join-card-body">{{ .body }}</p>
+    </article>
+    {{ end }}
+  </div>
+
+  {{ with .Params.email_display }}
+  <div class="join-contact">
+    <span class="join-contact-label">{{ $.Params.email_label }}</span>
+    <span class="join-email-text">{{ . }}</span>
+  </div>
+  {{ end }}
+</section>
+{{ end }}
