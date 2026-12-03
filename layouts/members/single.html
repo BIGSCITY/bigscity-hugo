@@ -18,13 +18,13 @@
       {{ with .Content }}<div class="member-bio prose">{{ . }}</div>{{ end }}
       <div class="member-links">
         {{ with .Params.homepage }}
-          <a class="member-homepage" href="{{ . }}" target="_blank" rel="noopener">{{ i18n "ui_044" }}</a>
+          <a class="member-resource member-homepage" href="{{ . }}" target="_blank" rel="noopener">{{ i18n "ui_044" }}</a>
         {{ else }}
-          <button class="member-homepage" type="button" disabled>{{ i18n "ui_044" }}</button>
+          <button class="member-resource member-homepage" type="button" disabled>{{ i18n "ui_044" }}</button>
         {{ end }}
         {{ with .Params.github }}<a href="{{ . }}" target="_blank" rel="noopener">{{ i18n "githubProfile" }}</a>{{ end }}
-        {{ with .Params.dblp }}<a href="{{ . }}" target="_blank" rel="noopener">{{ i18n "dblpProfile" }}</a>{{ end }}
-        {{ with .Params.scholar }}<a href="{{ . }}" target="_blank" rel="noopener">{{ i18n "ui_220" }}</a>{{ end }}
+        {{ with .Params.dblp }}<a class="member-resource member-dblp" href="{{ . }}" target="_blank" rel="noopener">{{ i18n "dblpProfile" }}</a>{{ end }}
+        {{ with .Params.scholar }}<a class="member-resource member-scholar" href="{{ . }}" target="_blank" rel="noopener">{{ i18n "ui_220" }}</a>{{ end }}
         {{ with .Params.email }}<a href="mailto:{{ . }}">{{ i18n "ui_041" }}</a>{{ end }}
         {{ with .Params.email_display }}<span>{{ . }}</span>{{ end }}
       </div>

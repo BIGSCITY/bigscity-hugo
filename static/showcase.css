@@ -348,7 +348,7 @@ html[data-theme="light"] .gallery .publication-app {
 }
 
 .gallery .publication-app .paper-highlights .chip-resource,
-.gallery .member-profile .member-homepage {
+.gallery .member-links .member-resource {
   display: inline-flex;
   align-items: center;
   gap: .32em;

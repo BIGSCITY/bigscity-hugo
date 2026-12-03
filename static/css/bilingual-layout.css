@@ -419,6 +419,10 @@ html {
   margin-block-end: 0;
 }
 
+.gallery .member-card .member-links {
+  align-items: center;
+}
+
 .gallery .member-profile .member-links {
   align-items: center;
   gap: 4px 15px;
@@ -430,7 +434,7 @@ html {
   margin-block-start: 12px;
 }
 
-.gallery .member-profile .member-links a:not(.member-homepage) {
+.gallery .member-profile .member-links a:not(.member-resource) {
   color: var(--accent);
 }
 
@@ -438,17 +442,29 @@ html {
   text-decoration: underline;
 }
 
-.gallery .member-profile .member-homepage {
+.gallery .member-links .member-resource {
   min-block-size: 32px;
 }
 
-.gallery .member-homepage::before {
+.gallery .member-links .member-resource::before {
   content: "";
   flex: none;
   inline-size: 1em;
   block-size: 1em;
   background: currentColor;
-  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='white' stroke-width='1.45' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m1.5 7.5 6.5-5 6.5 5M3.5 6v7.5h3v-4h3v4h3V6'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: var(--member-resource-icon) center / contain no-repeat;
+}
+
+.gallery .member-homepage {
+  --member-resource-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='white' stroke-width='1.45' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m1.5 7.5 6.5-5 6.5 5M3.5 6v7.5h3v-4h3v4h3V6'/%3E%3C/svg%3E");
+}
+
+.gallery .member-dblp {
+  --member-resource-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='white' stroke-width='1.45' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 4.25C6.4 3 4.5 2.7 2 3.5v8.75c2.5-.8 4.4-.5 6 .75 1.6-1.25 3.5-1.55 6-.75V3.5c-2.5-.8-4.4-.5-6 .75ZM8 4.25V13m-4-7h2m-2 2.25h2m4-2.25h2m-2 2.25h2'/%3E%3C/svg%3E");
+}
+
+.gallery .member-scholar {
+  --member-resource-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='white' stroke-width='1.45' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m1.25 6 6.75-4 6.75 4L8 10 1.25 6Zm2.5 1.5v4c2.5 2 6 2 8.5 0v-4M14.75 6v4.5'/%3E%3C/svg%3E");
 }
 
 .gallery .member-profile .member-homepage:disabled {
