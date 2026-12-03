@@ -66,10 +66,6 @@
   background: var(--bg);
 }
 
-html[data-theme="light"] .gallery.project-index-page {
-  --theme-bg: #fff;
-}
-
 .gallery .project-exhibit .chapter-experience {
   grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
 }
@@ -89,7 +85,7 @@ html[data-theme="light"] .gallery.project-index-page {
   }
 
   .gallery .project-exhibit .chapter-experience {
-    padding-block-end: max(70px, calc(100svh - var(--project-sticky-top) - var(--chapter-cover-height, 0px)));
+    padding-block-end: 0;
   }
 
   .gallery .project-exhibit .chapter-visual {
@@ -99,11 +95,17 @@ html[data-theme="light"] .gallery.project-index-page {
   .gallery .project-exhibit .chapter-steps {
     display: grid;
     gap: clamp(80px, 18svh, 180px);
+    padding-block-end: max(80px, calc(100svh - var(--project-sticky-top) - var(--chapter-cover-height, 0px)));
   }
 
   .gallery .project-exhibit .chapter-steps article {
     min-block-size: var(--chapter-cover-height, 0px);
+    gap: clamp(8px, 1vw, 16px);
     scroll-margin-top: 0;
     border-block-end: 0;
+  }
+
+  .gallery .project-exhibit .chapter-steps article > :not(img) {
+    margin-block: 0;
   }
 }

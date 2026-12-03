@@ -9,7 +9,7 @@
   try { const saved = localStorage.getItem(key); if (valid(saved)) theme = saved; } catch {}
   function apply(value, persist = false) {
     theme = valid(value) ? value : defaultTheme; root.dataset.theme = theme;
-    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", theme === "light" ? "#F2F2F7" : "#000000");
+    document.querySelector('meta[name="theme-color"]')?.setAttribute("content", theme === "light" ? "#F2F2F7" : "#0C192F");
     if (persist) { try { localStorage.setItem(key, theme); } catch {} }
     document.querySelectorAll('[data-theme-toggle]').forEach(button => {
       const dark = theme === 'dark';

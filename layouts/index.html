@@ -1,15 +1,14 @@
 {{ define "main" }}
 {{ $projects := sort (where (where site.RegularPages "Section" "projects") "Params.featured" true) "Params.order" }}
 <div class="city-hero-brushes" aria-hidden="true">
-  <span class="city-brush-top"></span>
   <span class="city-brush-left"></span>
   <span class="city-brush-right"></span>
   <span class="city-brush-bottom"></span>
 </div>
 <section class="city-hero" aria-labelledby="hero-title">
   <div class="city-hero-feature">
-    {{ partial "home-city-art-mask.html" . }}
-    <img class="city-hero-art" src="{{ "art/home-smart-city.webp" | relURL }}" width="848" height="463" alt="" fetchpriority="high">
+    <img class="city-hero-art city-hero-art-light" src="{{ "art/home-smart-city.webp" | relURL }}" width="848" height="463" alt="" fetchpriority="high">
+    <img class="city-hero-art city-hero-art-dark" src="{{ "art/home-smart-city-dark.webp" | relURL }}" width="920" height="480" alt="">
     <h1 id="hero-title">{{ site.Params.labDisplayName }}</h1>
     <p class="city-hero-name">{{ .Title }}</p>
     <p class="city-hero-intro">{{ .Params.intro }}</p>

@@ -40,7 +40,7 @@ html[data-theme="dark"] .gallery:not(.home-page) .site-header {
 
 .gallery .site-header .main-nav > a[aria-current="page"] > span,
 .gallery .site-header .main-nav > a::after {
-  font-weight: 700;
+  font-weight: 800;
 }
 
 .gallery .site-header .theme-moon {
@@ -251,10 +251,13 @@ html[data-theme="dark"] .gallery:not(.home-page) .site-header {
   margin-top: clamp(28px, 5vw, 60px);
 }
 
+.gallery .project-related {
+  max-inline-size: 1180px;
+  margin-inline: auto;
+}
+
 .gallery .project-related .publication-results {
-  max-width: none;
   margin-block-start: 20px;
-  padding: 0;
 }
 
 .gallery .member-directory-grid {
@@ -341,5 +344,110 @@ html[data-theme="dark"] .gallery:not(.home-page) .site-header {
 
   .gallery .project-article-heading .project-chapter-title {
     font-size: clamp(2rem, 8.5vw, 2.125rem);
+  }
+}
+
+.gallery .member-profile {
+  padding-block: clamp(24px, 3.2vw, 42px) clamp(40px, 6vw, 80px);
+}
+
+.gallery .member-profile > .breadcrumb {
+  margin-block-end: 16px;
+}
+
+.gallery .member-profile-heading {
+  display: grid;
+  grid-template-columns: clamp(96px, 13vw, 150px) minmax(0, 1fr);
+  align-items: start;
+  gap: clamp(16px, 3vw, 40px);
+  padding-block: clamp(16px, 2.5vw, 30px);
+  margin: 0;
+  border-block-start: 1px solid var(--line);
+}
+
+.gallery .member-profile-heading > :is(.member-photo, .member-monogram) {
+  inline-size: 100%;
+  block-size: auto;
+  aspect-ratio: 4 / 5;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.gallery .member-profile-heading > .member-monogram {
+  display: grid;
+  place-items: center;
+  padding: 0;
+  background: transparent;
+  color: var(--muted);
+  font-size: clamp(1.75rem, 4vw, 3rem);
+}
+
+.gallery .member-profile-copy > .institution {
+  margin: 0 0 4px;
+  font-size: .75rem;
+  font-weight: 650;
+}
+
+.gallery .member-profile-copy > h1 {
+  margin: 0 0 5px;
+  font-size: clamp(1.65rem, 3.4vw, 2.75rem);
+  font-weight: 650;
+  line-height: 1.12;
+}
+
+.gallery .member-profile-position,
+.gallery .member-profile .member-bio {
+  font-size: .9375rem;
+  line-height: 1.65;
+}
+
+.gallery .member-profile-position,
+.gallery .member-profile .member-bio > :last-child {
+  margin-block-end: 0;
+}
+
+.gallery .member-profile .member-links {
+  gap: 4px 15px;
+  margin-block-start: 8px;
+  font-size: .8125rem;
+}
+
+.gallery .member-profile .member-links a {
+  color: var(--accent);
+}
+
+.gallery .member-profile .member-links a:hover {
+  text-decoration: underline;
+}
+
+.gallery .member-profile .member-bio {
+  max-inline-size: 66ch;
+  margin-block-start: 12px;
+}
+
+.gallery .member-publications {
+  margin-block-start: 12px;
+}
+
+.gallery .member-publications > .section-heading {
+  margin-block-end: 12px;
+}
+
+.gallery .member-publications > .section-heading h2 {
+  font-size: clamp(1.35rem, 2.4vw, 1.75rem);
+  font-weight: 650;
+}
+
+.gallery :is(.member-publications, .project-related) > .publication-app {
+  padding-block: 0;
+}
+
+@media (max-width: 540px) {
+  .gallery .member-profile-heading {
+    grid-template-columns: 76px minmax(0, 1fr);
+  }
+
+  .gallery .member-profile .member-links {
+    overflow-wrap: anywhere;
   }
 }

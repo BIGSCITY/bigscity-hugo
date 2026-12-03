@@ -1,1 +1,42 @@
-{{ define "main" }}{{ $name := .Title }}<article class="member-profile wrap"><a class="breadcrumb" href="{{ partial "local-url.html" "/members/" }}">← {{ i18n "ui_008" }}</a><div class="member-profile-heading">{{ if .Params.photo }}<img class="member-photo" src="{{ .Params.photo }}" alt="{{ $name }}" width="145" height="206">{{ else }}<div class="member-monogram" aria-hidden="true">{{ substr $name 0 1 }}</div>{{ end }}<div><p class="institution">{{ .Params.role }}</p><h1>{{ $name }}</h1><p>{{ .Params.position }}</p><div class="member-links"><a href="{{ site.Home.RelPermalink }}">{{ i18n "ui_043" }}</a>{{ with .Params.homepage }}<a href="{{ . }}" target="_blank" rel="noopener">{{ i18n "ui_044" }}</a>{{ end }}{{ with .Params.github }}<a href="{{ . }}" target="_blank" rel="noopener">{{ i18n "githubProfile" }}</a>{{ end }}{{ with .Params.dblp }}<a href="{{ . }}" target="_blank" rel="noopener">{{ i18n "dblpProfile" }}</a>{{ end }}{{ with .Params.scholar }}<a href="{{ . }}" target="_blank" rel="noopener">{{ i18n "ui_220" }}</a>{{ end }}{{ with .Params.email }}<a href="mailto:{{ . }}">{{ i18n "ui_041" }}</a>{{ end }}{{ with .Params.email_display }}<span>{{ . }}</span>{{ end }}</div></div></div><div class="member-bio prose">{{ .Content }}</div>{{ $papers := slice }}{{ range hugo.Data.publications_database }}{{ if in .member_ids $.Params.member_id }}{{ $papers = $papers | append . }}{{ end }}{{ end }}{{ if $papers }}<section class="member-publications"><div class="section-heading"><h2>{{ i18n "ui_007" }}</h2><a href="{{ partial "local-url.html" (print "/publications/?member=" .Params.member_id) }}">{{ i18n "ui_045" }}</a></div>{{ range $papers }}{{ partial "database-paper-row.html" . }}{{ end }}</section>{{ end }}</article>{{ end }}
+{{ define "main" }}
+{{ $papers := where hugo.Data.publications_database "member_ids" "intersect" (slice .Params.member_id) }}
+<article class="member-profile section-index wrap">
+  <a class="breadcrumb" href="{{ partial "local-url.html" "/members/" }}">← {{ i18n "ui_008" }}</a>
+  <header class="member-profile-heading">
+    {{ with .Params.photo }}
+      <img class="member-photo" src="{{ . }}" alt="" width="145" height="206">
+    {{ else }}
+      <div class="member-monogram" aria-hidden="true">{{ substr .Title 0 1 }}</div>
+    {{ end }}
+    <div class="member-profile-copy">
+      {{ with .Params.role }}<p class="institution">{{ . }}</p>{{ end }}
+      <h1>{{ .Title }}</h1>
+      {{ with .Params.position }}<p class="member-profile-position">{{ . }}</p>{{ end }}
+      {{ if or .Params.homepage .Params.github .Params.dblp .Params.scholar .Params.email .Params.email_display }}
+        <div class="member-links">
+          {{ with .Params.homepage }}<a href="{{ . }}" target="_blank" rel="noopener">{{ i18n "ui_044" }}</a>{{ end }}
+          {{ with .Params.github }}<a href="{{ . }}" target="_blank" rel="noopener">{{ i18n "githubProfile" }}</a>{{ end }}
+          {{ with .Params.dblp }}<a href="{{ . }}" target="_blank" rel="noopener">{{ i18n "dblpProfile" }}</a>{{ end }}
+          {{ with .Params.scholar }}<a href="{{ . }}" target="_blank" rel="noopener">{{ i18n "ui_220" }}</a>{{ end }}
+          {{ with .Params.email }}<a href="mailto:{{ . }}">{{ i18n "ui_041" }}</a>{{ end }}
+          {{ with .Params.email_display }}<span>{{ . }}</span>{{ end }}
+        </div>
+      {{ end }}
+      {{ with .Content }}<div class="member-bio prose">{{ . }}</div>{{ end }}
+    </div>
+  </header>
+  {{ if $papers }}
+    <section class="member-publications">
+      <div class="section-heading">
+        <h2>{{ i18n "ui_007" }}</h2>
+        <a href="{{ partial "local-url.html" (print "/publications/?member=" .Params.member_id) }}">{{ i18n "ui_045" }}</a>
+      </div>
+      <div class="publication-app publication-results">
+        {{ range $papers }}
+          {{ partial "database-paper-row.html" . }}
+        {{ end }}
+      </div>
+    </section>
+  {{ end }}
+</article>
+{{ end }}

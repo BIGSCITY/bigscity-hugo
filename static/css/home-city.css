@@ -24,11 +24,7 @@ html[data-theme="light"] .gallery.home-page {
 }
 
 html[data-theme="dark"] .gallery.home-page {
-  --theme-bg: #0c192f;
-  --theme-ink: #f5f5fc;
-  --theme-muted: #e2e9f5;
   --theme-line: #8293b2;
-  --theme-accent: #239cff;
   --home-title: #f2f1f0;
   --home-name: #a6bdea;
   background: radial-gradient(ellipse at 49% 49%, #0d2041 0%, #0c192f 64%, #0d1527 100%);
@@ -51,22 +47,13 @@ html[data-theme="dark"] .city-hero-brushes {
   background-size: 100% 100%;
 }
 
-.city-brush-top {
-  inset-block-start: 0;
-  inset-inline-start: min(14.85vw, 228px);
-  inline-size: min(22.27vw, 342px);
-  aspect-ratio: 342 / 90;
-  background-image: url("../art/home-night-brush-top.webp");
-  mask-image: linear-gradient(to right, transparent, black 18%, black 80%, transparent);
-}
-
 .city-brush-left {
-  inset-block-start: 96px;
+  inset-block-start: -40px;
   inset-inline-start: 0;
-  inline-size: min(28.2vw, 433px);
+  inline-size: clamp(310px, 36vw, 550px);
   aspect-ratio: 433 / 138;
   background-image: url("../art/home-night-brush-left.webp");
-  mask-image: linear-gradient(to right, black 65%, transparent), linear-gradient(to bottom, black 66%, transparent);
+  mask-image: linear-gradient(to right, black 50%, transparent), linear-gradient(to bottom, black 42%, transparent);
   mask-composite: intersect;
 }
 
@@ -119,12 +106,21 @@ html[data-theme="dark"] .city-hero-brushes {
   mask-composite: intersect;
 }
 
-.city-hero-art-mask {
-  position: absolute;
+.city-hero-art-dark,
+html[data-theme="dark"] .city-hero-art-light {
+  display: none;
 }
 
-html[data-theme="dark"] .city-hero-art {
-  filter: url(#city-hero-paper-mask);
+html[data-theme="dark"] .city-hero-art-dark {
+  display: block;
+  inline-size: min(100%, 57.5rem, 96svh);
+  mask-image:
+    linear-gradient(to right, transparent, black 5%, black 95%, transparent),
+    linear-gradient(to bottom, transparent, black 3%, black 97%, transparent);
+}
+
+html[data-theme="dark"] .city-hero {
+  padding-block-start: clamp(8px, .85svh, 14px);
 }
 
 .gallery .city-hero h1 {
@@ -137,6 +133,11 @@ html[data-theme="dark"] .city-hero-art {
   letter-spacing: -.025em;
 }
 
+html[data-theme="dark"] .gallery .city-hero h1 {
+  margin-block-start: -5px;
+  letter-spacing: -.015em;
+}
+
 .city-hero-name {
   margin: .28em 0 0;
   color: var(--home-name, var(--ink));
@@ -147,12 +148,12 @@ html[data-theme="dark"] .city-hero-art {
 }
 
 .city-hero-intro {
-  max-inline-size: 52rem;
+  max-inline-size: 64rem;
   margin: .58em auto 0;
   color: var(--muted);
   font-size: clamp(.9375rem, 1.18vw, 1.125rem);
   line-height: 1.48;
-  text-wrap: pretty;
+  text-wrap: balance;
 }
 
 .city-hero-directions {
@@ -203,7 +204,8 @@ html[data-theme="dark"] .city-hero-art {
 }
 
 @media (max-width: 700px) {
-  .city-hero {
+  .city-hero,
+  html[data-theme="dark"] .city-hero {
     padding-block-start: 20px;
   }
 }

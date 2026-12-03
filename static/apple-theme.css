@@ -16,22 +16,22 @@ html[data-theme="light"] .gallery {
   --paper-tag-active:#E7F1FF; --paper-tag-stroke:#D1D1D6;
 }
 
-html[data-theme="dark"] { background:#000000; --theme-on-accent:#002647; }
+html[data-theme="dark"] { background:#0C192F; --theme-on-accent:#002647; }
 
 html[data-theme="dark"] .gallery {
-  --theme-bg:#000000; --theme-panel:#1C1C1E; --theme-ink:#F5F5F7; --theme-muted:#AEAEB2;
-  --theme-accent:#5CB8FF; --theme-line:#38383A; --theme-header:#1C1C1E; --theme-chip:#1C1C1E;
-  --theme-selection:#17314D; --theme-hover:#17314D; --theme-secondary:#5CB8FF;
-  --theme-secondary-bg:#17314D; --theme-author:#AEAEB2; --theme-author-member:#F5F5F7;
-  --theme-author-hover:#5CB8FF; --theme-hero-heading:#F5F5F7; --theme-hero-intro:#AEAEB2;
-  --theme-hero-link:#5CB8FF; --theme-hero-meta:#AEAEB2; --theme-title-from:#5CB8FF; --theme-title-to:#5CB8FF;
-  --aurora-blue:#17314D; --aurora-indigo:#1C1C1E; --aurora-cyan:#1C1C1E;
-  --star-1:#5CB8FF; --star-2:#AEAEB2; --star-3:#F5F5F7;
-  --field-shadow:#000000; --featured-author:#5CB8FF; --featured-author-hover:#F5F5F7; --paper-focus:#5CB8FF;
-  --glass-surface:color-mix(in srgb,#1C1C1E 95%,transparent); --glass-solid:#1C1C1E;
-  --glass-muted:#AEAEB2; --glass-border:#38383A; --glass-highlight:#38383A;
-  --scene-ink:#F5F5F7; --scene-accent:#5CB8FF; --scene-grid:#38383A;
-  --paper-tag-active:#17314D; --paper-tag-stroke:#38383A;
+  --theme-bg:#0C192F; --theme-panel:#15243D; --theme-ink:#F5F5FC; --theme-muted:#BCCAE2;
+  --theme-accent:#5CB8FF; --theme-line:#3B4D6A; --theme-header:#15243D; --theme-chip:#15243D;
+  --theme-selection:#193558; --theme-hover:#193558; --theme-secondary:#5CB8FF;
+  --theme-secondary-bg:#193558; --theme-author:#BCCAE2; --theme-author-member:#F5F5FC;
+  --theme-author-hover:#5CB8FF; --theme-hero-heading:#F5F5FC; --theme-hero-intro:#BCCAE2;
+  --theme-hero-link:#5CB8FF; --theme-hero-meta:#BCCAE2; --theme-title-from:#5CB8FF; --theme-title-to:#5CB8FF;
+  --aurora-blue:#193558; --aurora-indigo:#15243D; --aurora-cyan:#15243D;
+  --star-1:#5CB8FF; --star-2:#BCCAE2; --star-3:#F5F5FC;
+  --field-shadow:#0C192F; --featured-author:#5CB8FF; --featured-author-hover:#F5F5FC; --paper-focus:#5CB8FF;
+  --glass-surface:color-mix(in srgb,#15243D 95%,transparent); --glass-solid:#15243D;
+  --glass-muted:#BCCAE2; --glass-border:#3B4D6A; --glass-highlight:#3B4D6A;
+  --scene-ink:#F5F5FC; --scene-accent:#5CB8FF; --scene-grid:#3B4D6A;
+  --paper-tag-active:#193558; --paper-tag-stroke:#3B4D6A;
 }
 
 html[data-theme] .gallery .starfield-hero .primary {
