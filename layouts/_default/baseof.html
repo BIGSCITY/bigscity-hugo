@@ -26,10 +26,10 @@
 <link rel="stylesheet" href="/showcase.css?v=17">
 <link rel="stylesheet" href="/apple-theme.css?v=3">
 <link rel="stylesheet" href="{{ "css/mairl-proportions.css" | absURL }}">
-<link rel="stylesheet" href="{{ "css/bilingual-layout.css?v=25" | absURL }}">
+<link rel="stylesheet" href="{{ "css/bilingual-layout.css?v=26" | absURL }}">
 {{ if .IsHome }}<link rel="stylesheet" href="{{ "css/home-city.css?v=12" | relURL }}">{{ end }}
 {{ if and (eq .Section "projects") .IsSection }}
-<link rel="stylesheet" href="{{ "css/gallery-chapters.css?v=9" | relURL }}">
+<link rel="stylesheet" href="{{ "css/gallery-chapters.css?v=10" | relURL }}">
 {{ end }}
 {{ range .AllTranslations }}<link rel="alternate" hreflang="{{ .Language.Locale }}" href="{{ .Permalink }}">{{ end }}
 </head><body class="gallery{{ if .IsHome }} home-page{{ end }}{{ if and (eq .Section "projects") .IsSection }} project-index-page{{ end }}"><a class="skip-link" href="#main">{{ i18n "ui_001" }}</a>

@@ -67,6 +67,7 @@
 }
 
 .gallery .project-exhibit .chapter-experience {
+  inline-size: 100%;
   grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
 }
 

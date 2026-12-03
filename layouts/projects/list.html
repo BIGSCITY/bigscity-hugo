@@ -1,10 +1,8 @@
 {{ define "main" }}
-<div class="project-exhibit">
-  <div class="section-index project-index-header wrap">
-    <header class="section-index-heading">
-      <h1 id="projects-title">{{ i18n "ui_006" }}</h1>
-    </header>
-  </div>
+<div class="section-index project-exhibit wrap">
+  <header class="section-index-heading">
+    <h1 id="projects-title">{{ i18n "ui_006" }}</h1>
+  </header>
   {{ partial "projects.html" . }}
 </div>
 {{ end }}
