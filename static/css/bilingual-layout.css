@@ -14,7 +14,7 @@ html {
   backdrop-filter: none;
 }
 
-html[data-theme="dark"] .gallery .site-header {
+html[data-theme="dark"] .gallery:not(.home-page) .site-header {
   block-size: 92px;
 }
 
@@ -77,7 +77,7 @@ html[data-theme="dark"] .gallery .site-header {
 
 @media (max-width: 700px) {
   .gallery .site-header,
-  html[data-theme="dark"] .gallery .site-header {
+  html[data-theme="dark"] .gallery:not(.home-page) .site-header {
     block-size: 72px;
   }
 

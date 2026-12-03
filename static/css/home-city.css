@@ -127,10 +127,6 @@ html[data-theme="dark"] .city-hero-art {
   filter: url(#city-hero-paper-mask);
 }
 
-html[data-theme="dark"] .city-hero {
-  padding-block-start: clamp(8px, .85svh, 14px);
-}
-
 .gallery .city-hero h1 {
   --type-font: "Baskervville", Baskerville, Georgia, serif;
   margin: 0;
@@ -139,11 +135,6 @@ html[data-theme="dark"] .city-hero {
   font-weight: 520;
   line-height: 1.05;
   letter-spacing: -.025em;
-}
-
-html[data-theme="dark"] .gallery .city-hero h1 {
-  margin-block-start: -5px;
-  letter-spacing: -.015em;
 }
 
 .city-hero-name {
@@ -212,8 +203,7 @@ html[data-theme="dark"] .gallery .city-hero h1 {
 }
 
 @media (max-width: 700px) {
-  .city-hero,
-  html[data-theme="dark"] .city-hero {
+  .city-hero {
     padding-block-start: 20px;
   }
 }
