@@ -1,19 +1,25 @@
 {{ define "main" }}
 {{ $projects := sort (where (where site.RegularPages "Section" "projects") "Params.featured" true) "Params.order" }}
-<div class="starfield-region"><div class="starfield-space" aria-hidden="true"><canvas id="stars" aria-hidden="true"></canvas><div class="field-shade"></div></div><div class="starfield-content">
-<section class="starfield-hero spotlight-surface" aria-label="{{ i18n "ui_014" }}">
-  <section class="hero-copy" aria-labelledby="hero-title">
+<div class="city-hero-brushes" aria-hidden="true">
+  <span class="city-brush-top"></span>
+  <span class="city-brush-left"></span>
+  <span class="city-brush-right"></span>
+  <span class="city-brush-bottom"></span>
+</div>
+<section class="city-hero" aria-labelledby="hero-title">
+  <div class="city-hero-feature">
+    <img class="city-hero-art city-hero-art-light" src="{{ "art/home-smart-city.webp" | relURL }}" width="848" height="463" alt="" fetchpriority="high">
+    <img class="city-hero-art city-hero-art-dark" src="{{ "art/home-smart-city-dark.webp" | relURL }}" width="920" height="480" alt="">
     <h1 id="hero-title">{{ site.Params.labDisplayName }}</h1>
-    <p class="hero-lab-name">{{ .Title }}</p>
-    <p class="intro">{{ .Params.intro }}</p>
-  </section>
-  <div class="hero-footer">
-    <ul class="hero-directions" role="list" aria-label="{{ i18n "ui_015" }}">
+    <p class="city-hero-name">{{ .Title }}</p>
+    <p class="city-hero-intro">{{ .Params.intro }}</p>
+  </div>
+  <nav class="city-hero-directions" aria-label="{{ i18n "ui_015" }}">
+    <ul role="list">
       {{ range $projects }}
-      <li>{{ .Title }}</li>
+      <li><a href="{{ .RelPermalink }}">{{ .Title }}</a></li>
       {{ end }}
     </ul>
-  </div>
+  </nav>
 </section>
-</div></div>
 {{ end }}

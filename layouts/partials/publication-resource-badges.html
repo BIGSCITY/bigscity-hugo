@@ -1,10 +1,25 @@
 {{- $badges := slice -}}
+{{- $localPDF := "" -}}
+{{- $arxiv := slice -}}
+{{- $otherPDF := slice -}}
 {{- range .pdf -}}
   {{- $url := urls.Parse . -}}
-  {{- if in (slice "http" "https") $url.Scheme -}}
-    {{- $label := cond (in (slice "arxiv.org" "www.arxiv.org") $url.Hostname) "arXiv" "PDF" -}}
-    {{- $badges = $badges | append (dict "url" . "label" $label "kind" "paper") -}}
+  {{- if findRE `^/downloads/papers/[a-z0-9-]+[.]pdf$` . -}}
+    {{- $localPDF = relURL (strings.TrimPrefix "/" .) -}}
+  {{- else if in (slice "http" "https") $url.Scheme -}}
+    {{- if in (slice "arxiv.org" "www.arxiv.org") $url.Hostname -}}
+      {{- $arxiv = $arxiv | append (dict "url" . "label" "arXiv" "kind" "paper") -}}
+    {{- else -}}
+      {{- $otherPDF = $otherPDF | append (dict "url" . "label" "PDF" "kind" "paper") -}}
+    {{- end -}}
   {{- end -}}
+{{- end -}}
+{{- if $arxiv -}}
+  {{- $badges = append $otherPDF $arxiv -}}
+{{- else if $localPDF -}}
+  {{- $badges = $badges | append (dict "url" $localPDF "label" "PDF" "kind" "paper" "download" true) -}}
+{{- else -}}
+  {{- $badges = $otherPDF -}}
 {{- end -}}
 {{- $code := slice -}}
 {{- range .code -}}

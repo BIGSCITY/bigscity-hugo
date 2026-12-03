@@ -54,7 +54,7 @@
     <p class="authors">{{ range $i, $author := .display_authors }}{{ if $i }}<span class="author-comma">, </span>{{ end }}<a class="publication-author{{ if eq .member_id "jingyuan-wang" }} author-director{{ else if in $memberIDs .member_id }} author-member{{ end }}" href="{{ .url }}">{{ .label }}</a>{{ end }}</p>
     <div class="paper-highlights">
       {{ range .resource_badges }}
-        <a class="paper-chip chip-resource chip-resource-{{ .kind }}" href="{{ .url }}" target="_blank" rel="noopener">{{ .label }}</a>
+        <a class="paper-chip chip-resource chip-resource-{{ .kind }}" href="{{ .url }}"{{ if .download }} download{{ else }} target="_blank" rel="noopener"{{ end }}>{{ .label }}</a>
       {{ end }}
       {{ range .topics.categories }}
         <span class="paper-chip chip-primary">{{ index $categoryLabels . }}</span>

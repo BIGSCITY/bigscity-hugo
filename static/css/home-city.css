@@ -1,0 +1,235 @@
+@font-face {
+  font-family: "Baskervville";
+  src: url("../assets/baskervville-latin.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+.gallery.home-page {
+  --type-font: var(--site-header-font);
+  min-block-size: 100svh;
+  position: relative;
+  isolation: isolate;
+}
+
+html[data-theme="light"] .gallery.home-page {
+  --theme-bg: #f9f9fd;
+  --theme-ink: #12142c;
+  --theme-muted: #606176;
+  --theme-line: #dedee9;
+  --theme-accent: #0757ef;
+  --home-title: #304788;
+  --home-name: #53546b;
+}
+
+html[data-theme="dark"] .gallery.home-page {
+  --theme-bg: #0c192f;
+  --theme-ink: #f5f5fc;
+  --theme-muted: #e2e9f5;
+  --theme-line: #8293b2;
+  --theme-accent: #239cff;
+  --home-title: #f2f1f0;
+  --home-name: #a6bdea;
+  background: radial-gradient(ellipse at 49% 49%, #0d2041 0%, #0c192f 64%, #0d1527 100%);
+}
+
+.city-hero-brushes { display: none; }
+
+html[data-theme="dark"] .city-hero-brushes {
+  display: block;
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.city-hero-brushes span {
+  position: absolute;
+  display: block;
+  background-size: 100% 100%;
+}
+
+.city-brush-top {
+  inset-block-start: 0;
+  inset-inline-start: min(14.85vw, 228px);
+  inline-size: min(22.27vw, 342px);
+  aspect-ratio: 342 / 90;
+  background-image: url("../art/home-night-brush-top.webp");
+  mask-image: linear-gradient(to right, transparent, black 18%, black 80%, transparent);
+}
+
+.city-brush-left {
+  inset-block-start: 96px;
+  inset-inline-start: 0;
+  inline-size: min(28.2vw, 433px);
+  aspect-ratio: 433 / 138;
+  background-image: url("../art/home-night-brush-left.webp");
+  mask-image: linear-gradient(to right, black 65%, transparent), linear-gradient(to bottom, black 66%, transparent);
+  mask-composite: intersect;
+}
+
+.city-brush-right {
+  inset-block-end: min(7.81vw, 120px);
+  inset-inline-end: 0;
+  inline-size: min(5.66vw, 87px);
+  aspect-ratio: 87 / 255;
+  background-image: url("../art/home-night-brush-right.webp");
+  mask-image: linear-gradient(to left, black, transparent), linear-gradient(to bottom, transparent, black 16%, black 83%, transparent);
+  mask-composite: intersect;
+}
+
+.city-brush-bottom {
+  inset-block-end: 0;
+  inset-inline-end: 0;
+  inline-size: min(59.64vw, 916px);
+  aspect-ratio: 916 / 120;
+  background-image: url("../art/home-night-brush-bottom.webp");
+  mask-image: linear-gradient(to top, black 50%, transparent), linear-gradient(to left, black 75%, transparent);
+  mask-composite: intersect;
+}
+
+.gallery.home-page .site-header {
+  background: transparent;
+}
+
+.gallery.home-page .site-header :is(.language-toggle, .theme-toggle) {
+  border-color: var(--glass-border, var(--line));
+}
+
+.city-hero {
+  inline-size: min(88%, 1440px);
+  margin-inline: auto;
+  padding-block: clamp(12px, 1.67svh, 20px) clamp(42px, 8svh, 88px);
+}
+
+.city-hero-feature {
+  text-align: center;
+}
+
+.city-hero-art {
+  display: block;
+  inline-size: min(100%, 53rem, 91svh);
+  block-size: auto;
+  margin-inline: auto;
+  mask-image:
+    linear-gradient(to right, transparent, black 3%, black 97%, transparent),
+    linear-gradient(to bottom, transparent, black 3%, black 97%, transparent);
+  mask-composite: intersect;
+}
+
+.city-hero-art-dark,
+html[data-theme="dark"] .city-hero-art-light {
+  display: none;
+}
+
+html[data-theme="dark"] .city-hero-art-dark {
+  display: block;
+  inline-size: min(100%, 57.5rem, 96svh);
+  mask-image:
+    linear-gradient(to right, transparent, black 5%, black 95%, transparent),
+    linear-gradient(to bottom, transparent, black 3%, black 97%, transparent);
+}
+
+html[data-theme="dark"] .city-hero {
+  padding-block-start: clamp(8px, .85svh, 14px);
+}
+
+.gallery .city-hero h1 {
+  --type-font: "Baskervville", Baskerville, Georgia, serif;
+  margin: 0;
+  color: var(--home-title);
+  font-size: clamp(2.7rem, 6.45vw, 6.2rem);
+  font-weight: 520;
+  line-height: 1.05;
+  letter-spacing: -.025em;
+}
+
+html[data-theme="dark"] .gallery .city-hero h1 {
+  margin-block-start: -5px;
+  letter-spacing: -.015em;
+}
+
+.city-hero-name {
+  margin: .28em 0 0;
+  color: var(--home-name, var(--ink));
+  font-size: clamp(1.125rem, 1.87vw, 1.8125rem);
+  font-weight: 550;
+  line-height: 1.36;
+  text-wrap: balance;
+}
+
+.city-hero-intro {
+  max-inline-size: 52rem;
+  margin: .58em auto 0;
+  color: var(--muted);
+  font-size: clamp(.9375rem, 1.18vw, 1.125rem);
+  line-height: 1.48;
+  text-wrap: pretty;
+}
+
+.city-hero-directions {
+  margin-block-start: clamp(24px, 3.35svh, 40px);
+}
+
+.city-hero-directions ul {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px clamp(16px, 2.44vw, 38px);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.city-hero-directions a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px;
+  min-block-size: 58px;
+  block-size: 100%;
+  padding-block: 12px;
+  border-block-start: 1px solid var(--line);
+  color: var(--ink);
+  font-size: clamp(.875rem, 1.14vw, 1.125rem);
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+.city-hero-directions a::after {
+  content: "";
+  flex: 0 0 16px;
+  block-size: 12px;
+  background: var(--accent);
+  clip-path: polygon(0 43%, 79% 43%, 55% 13%, 64% 0, 100% 50%, 64% 100%, 55% 87%, 79% 57%, 0 57%);
+}
+
+.city-hero-directions a:is(:hover, :focus-visible) {
+  color: var(--accent);
+  border-color: currentColor;
+}
+
+@media (max-width: 1040px) {
+  .city-hero-directions ul {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 700px) {
+  .city-hero,
+  html[data-theme="dark"] .city-hero {
+    padding-block-start: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .city-hero-directions ul {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
+
+  .city-hero-directions a {
+    min-block-size: 48px;
+  }
+}

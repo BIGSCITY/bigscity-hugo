@@ -80,7 +80,9 @@
     ],
     "tags_raw": "AI for Health Management\nPublic Health\n关键词：同类婚配；血型；配偶选择",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-c815582711ed.pdf"
+      ],
       "code": [
         "https://cloud.tsinghua.edu.cn/d/e86e227d8e66475ba790/"
       ],
@@ -261,7 +263,9 @@
     ],
     "tags_raw": "AI for Finance\n行为金融\n关键词：金融杠杆；投资者行为；交易绩效；流动性供给；强制平仓",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-c5069e8821f2.pdf"
+      ],
       "code": [
         "https://onlinelibrary.wiley.com/doi/10.1111/jofi.13316#support-information"
       ],
@@ -362,7 +366,9 @@
     ],
     "tags_raw": "Urban Data-Traffic Prediction\nMechanism-Driven\n关键词：分解预测；法诺不等式；数据诱导误差；理论指导模型设计；时间序列预测",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-71eea5bd101f.pdf"
+      ],
       "code": [
         "https://github.com/bigscity/TGDL"
       ],
@@ -456,7 +462,9 @@
     ],
     "tags_raw": "Urban Data-Traffic Prediction\n可解释预测\n关键词：人类移动场论；可解释交通预测；势能场；时空数据挖掘",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-281c486af30e.pdf"
+      ],
       "code": [],
       "posts": [
         "https://mp.weixin.qq.com/s/pkOWz7brBNfkAYbUD5lWZw"
@@ -608,7 +616,9 @@
     ],
     "tags_raw": "AI for Urban Management\n地铁调度\nAI for Operational Research\n强化学习；Subway\n关键词：地铁系统；时空数据；神经网络；深度强化学习；城市计算",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-1b16532e96da.pdf"
+      ],
       "code": [
         "https://github.com/AutoDwell/AutoDwell.git"
       ],
@@ -720,7 +730,9 @@
     ],
     "tags_raw": "Time Series\n时序异常检查\nAI for 异常检测\n时序异常检查\n关键词：异常检测；生成对抗网络；多变量时间序列；伪标签",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-f372989321e1.pdf"
+      ],
       "code": [
         "https://github.com/sxxmason/FGANomaly"
       ],
@@ -812,7 +824,9 @@
     ],
     "tags_raw": "AI for Urban Management\n路径推荐\nUrban Data-Trajectory\n路径推荐\nAI for Operational Research\nNeuralized A* Search\n关键词：路径推荐；A星搜索；图神经网络；注意力机制；深度学习",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-personalized-route-recommendation-with-neural-network-enhanced-a-search-algorithm.pdf"
+      ],
       "code": [
         "https://github.com/bigscity/NASR"
       ],
@@ -918,7 +932,9 @@
     ],
     "tags_raw": "Urban Data-Trajectory\n轨迹恢复\n关键词：轨迹恢复；序列到序列模型；时空注意力；卡尔曼滤波",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-81c3f7a6b535.pdf"
+      ],
       "code": [],
       "posts": []
     },
@@ -1095,7 +1111,9 @@
     ],
     "tags_raw": "AI for Urban Management\n危化品管理\n关键词：城市安全；危险品运输；风险预测；概率图模型；因果网络",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-5be9e5c5801f.pdf"
+      ],
       "code": [],
       "posts": []
     },
@@ -1219,7 +1237,9 @@
     ],
     "tags_raw": "AI Foundational Technology\n联邦学习\n关键词：网络流量预测；联邦学习；异构数据；多尺度表示；个性化融合",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-c8d55ae34ca3.pdf"
+      ],
       "code": [
         "https://github.com/sunnyxuejj/P2FMS"
       ],
@@ -1349,7 +1369,9 @@
     ],
     "tags_raw": "AI for Urban Management\nRide-on-demand Services\n关键词：网约车；动态定价；寻客路线；司机收益",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-6750376f6bfd.pdf"
+      ],
       "code": [],
       "posts": []
     },
@@ -1582,7 +1604,9 @@
     ],
     "tags_raw": "AI for Urban Management\nRide-on-demand Services\n关键词：网约车；动态定价；寻客策略；强化学习",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-d7daa8cc98f4.pdf"
+      ],
       "code": [],
       "posts": []
     },
@@ -1680,7 +1704,9 @@
     ],
     "tags_raw": "Time Series\n可解释预测\n关键词：模糊认知图；时间序列预测；深度神经网络；可解释预测",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-4ef9d52a6fd3.pdf"
+      ],
       "code": [],
       "posts": []
     },
@@ -1764,7 +1790,9 @@
     ],
     "tags_raw": "AI for Health Management\n疫情建模\n关键词：流行病；未来研究；前瞻研究；设计研究；信息技术制品；影响",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-ece3231eb2d9.pdf"
+      ],
       "code": [],
       "posts": []
     },
@@ -1859,7 +1887,9 @@
     ],
     "tags_raw": "AI for Urban Management\n危化品管理\n关键词：大数据分析；重大挑战；信息三角互证；案例研究",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-35618c989da2.pdf"
+      ],
       "code": [],
       "posts": []
     },
@@ -1977,7 +2007,9 @@
     ],
     "tags_raw": "AI for Urban Management\nRide-on-demand Services\n关键词：司机收益；动态价格；强化学习；网约车",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-5a511e284a6a.pdf"
+      ],
       "code": [],
       "posts": []
     },
@@ -2062,7 +2094,9 @@
     ],
     "tags_raw": "AI for Health Management\n疫情建模\n关键词：公共卫生监测；数据分析；信息实践；案例研究",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-d003ff2d012b.pdf"
+      ],
       "code": [],
       "posts": []
     },
@@ -2319,7 +2353,9 @@
     "groups": [],
     "tags_raw": "",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC9851724/"
+      ],
       "code": [],
       "posts": []
     },
@@ -2422,7 +2458,9 @@
     ],
     "tags_raw": "AI for Health Management\nCOVID-19\n关键词：新冠肺炎；人口流动；元种群模型；防控政策评估",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-1aed0c5c77dd.pdf"
+      ],
       "code": [],
       "posts": [
         "https://mp.weixin.qq.com/s/53mKkvBvcx8hatVnZjHn2Q"
@@ -2618,7 +2656,9 @@
     ],
     "tags_raw": "AI for Health Management\nCOVID-19\n关键词：新型冠状病毒；无症状感染；年龄分层舱室模型",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-fc6ecede7b41.pdf"
+      ],
       "code": [
         "https://github.com/peiyiw/COVID-19_Role_Of_Age"
       ],
@@ -2802,7 +2842,9 @@
     "groups": [],
     "tags_raw": "",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-a98d0da68466.pdf"
+      ],
       "code": [],
       "posts": []
     },
@@ -2895,7 +2937,9 @@
     ],
     "tags_raw": "AI for Finance\n行为金融",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "https://jmsc.tju.edu.cn/jmsc/article/pdf/20210206"
+      ],
       "code": [],
       "posts": []
     },
@@ -3170,7 +3214,9 @@
     ],
     "tags_raw": "Time Series\nDeep Wavelet\n关键词：时间序列；小波；动态时间规整；注意力机制",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-e9c9fd1b2869.pdf"
+      ],
       "code": [],
       "posts": [
         "https://mp.weixin.qq.com/s/sH7Se0UgaFoQ5YVbY2HExA"
@@ -3247,7 +3293,9 @@
     ],
     "tags_raw": "AI for Health Management\nAI Diagnosis\n关键词：医疗信息学；表示学习；预训练",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-247e74104e5c.pdf"
+      ],
       "code": [],
       "posts": []
     },
@@ -3356,7 +3404,9 @@
     ],
     "tags_raw": "AI for Urban Management\n危化品管理\n关键词：危险化学品管理；时空数据挖掘；表示学习；城市计算",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-dc90acca6929.pdf"
+      ],
       "code": [],
       "posts": []
     },
@@ -3445,7 +3495,9 @@
     ],
     "tags_raw": "AI for Health Management\nAI Diagnosis\n关键词：医疗信息学；表示学习；预训练",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-cbddc3d6c7ee.pdf"
+      ],
       "code": [],
       "posts": []
     },
@@ -3550,7 +3602,9 @@
     ],
     "tags_raw": "Urban Data-Traffic Prediction\n数据生成\n关键词：跨城市迁移；交通流生成；扩散模型；检索增强生成",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-92c20598004e.pdf"
+      ],
       "code": [
         "https://github.com/lyd1881310/CRAFT",
         "https://github.com/Beihang-BIGSCity/CRAFT"
@@ -3784,7 +3838,9 @@
     ],
     "tags_raw": "人工智能理论\nApproximation Theory\n关键词：低秩网络；函数逼近；神经网络压缩；通用逼近理论",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-f250e8c91e99.pdf"
+      ],
       "code": [],
       "posts": [
         "https://mp.weixin.qq.com/s/cCx44P3qFyq9RVEAdkvxxQ"
@@ -3997,7 +4053,9 @@
     ],
     "tags_raw": "Time Series\n流体动力学\n关键词：偏微分方程求解；本征正交分解；互信息；神经算子",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-orthosolver-a-neural-proper-orthogonal-decomposition-solver-for-pdes.pdf"
+      ],
       "code": [
         "https://github.com/Huaer02/OrthoSolver"
       ],
@@ -5021,7 +5079,9 @@
     ],
     "tags_raw": "AI Foundational Technology\n联邦学习\n关键词：个性化联邦学习；边缘计算；数据集蒸馏；知识缓存",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-e4b42418eaaa.pdf"
+      ],
       "code": [],
       "posts": []
     },
@@ -6077,7 +6137,9 @@
     ],
     "tags_raw": "AI for Urban Management\n危化品管理",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "https://mba.buaa.edu.cn/info/1262/6051.htm"
+      ],
       "code": [],
       "posts": []
     },
@@ -6255,7 +6317,9 @@
     ],
     "tags_raw": "AI for Health Management\nCOVID-19\n关键词：新冠肺炎；传播动力学；非药物干预；疫情建模",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-442df95129ec.pdf"
+      ],
       "code": [],
       "posts": []
     },
@@ -6363,7 +6427,9 @@
     ],
     "tags_raw": "Survey & Tutorials\n关键词：数据智能；管理与决策；大数据；人工智能；物联网",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-b665e67a3106.pdf"
+      ],
       "code": [],
       "posts": []
     },
@@ -6491,7 +6557,9 @@
     ],
     "tags_raw": "AI for Urban Management\n网约车定价\n关键词：网约车；动态定价；寻客策略；司机收益",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-0255adc0a746.pdf"
+      ],
       "code": [],
       "posts": []
     },
@@ -6601,7 +6669,9 @@
     ],
     "tags_raw": "AI for Urban Management\n综述\nSurvey & Tutorials\n智慧城市\n关键词：智慧城市；体系架构；以数据为中心；数据活化；城市数据",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-9bc9e2e3fd12.pdf"
+      ],
       "code": [],
       "posts": []
     },
@@ -6695,7 +6765,9 @@
     ],
     "tags_raw": "AI for Urban Management\n综述\nSurvey & Tutorials\n智慧城市",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "https://crad.ict.ac.cn/cn/article/pdf/preview/2745.pdf#page=1"
+      ],
       "code": [],
       "posts": []
     },
@@ -6782,7 +6854,9 @@
     "groups": [],
     "tags_raw": "",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "https://doi.org/10.1109/MIS.2011.38"
+      ],
       "code": [],
       "posts": []
     },
@@ -6876,7 +6950,9 @@
     ],
     "tags_raw": "Urban Data-Traffic Prediction\n模型工具集\n关键词：交通预测；时空系统；可复现性",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-libcity-an-open-library-for-traffic-prediction.pdf"
+      ],
       "code": [
         "https://github.com/LibCity/Bigscity-LibCity"
       ],
@@ -7090,7 +7166,9 @@
     ],
     "tags_raw": "Urban Data-Representation Learning\n路网表征\n关键词：图神经网络；道路网络；表示学习",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-35b89be59631.pdf"
+      ],
       "code": [
         "https://gitee.com/solaris_wn/HRNR"
       ],
@@ -7309,7 +7387,9 @@
     ],
     "tags_raw": "Urban Data-Traffic Prediction\n可解释预测\n关键词：势能场；时空模型；可解释预测；深度学习",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-458ffa062297.pdf"
+      ],
       "code": [],
       "posts": []
     },
@@ -7707,7 +7787,9 @@
     ],
     "tags_raw": "AI for Urban Management\n路径推荐\nUrban Data-Trajectory\n路径推荐\nAI for Operational Research\nNeuralized A* Search\n关键词：最快路径规划；交通速度预测；启发式搜索",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-d5f015b23d8d.pdf"
+      ],
       "code": [],
       "posts": []
     },
@@ -8119,7 +8201,9 @@
     ],
     "tags_raw": "AI for Urban Management\nRide-on-demand Services\n关键词：网约车；动态价格预测；多源城市数据；供需关系",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-8957028642b7.pdf"
+      ],
       "code": [],
       "posts": []
     },
@@ -8207,7 +8291,9 @@
     ],
     "tags_raw": "AI for Urban Management\n危化品管理\n关键词：城市安全；智能交通；模式挖掘；因果分析",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-14484148d6ef.pdf"
+      ],
       "code": [],
       "posts": []
     },
@@ -8305,7 +8391,9 @@
     ],
     "tags_raw": "AI for Urban Management\n市民行为分析\n关键词：客流预测；知识融合；非负矩阵分解；冷启动",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-2a16e2d9e53f.pdf"
+      ],
       "code": [],
       "posts": []
     },
@@ -8403,7 +8491,9 @@
     ],
     "tags_raw": "Urban Data-Traffic Prediction\n可解释预测\n关键词：智能交通系统；深度学习；时空；时间序列预测；卷积神经网络",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-07936f606421.pdf"
+      ],
       "code": [],
       "posts": []
     },
@@ -8586,7 +8676,9 @@
     ],
     "tags_raw": "Urban Data-Traffic Prediction\n可解释预测；Mechanism-Driven\nSurvey & Tutorials\n交通预测\n关键词：城市计算；时空预测；可解释机器学习；物理机制；因果建模",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-058274f51f03.pdf"
+      ],
       "code": [],
       "posts": []
     },
@@ -8676,7 +8768,9 @@
     ],
     "tags_raw": "AI for Health Management\n疫情建模\n关键词：传染病建模；无代码；开源框架；大数据嵌入",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-1f6656b2fdc6.pdf"
+      ],
       "code": [
         "https://github.com/Bigscity-epidemic/Epidemic-Modeling-survey"
       ],
@@ -8753,7 +8847,9 @@
     ],
     "tags_raw": "AI for Health Management\nAI Diagnosis\n关键词：早期诊断；孪生网络；强化学习",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-1c8cdfd9496d.pdf"
+      ],
       "code": [],
       "posts": []
     },
@@ -9276,7 +9372,9 @@
     ],
     "tags_raw": "Urban Data-Representation Learning\n路网表征\n关键词：跨城市道路表示；频谱对齐；分层学习；迁移泛化",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-550d17c70a43.pdf"
+      ],
       "code": [],
       "posts": [
         "https://mp.weixin.qq.com/s/ufcZxC24LXhaEG0Z5DO64w"
@@ -9379,7 +9477,9 @@
     ],
     "tags_raw": "Urban Data-Traffic Prediction\nMechanism-Driven\n人工智能理论\nAI统计检验\n关键词：交通预测；贝叶斯神经网络；显著性检验；不确定性",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-6cd82a0483f3.pdf"
+      ],
       "code": [
         "https://github.com/liuzh-buaa/ST-nFBST"
       ],
@@ -9481,7 +9581,9 @@
     ],
     "tags_raw": "Urban Data-Representation Learning\n多要素表征\n关键词：地图实体表示学习；异质超图；多实体建模；空间语义",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-558d3e06b7bb.pdf"
+      ],
       "code": [
         "https://github.com/Beihang-BIGSCity/HygMap"
       ],
@@ -9761,7 +9863,9 @@
     ],
     "tags_raw": "AI for Health Management\n综述\nSurvey & Tutorials\nMedical AI\n关键词：医疗人工智能；统计设计；统计推断；可信人工智能；临床验证",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-acf8774aaeb3.pdf"
+      ],
       "code": [],
       "posts": []
     },
@@ -9860,7 +9964,9 @@
     ],
     "tags_raw": "Urban Data-Traffic Prediction\n模型工具集\n关键词：交通预测；基准构建；多智能体系统",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-251a147562e0.pdf"
+      ],
       "code": [
         "https://github.com/Beihang-BIGSCity/AgentCity"
       ],
@@ -10026,7 +10132,9 @@
     ],
     "tags_raw": "AI for Finance\n宏观经济\n关键词：宏观经济预测；深度学习",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-3b68fafba95c.pdf"
+      ],
       "code": [
         "https://github.com/lIcIIl/META"
       ],
@@ -10106,7 +10214,9 @@
     ],
     "tags_raw": "AI for Operational Research\n强化学习；UAV\n关键词：取送货问题；序贯决策；组合优化",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-3023dcdf30cc.pdf"
+      ],
       "code": [
         "https://github.com/luiluizi/MoE-Pointer"
       ],
@@ -10219,7 +10329,9 @@
     ],
     "tags_raw": "AI for Operational Research\nAgent as Solver\n关键词：路径规划；时空；大语言模型",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-e2c8c0801a1d.pdf"
+      ],
       "code": [
         "https://github.com/ShotDownDiane/co-agent"
       ],
@@ -10566,7 +10678,9 @@
     ],
     "tags_raw": "AI for Education\n智慧教育\n关键词：多模态融合；多模态学习分析；学生成绩预测；时间序列数据",
     "links": {
-      "pdf": [],
+      "pdf": [
+        "/downloads/papers/paper-db-16fa31764bc6.pdf"
+      ],
       "code": [],
       "posts": []
     },

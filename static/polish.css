@@ -8,7 +8,7 @@
 .gallery :is(.paper-detail-dialog,.lab-dialog){scroll-padding-block:24px}
 .gallery .site-header{gap:22px;padding-inline:6%;height:88px}
 .gallery .brand{font-size:27px;font-weight:750;letter-spacing:-.035em;margin-right:auto;flex:none}
-.gallery .main-nav{font-size:13px;gap:24px;line-height:1.6}
+.gallery .main-nav{font-size:14px;gap:24px;line-height:1.6}
 .gallery .main-nav>a{opacity:.86;min-height:40px;display:inline-flex;align-items:center}
 .gallery .main-nav>a[aria-current=page]{opacity:1;color:var(--ink)}
 .gallery .contact-nav,.gallery .search-trigger{background:transparent;border:0;border-radius:7px;padding:8px 10px;min-height:40px;font-size:13px;line-height:1.5;white-space:nowrap;color:var(--ink)}

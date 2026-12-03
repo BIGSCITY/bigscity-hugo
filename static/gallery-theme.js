@@ -12,10 +12,10 @@
     document.querySelector('meta[name="theme-color"]')?.setAttribute("content", theme === "light" ? "#F2F2F7" : "#000000");
     if (persist) { try { localStorage.setItem(key, theme); } catch {} }
     document.querySelectorAll('[data-theme-toggle]').forEach(button => {
-      button.setAttribute('aria-pressed', String(theme === 'light'));
-      const label = theme === 'light' ? themeText("切换为深色模式","Switch to dark mode") : themeText("切换为浅色模式","Switch to light mode");
-      button.setAttribute('aria-label', label); button.title = label;
-      button.querySelector('[data-theme-label]').textContent = theme === 'light' ? themeText("夜间","Dark") : themeText("日间","Light");
+      const dark = theme === 'dark';
+      const action = dark ? themeText("切换为浅色模式","Switch to light mode") : themeText("切换为深色模式","Switch to dark mode");
+      button.setAttribute('aria-pressed', String(dark));
+      button.title = action;
     });
     window.dispatchEvent(new CustomEvent('mairl-theme-change', {detail: {theme}}));
   }
