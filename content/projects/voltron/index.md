@@ -1,5 +1,5 @@
 {
-  "title": "智能体式具身智能",
+  "title": "具身智能体",
   "key": "voltron",
   "order": 3,
   "category": "具身智能",

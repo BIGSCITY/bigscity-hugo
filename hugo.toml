@@ -1,13 +1,15 @@
 baseURL = 'http://localhost:1313/'
-title = 'BIGSCity Lab · Bigdata Intelligence research Group on Smart Cities'
+title = 'BIGSCity · Bigdata Intelligence research Group on Smart Cities'
 defaultContentLanguage = 'zh'
+defaultContentLanguageInSubdir = true
+disableDefaultLanguageRedirect = true
 disableKinds = ['taxonomy', 'term', 'RSS', 'sitemap']
 publishDir = 'dist'
 buildFuture = false
 
 [params]
 labBrand = "BIGSCITY"
-labDisplayName = "BIGSCity Lab"
+labDisplayName = "BIGSCity"
 
 [markup.goldmark.renderer]
 unsafe = false

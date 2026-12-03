@@ -24,7 +24,7 @@ html[data-theme="light"] .gallery.home-page {
 }
 
 html[data-theme="dark"] .gallery.home-page {
-  --theme-line: #8293b2;
+  --theme-line: #485d80;
   --home-title: #f2f1f0;
   --home-name: #a6bdea;
   background: radial-gradient(ellipse at 49% 49%, #0d2041 0%, #0c192f 64%, #0d1527 100%);
@@ -88,7 +88,7 @@ html[data-theme="dark"] .city-hero-brushes {
 .city-hero {
   inline-size: min(88%, 1440px);
   margin-inline: auto;
-  padding-block: clamp(12px, 1.67svh, 20px) clamp(42px, 8svh, 88px);
+  padding-block: clamp(4px, .8svh, 10px) clamp(42px, 8svh, 88px);
 }
 
 .city-hero-feature {
@@ -97,13 +97,9 @@ html[data-theme="dark"] .city-hero-brushes {
 
 .city-hero-art {
   display: block;
-  inline-size: min(100%, 53rem, 91svh);
+  inline-size: min(100%, 46rem, 79svh);
   block-size: auto;
   margin-inline: auto;
-  mask-image:
-    linear-gradient(to right, transparent, black 3%, black 97%, transparent),
-    linear-gradient(to bottom, transparent, black 3%, black 97%, transparent);
-  mask-composite: intersect;
 }
 
 .city-hero-art-dark,
@@ -113,33 +109,29 @@ html[data-theme="dark"] .city-hero-art-light {
 
 html[data-theme="dark"] .city-hero-art-dark {
   display: block;
-  inline-size: min(100%, 57.5rem, 96svh);
-  mask-image:
-    linear-gradient(to right, transparent, black 5%, black 95%, transparent),
-    linear-gradient(to bottom, transparent, black 3%, black 97%, transparent);
+  inline-size: min(100%, 48rem, 82svh);
 }
 
 html[data-theme="dark"] .city-hero {
-  padding-block-start: clamp(8px, .85svh, 14px);
+  padding-block-start: clamp(8px, 1.1svh, 15px);
 }
 
 .gallery .city-hero h1 {
   --type-font: "Baskervville", Baskerville, Georgia, serif;
-  margin: 0;
+  margin: clamp(16px, 2.4svh, 28px) 0 0;
   color: var(--home-title);
-  font-size: clamp(2.7rem, 6.45vw, 6.2rem);
+  font-size: clamp(2.35rem, 5.5vw, 5.1rem);
   font-weight: 520;
   line-height: 1.05;
   letter-spacing: -.025em;
 }
 
 html[data-theme="dark"] .gallery .city-hero h1 {
-  margin-block-start: -5px;
   letter-spacing: -.015em;
 }
 
 .city-hero-name {
-  margin: .28em 0 0;
+  margin: .46em 0 0;
   color: var(--home-name, var(--ink));
   font-size: clamp(1.125rem, 1.87vw, 1.8125rem);
   font-weight: 550;
@@ -149,15 +141,15 @@ html[data-theme="dark"] .gallery .city-hero h1 {
 
 .city-hero-intro {
   max-inline-size: 64rem;
-  margin: .58em auto 0;
+  margin: .86em auto 0;
   color: var(--muted);
-  font-size: clamp(.9375rem, 1.18vw, 1.125rem);
+  font-size: clamp(.875rem, 1.05vw, 1rem);
   line-height: 1.48;
   text-wrap: balance;
 }
 
 .city-hero-directions {
-  margin-block-start: clamp(24px, 3.35svh, 40px);
+  margin-block-start: clamp(28px, 4.4svh, 52px);
 }
 
 .city-hero-directions ul {
@@ -204,9 +196,10 @@ html[data-theme="dark"] .gallery .city-hero h1 {
 }
 
 @media (max-width: 700px) {
+
   .city-hero,
   html[data-theme="dark"] .city-hero {
-    padding-block-start: 20px;
+    padding-block-start: 9px;
   }
 }
 

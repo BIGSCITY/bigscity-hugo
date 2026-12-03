@@ -1,5 +1,4 @@
 {{- $config := hugo.Data.publication_labels -}}
-{{- $language := site.Language.Lang -}}
 {{- $override := index $config.overrides .id -}}
 {{- $categories := slice -}}
 {{- $secondary := slice -}}
@@ -10,15 +9,13 @@
   {{- end -}}
   {{- $categories = $categories | append $category -}}
   {{- with index $config.secondary_groups .primary -}}
-    {{- $secondary = $secondary | append (index . $language) -}}
+    {{- $secondary = $secondary | append .en -}}
   {{- end -}}
   {{- range .secondary -}}
     {{- range split (replace . "；" ";") ";" -}}
       {{- $key := strings.TrimSpace . -}}
       {{- $label := index $config.secondary $key | default $key -}}
-      {{- if eq $language "en" -}}
-        {{- $label = index $config.secondary_en $label | default $label -}}
-      {{- end -}}
+      {{- $label = index $config.secondary_en $label | default $label -}}
       {{- with $label -}}{{- $secondary = $secondary | append . -}}{{- end -}}
     {{- end -}}
   {{- end -}}
@@ -26,7 +23,7 @@
 {{- with $override -}}
   {{- $categories = slice .category -}}
   {{- with .secondary_group -}}
-    {{- $secondary = $secondary | append (index (index $config.secondary_groups .) $language) -}}
+    {{- $secondary = $secondary | append (index $config.secondary_groups .).en -}}
   {{- end -}}
 {{- end -}}
 {{- if not $categories -}}{{- $categories = slice "other" -}}{{- end -}}

@@ -8,14 +8,10 @@ html {
 
 .gallery .site-header {
   --type-font: var(--site-header-font);
-  block-size: 94px;
+  block-size: 78px;
   border-block-end: 0;
   background: var(--bg);
   backdrop-filter: none;
-}
-
-html[data-theme="dark"] .gallery:not(.home-page) .site-header {
-  block-size: 92px;
 }
 
 .gallery .site-header .main-nav {
@@ -76,9 +72,8 @@ html[data-theme="dark"] .gallery:not(.home-page) .site-header {
 }
 
 @media (max-width: 700px) {
-  .gallery .site-header,
-  html[data-theme="dark"] .gallery:not(.home-page) .site-header {
-    block-size: 72px;
+  .gallery .site-header {
+    block-size: 66px;
   }
 
   .gallery .site-header {

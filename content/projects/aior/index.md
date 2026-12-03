@@ -1,5 +1,5 @@
 {
-  "title": "AI 原生运筹学",
+  "title": "AI运筹优化",
   "key": "aior",
   "order": 4,
   "category": "人工智能驱动的组合优化",

@@ -597,13 +597,13 @@
     "other": "城市计算"
   },
   "ui_213": {
-    "other": "面向管理的人工智能"
+    "other": "人工智能管理"
   },
   "ui_214": {
-    "other": "智能体式具身智能"
+    "other": "具身智能体"
   },
   "ui_215": {
-    "other": "AI 原生运筹学"
+    "other": "AI运筹优化"
   },
   "paperCount": {
     "other": "{{ .Count }} 篇论文"

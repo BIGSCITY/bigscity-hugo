@@ -1,6 +1,5 @@
 {{- $topics := .topics -}}
 {{- if not $topics -}}{{- $topics = partial "publication-topics.html" . -}}{{- end -}}
-{{- $language := site.Language.Lang -}}
 <article class="publication-row" id="{{ .id }}">
   <div class="publication-meta">
     <span class="paper-chip chip-venue" title="{{ .display_venue_full }}">{{ .display_venue_line }}</span>
@@ -15,7 +14,7 @@
       {{ end }}
       {{ range $topics.categories }}
         {{ range where hugo.Data.publication_labels.categories "id" . }}
-          <span class="paper-chip chip-primary">{{ index . $language }}</span>
+          <span class="paper-chip chip-primary">{{ .en }}</span>
         {{ end }}
       {{ end }}
       {{ range $topics.secondary }}

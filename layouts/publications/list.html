@@ -1,10 +1,9 @@
 {{ define "main" }}
 {{ $listedVenues := slice "TPAMI" "TKDE" "TMC" "TOIS" "KDD" "NeurIPS" "ICML" "ICLR" "AAAI" "ICDE" "VLDB" "UbiComp" }}
 {{ $papers := slice }}
-{{ $language := site.Language.Lang }}
 {{ $categoryLabels := dict }}
 {{ range hugo.Data.publication_labels.categories }}
-  {{ $categoryLabels = merge $categoryLabels (dict .id (index . $language)) }}
+  {{ $categoryLabels = merge $categoryLabels (dict .id (.en)) }}
 {{ end }}
 {{ range partial "papers-for-language.html" . }}
   {{ $venueFilter := "other" }}

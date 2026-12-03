@@ -1,5 +1,5 @@
 {
-  "title": "面向管理的人工智能",
+  "title": "人工智能管理",
   "key": "owm",
   "order": 2,
   "category": "本体世界模型",

@@ -32,7 +32,7 @@
         <a href="{{ partial "local-url.html" (print "/publications/?member=" .Params.member_id) }}">{{ i18n "ui_045" }}</a>
       </div>
       <div class="publication-app publication-results">
-        {{ range $papers }}
+        {{ range sort $papers "year" "desc" }}
           {{ partial "database-paper-row.html" . }}
         {{ end }}
       </div>
