@@ -1,27 +1,50 @@
 {{ define "main" }}
+{{ $other := dict }}
+{{ range first 1 .Translations }}{{ $other = .Params }}{{ end }}
+{{ $otherTracks := $other.tracks | default (slice) }}
 <section class="section-index join-page wrap" aria-labelledby="join-title">
   <header class="section-index-heading">
     <h1 id="join-title">{{ .Title }}</h1>
   </header>
 
   <div class="join-grid">
-    {{ range .Params.tracks }}
+    {{ range $i, $track := .Params.tracks }}
     <article class="join-card">
-      <h2>{{ .title }}</h2>
-      <p class="join-card-body">{{ .body }}</p>
+      <div class="join-card-content">
+        <h2>{{ $track.title }}</h2>
+        <p class="join-card-body">{{ $track.body }}</p>
+      </div>
+      {{ if lt $i (len $otherTracks) }}
+        {{ with index $otherTracks $i }}
+          <div class="join-card-content join-card-sizing" aria-hidden="true" lang="{{ (index $.Translations 0).Language.Locale }}">
+            <h2>{{ .title }}</h2>
+            <p class="join-card-body">{{ .body }}</p>
+          </div>
+        {{ end }}
+      {{ end }}
     </article>
     {{ end }}
     <article class="join-card">
-      <h2>{{ .Params.contact_heading }}</h2>
-      <div class="join-channels">
-        {{ range .Params.channels }}
-          {{ if .url }}
-            <a class="join-channel join-channel-{{ .kind }}" href="{{ .url }}" target="_blank" rel="noopener">{{ .label }}</a>
-          {{ else }}
-            <button class="join-channel join-channel-{{ .kind }}" type="button" disabled title="{{ $.Params.coming_soon }}">{{ .label }}</button>
+      <div class="join-card-content">
+        <h2>{{ .Params.contact_heading }}</h2>
+        <div class="join-channels">
+          {{ range .Params.channels }}
+            {{ if .url }}
+              <a class="join-channel join-channel-{{ .kind }}" href="{{ .url }}" target="_blank" rel="noopener">{{ .label }}</a>
+            {{ else }}
+              <button class="join-channel join-channel-{{ .kind }}" type="button" disabled title="{{ $.Params.coming_soon }}">{{ .label }}</button>
+            {{ end }}
           {{ end }}
-        {{ end }}
+        </div>
       </div>
+      {{ with $other.contact_heading }}
+        <div class="join-card-content join-card-sizing" aria-hidden="true" lang="{{ (index $.Translations 0).Language.Locale }}">
+          <h2>{{ . }}</h2>
+          <div class="join-channels">
+            {{ range $other.channels }}<span class="join-channel join-channel-{{ .kind }}">{{ .label }}</span>{{ end }}
+          </div>
+        </div>
+      {{ end }}
     </article>
   </div>
 

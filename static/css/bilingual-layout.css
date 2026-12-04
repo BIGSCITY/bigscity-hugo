@@ -8,6 +8,11 @@ html {
   isolation: isolate;
 }
 
+body.gallery {
+  min-block-size: 100vh;
+  min-block-size: 100dvh;
+}
+
 .gallery .site-header {
   --type-font: var(--site-header-font);
   block-size: 78px;
@@ -770,18 +775,30 @@ html[data-theme="dark"] body.gallery:not(.home-page) .city-hero-brushes {
 .gallery .join-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-auto-rows: 1fr;
   gap: 20px;
   margin-block-start: 28px;
 }
 
 .gallery .join-card {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
   padding: 28px 30px;
   border: 1px solid color-mix(in srgb, var(--line) 82%, transparent);
   border-radius: 18px;
   background: color-mix(in srgb, var(--panel) 78%, transparent);
+}
+
+.gallery .join-card-content {
+  grid-area: 1 / 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Both translations contribute to the same card size. */
+.gallery .join-card-sizing {
+  visibility: hidden;
 }
 
 .gallery .join-card h2 {
@@ -884,6 +901,7 @@ html[data-theme="dark"] body.gallery:not(.home-page) .city-hero-brushes {
 @media (max-width: 760px) {
   .gallery .join-grid {
     grid-template-columns: minmax(0, 1fr);
+    grid-auto-rows: auto;
   }
 
   .gallery .join-card {
