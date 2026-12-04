@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 152" fill="none">
+  <defs>
+    <linearGradient id="warm" x1="15" y1="101" x2="98" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#ffe067"/>
+      <stop offset="1" stop-color="#ff824b"/>
+    </linearGradient>
+    <linearGradient id="cool" x1="52" y1="127" x2="149" y2="68" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#28d4dc"/>
+      <stop offset="1" stop-color="#269eee"/>
+    </linearGradient>
+  </defs>
+  <g stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+    <path stroke="url(#warm)" d="M15 43 57 17a9 9 0 0 1 9 0l38 22-46 28-43-24Zm0 0v47a7 7 0 0 0 3.5 6.1L58 121V67"/>
+    <path stroke="url(#cool)" d="m58 121 35 20a9 9 0 0 0 9 0l43-27a7 7 0 0 0 3.5-6V69a7 7 0 0 0-3.5-6L104 39v55l41 20M58 121l46-27"/>
+  </g>
+  <g fill="#fcf6eb">
+    <path fill-rule="evenodd" d="m23 54 17 10c7 4 11 10 11 16 0 4-2 6-5 6 5 4 7 8 7 13 0 7-5 9-12 4L23 92V54Zm6.8 11.5v9.1l9 5.3c3.4 2 5.3 1.5 5.3-1.4 0-2.8-1.9-5.3-5.3-7.3l-9-5.7Zm0 15.5v9.5l10.1 6.2c3.8 2.3 6 1.7 6-1.3 0-3.2-2.2-6-6-8.2L29.8 81Z"/>
+    <path d="m79 62 8.1-5v38l-8.1 5V62Z"/>
+    <path d="M127.8 61.4c5.1 2.9 9.7 7.7 13.2 12.9l-4.4 2.1c-2.4-3.7-5.5-7.1-8.8-9-5.4-3.2-9.3-.4-9.3 6.6 0 7.6 4.2 15 10 18.4 2.4 1.4 4.5 1.9 6.1 1.6v-7l-7.2-4.3v-5.9l13.8 8.1v16.8c-3.5.9-7.7-.4-13-3.5-10.5-6.1-16.9-16.6-16.9-28 0-10.1 6.4-14.9 16.5-8.8Z"/>
+  </g>
+</svg>

@@ -1,14 +1,7 @@
 {
-  "title": "加入我们",
-  "email_label": "联系邮箱",
-  "email_display": "jywang at buaa dot edu dot cn",
-  "areas_label": "研究方向",
-  "areas": [
-    "城市计算",
-    "人工智能管理",
-    "具身智能体",
-    "AI运筹优化"
-  ],
+  "title": "联系我们",
+  "email_label": "复制邮箱",
+  "email_display": "bigscity@126.com",
   "tracks": [
     {
       "title": "学生招收",
@@ -17,6 +10,27 @@
     {
       "title": "师资与博士后",
       "body": "实验室长期招聘青年教师与博士后，欢迎有志于相关前沿研究方向的学者来信联系与交流。"
+    },
+    {
+      "title": "开源合作伙伴",
+      "body": "欢迎高校、科研机构、企业及开源社区参与我们的开源项目，一起开展研究、开发工具和建设社区。"
+    }
+  ],
+  "contact_heading": "联系方式",
+  "coming_soon": "即将开放",
+  "channels": [
+    {
+      "kind": "wechat",
+      "label": "微信公众号"
+    },
+    {
+      "kind": "rednote",
+      "label": "小红书账号",
+      "url": "https://www.xiaohongshu.com/user/profile/6571e60e000000001c0183f5"
+    },
+    {
+      "kind": "wechat",
+      "label": "微信群"
     }
   ]
 }

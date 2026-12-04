@@ -33,7 +33,7 @@
         {{ with .Params.dblp }}<a class="member-resource member-dblp" href="{{ . }}" target="_blank" rel="noopener">{{ i18n "dblpProfile" }}</a>{{ end }}
         {{ with .Params.scholar }}<a class="member-resource member-scholar" href="{{ . }}" target="_blank" rel="noopener">{{ i18n "ui_220" }}</a>{{ end }}
         {{ with .Params.email }}<a href="mailto:{{ . }}">{{ i18n "ui_041" }}</a>{{ end }}
-        {{ with .Params.email_display }}<span>{{ . }}</span>{{ end }}
+        {{ with .Params.email_display }}<span class="member-resource member-email">{{ . }}</span>{{ end }}
       </div>
     </div>
   </header>

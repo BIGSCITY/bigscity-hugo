@@ -594,7 +594,7 @@
     "other": "Statistical Tests for Replacing Human Decision Makers with Algorithms"
   },
   "ui_211": {
-    "other": "BIGSCity · Big Data Intelligence Group for Smart Cities. Innovative AI and Big Data Technologies for Smarter Management, Production, Services, and Living in Modern Cities."
+    "other": "BIGSCity · Big Data & Intelligence Group on Smart Cities. Innovative AI and Big Data Technologies for Smarter Management, Production, Services, and Living in Modern Cities."
   },
   "ui_212": {
     "other": "Urban Computing"
@@ -619,7 +619,7 @@
     "other": "WeChat"
   },
   "ui_219": {
-    "other": "Xiaohongshu"
+    "other": "RedNote"
   },
   "ui_220": {
     "other": "Google Scholar"
@@ -703,6 +703,6 @@
     "other": "All"
   },
   "navJoin": {
-    "other": "Join Us"
+    "other": "Contact Us"
   }
 }

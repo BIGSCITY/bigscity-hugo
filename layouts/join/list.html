@@ -4,14 +4,6 @@
     <h1 id="join-title">{{ .Title }}</h1>
   </header>
 
-  {{ with .Params.areas }}
-  <div class="join-areas" aria-label="{{ $.Params.areas_label }}">
-    {{ range . }}
-      <span class="join-area-pill">{{ . }}</span>
-    {{ end }}
-  </div>
-  {{ end }}
-
   <div class="join-grid">
     {{ range .Params.tracks }}
     <article class="join-card">
@@ -19,13 +11,24 @@
       <p class="join-card-body">{{ .body }}</p>
     </article>
     {{ end }}
+    <article class="join-card">
+      <h2>{{ .Params.contact_heading }}</h2>
+      <div class="join-channels">
+        {{ range .Params.channels }}
+          {{ if .url }}
+            <a class="join-channel join-channel-{{ .kind }}" href="{{ .url }}" target="_blank" rel="noopener">{{ .label }}</a>
+          {{ else }}
+            <button class="join-channel join-channel-{{ .kind }}" type="button" disabled title="{{ $.Params.coming_soon }}">{{ .label }}</button>
+          {{ end }}
+        {{ end }}
+      </div>
+      {{ with .Params.email_display }}
+        <button class="join-email-text" type="button" data-copy-text="{{ . }}" aria-label="{{ $.Params.email_label }} {{ . }}">
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="1.5"/><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2h-6A1.5 1.5 0 0 0 2 3.5v6A1.5 1.5 0 0 0 3.5 11H5"/></svg>
+          {{ . }}
+        </button>
+      {{ end }}
+    </article>
   </div>
-
-  {{ with .Params.email_display }}
-  <div class="join-contact">
-    <span class="join-contact-label">{{ $.Params.email_label }}</span>
-    <span class="join-email-text">{{ . }}</span>
-  </div>
-  {{ end }}
 </section>
 {{ end }}

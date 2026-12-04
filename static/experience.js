@@ -7,6 +7,7 @@ function toast(message){const el=$('.toast');el.textContent=message;el.classList
 async function copy(text){toast(experienceText("正在复制…","Copying\u2026"));try{if(!navigator.clipboard)throw Error();await Promise.race([navigator.clipboard.writeText(text),new Promise((_,reject)=>setTimeout(()=>reject(Error()),2000))]);toast(experienceText("已复制，可直接分享","Copied and ready to share"))}catch{const dialog=$('#detail-dialog');const title=$('#detail-title');title.textContent=experienceText("复制内容","Copy text");const p=$('p',dialog);p.textContent=text;p.style.userSelect='all';dialog.showModal();toast(experienceText("浏览器未完成复制，可在浮层中选择文本","Copying was unavailable. Select the text in the dialog."))}}
 $$('[data-share]').forEach(b=>b.addEventListener('click',()=>copy(location.href)));
 $$('[data-copy-cite]').forEach(b=>b.addEventListener('click',()=>copy(b.dataset.copyCite)));
+$$('[data-copy-text]').forEach(b=>b.addEventListener('click',()=>copy(b.dataset.copyText)));
 $$('[data-dialog]').forEach(b=>b.addEventListener('click',()=>$('#'+b.dataset.dialog).showModal()));
 $$('.dialog-close').forEach(b=>b.addEventListener('click',()=>b.closest('dialog').close()));
 $$('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target===d)d.close()}));

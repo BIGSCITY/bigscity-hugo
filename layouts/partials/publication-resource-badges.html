@@ -30,15 +30,23 @@
 {{- range first 1 $code -}}
   {{- $badges = $badges | append (dict "url" . "label" (i18n "publicationCode") "kind" "code") -}}
 {{- end -}}
-{{- range .posts -}}
-  {{- if findRE "^https?://" . -}}
-    {{- $badges = $badges | append (dict "url" . "label" (i18n "ui_070") "kind" "article") -}}
-    {{- break -}}
-  {{- end -}}
-{{- end -}}
 {{- if gt (len $code) 1 -}}
   {{- range after 1 $code -}}
     {{- $badges = $badges | append (dict "url" . "label" (i18n "ui_069") "kind" "code") -}}
+  {{- end -}}
+{{- end -}}
+{{- $socials := slice
+  (dict "kind" "wechat" "label" (i18n "ui_218") "hosts" (slice "mp.weixin.qq.com"))
+  (dict "kind" "rednote" "label" (i18n "ui_219") "hosts" (slice "xiaohongshu.com" "www.xiaohongshu.com" "xhslink.com")) -}}
+{{- $posts := .posts -}}
+{{- range $socials -}}
+  {{- $channel := . -}}
+  {{- range $posts -}}
+    {{- $url := urls.Parse . -}}
+    {{- if and (in (slice "http" "https") $url.Scheme) (in $channel.hosts $url.Hostname) -}}
+      {{- $badges = $badges | append (dict "url" . "label" $channel.label "kind" $channel.kind) -}}
+      {{- break -}}
+    {{- end -}}
   {{- end -}}
 {{- end -}}
 {{- return $badges -}}
