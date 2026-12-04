@@ -15,24 +15,16 @@
   {{- end -}}
 {{- end -}}
 {{- if $arxiv -}}
-  {{- $badges = append $otherPDF $arxiv -}}
+  {{- $badges = first 1 $arxiv -}}
 {{- else if $localPDF -}}
   {{- $badges = $badges | append (dict "url" $localPDF "label" "PDF" "kind" "paper") -}}
 {{- else -}}
-  {{- $badges = $otherPDF -}}
+  {{- $badges = first 1 $otherPDF -}}
 {{- end -}}
-{{- $code := slice -}}
 {{- range .code -}}
   {{- if findRE "^https?://" . -}}
-    {{- $code = $code | append . -}}
-  {{- end -}}
-{{- end -}}
-{{- range first 1 $code -}}
-  {{- $badges = $badges | append (dict "url" . "label" (i18n "publicationCode") "kind" "code") -}}
-{{- end -}}
-{{- if gt (len $code) 1 -}}
-  {{- range after 1 $code -}}
-    {{- $badges = $badges | append (dict "url" . "label" (i18n "ui_069") "kind" "code") -}}
+    {{- $badges = $badges | append (dict "url" . "label" (i18n "publicationCode") "kind" "code") -}}
+    {{- break -}}
   {{- end -}}
 {{- end -}}
 {{- $socials := slice

@@ -1,6 +1,7 @@
 {
   "title": "联系我们",
-  "email_label": "复制邮箱",
+  "email_label": "联系邮箱",
+  "email_copy_label": "复制邮箱",
   "email_display": "bigscity@126.com",
   "tracks": [
     {
@@ -21,16 +22,16 @@
   "channels": [
     {
       "kind": "wechat",
-      "label": "微信公众号"
+      "label": "公众号"
     },
     {
       "kind": "rednote",
-      "label": "小红书账号",
+      "label": "小红书",
       "url": "https://www.xiaohongshu.com/user/profile/6571e60e000000001c0183f5"
     },
     {
-      "kind": "wechat",
-      "label": "微信群"
+      "kind": "group",
+      "label": "交流群"
     }
   ]
 }

@@ -22,13 +22,14 @@
           {{ end }}
         {{ end }}
       </div>
-      {{ with .Params.email_display }}
-        <button class="join-email-text" type="button" data-copy-text="{{ . }}" aria-label="{{ $.Params.email_label }} {{ . }}">
-          <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.35" aria-hidden="true"><rect x="5" y="5" width="9" height="9" rx="1.5"/><path d="M11 5V3.5A1.5 1.5 0 0 0 9.5 2h-6A1.5 1.5 0 0 0 2 3.5v6A1.5 1.5 0 0 0 3.5 11H5"/></svg>
-          {{ . }}
-        </button>
-      {{ end }}
     </article>
   </div>
+
+  {{ with .Params.email_display }}
+  <div class="join-contact">
+    <span class="join-contact-label">{{ $.Params.email_label }}</span>
+    <button class="join-email-text" type="button" data-copy-text="{{ . }}" aria-label="{{ $.Params.email_copy_label }} {{ . }}">{{ . }}</button>
+  </div>
+  {{ end }}
 </section>
 {{ end }}

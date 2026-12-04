@@ -1,6 +1,7 @@
 {
   "title": "Contact Us",
-  "email_label": "Copy email address",
+  "email_label": "Email",
+  "email_copy_label": "Copy email address",
   "email_display": "bigscity@126.com",
   "tracks": [
     {
@@ -16,12 +17,12 @@
       "body": "We welcome universities, research institutions, companies, and open-source communities to contribute to our projects and collaborate on research, software, and community development."
     }
   ],
-  "contact_heading": "Get in Touch",
+  "contact_heading": "Social Channels",
   "coming_soon": "Coming soon",
   "channels": [
     {
       "kind": "wechat",
-      "label": "WeChat Official Account"
+      "label": "WeChat"
     },
     {
       "kind": "rednote",
@@ -29,8 +30,8 @@
       "url": "https://www.xiaohongshu.com/user/profile/6571e60e000000001c0183f5"
     },
     {
-      "kind": "wechat",
-      "label": "WeChat Group"
+      "kind": "group",
+      "label": "Discussion Group"
     }
   ]
 }
