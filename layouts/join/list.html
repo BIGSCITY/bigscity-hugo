@@ -27,32 +27,40 @@
     <article class="join-card">
       <div class="join-card-content">
         <h2>{{ .Params.contact_heading }}</h2>
-        <div class="join-channels">
-          {{ range .Params.channels }}
-            {{ if .url }}
-              <a class="join-channel join-channel-{{ .kind }}" href="{{ .url }}" target="_blank" rel="noopener">{{ .label }}</a>
-            {{ else }}
-              <button class="join-channel join-channel-{{ .kind }}" type="button" disabled title="{{ $.Params.coming_soon }}">{{ .label }}</button>
+        <div class="join-channel-layout">
+          <div class="join-channels">
+            {{ range .Params.channels }}
+              {{ if .url }}
+                <a class="join-channel join-channel-{{ .kind }}" href="{{ .url }}"{{ if hasPrefix .url "mailto:" }} title="{{ strings.TrimPrefix "mailto:" .url }}"{{ else }} target="_blank" rel="noopener"{{ end }}>{{ .label }}</a>
+              {{ else }}
+                <button class="join-channel join-channel-{{ .kind }}" type="button" disabled title="{{ $.Params.coming_soon }}">{{ .label }}</button>
+              {{ end }}
             {{ end }}
-          {{ end }}
+          </div>
+          <figure class="join-group">
+            <figcaption>{{ .Params.group_label }}</figcaption>
+            <img class="join-group-qr" src="{{ "art/discussion-group-preview.svg" | relURL }}" width="116" height="116" alt="{{ .Params.group_placeholder }}">
+            <span class="join-group-note">{{ .Params.group_placeholder }}</span>
+          </figure>
         </div>
       </div>
       {{ with $other.contact_heading }}
         <div class="join-card-content join-card-sizing" aria-hidden="true" lang="{{ (index $.Translations 0).Language.Locale }}">
           <h2>{{ . }}</h2>
-          <div class="join-channels">
-            {{ range $other.channels }}<span class="join-channel join-channel-{{ .kind }}">{{ .label }}</span>{{ end }}
+          <div class="join-channel-layout">
+            <div class="join-channels">
+              {{ range $other.channels }}<span class="join-channel join-channel-{{ .kind }}">{{ .label }}</span>{{ end }}
+            </div>
+            <div class="join-group">
+              <span>{{ $other.group_label }}</span>
+              <span class="join-group-qr"></span>
+              <span class="join-group-note">{{ $other.group_placeholder }}</span>
+            </div>
           </div>
         </div>
       {{ end }}
     </article>
   </div>
 
-  {{ with .Params.email_display }}
-  <div class="join-contact">
-    <span class="join-contact-label">{{ $.Params.email_label }}</span>
-    <button class="join-email-text" type="button" data-copy-text="{{ . }}" aria-label="{{ $.Params.email_copy_label }} {{ . }}">{{ . }}</button>
-  </div>
-  {{ end }}
 </section>
 {{ end }}

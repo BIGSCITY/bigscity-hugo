@@ -389,7 +389,9 @@ html[data-theme="light"] .gallery .publication-app {
 }
 
 .gallery :is(.publication-app, .paper-actions) .chip-resource-rednote::before {
-  mask-image: url("art/social-rednote.svg");
+  inline-size: 1.8em;
+  block-size: 1.08em;
+  mask-image: url("art/social-rednote.svg?v=2");
 }
 
 .gallery .paper-actions .chip-resource {

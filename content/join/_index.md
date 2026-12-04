@@ -1,8 +1,5 @@
 {
   "title": "联系我们",
-  "email_label": "联系邮箱",
-  "email_copy_label": "复制邮箱",
-  "email_display": "bigscity@126.com",
   "tracks": [
     {
       "title": "学生招收",
@@ -19,6 +16,8 @@
   ],
   "contact_heading": "联系方式",
   "coming_soon": "即将开放",
+  "group_label": "交流群",
+  "group_placeholder": "占位二维码",
   "channels": [
     {
       "kind": "wechat",
@@ -30,8 +29,14 @@
       "url": "https://www.xiaohongshu.com/user/profile/6571e60e000000001c0183f5"
     },
     {
-      "kind": "group",
-      "label": "交流群"
+      "kind": "email",
+      "label": "邮箱",
+      "url": "mailto:bigscity@126.com"
+    },
+    {
+      "kind": "github",
+      "label": "GitHub",
+      "url": "https://github.com/BIGSCITY"
     }
   ]
 }

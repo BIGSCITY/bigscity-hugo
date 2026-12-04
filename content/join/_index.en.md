@@ -1,8 +1,5 @@
 {
   "title": "Contact Us",
-  "email_label": "Email",
-  "email_copy_label": "Copy email address",
-  "email_display": "bigscity@126.com",
   "tracks": [
     {
       "title": "Students & Interns",
@@ -19,6 +16,8 @@
   ],
   "contact_heading": "Social Channels",
   "coming_soon": "Coming soon",
+  "group_label": "Discussion Group",
+  "group_placeholder": "Placeholder QR code",
   "channels": [
     {
       "kind": "wechat",
@@ -30,8 +29,14 @@
       "url": "https://www.xiaohongshu.com/user/profile/6571e60e000000001c0183f5"
     },
     {
-      "kind": "group",
-      "label": "Discussion Group"
+      "kind": "email",
+      "label": "Email",
+      "url": "mailto:bigscity@126.com"
+    },
+    {
+      "kind": "github",
+      "label": "GitHub",
+      "url": "https://github.com/BIGSCITY"
     }
   ]
 }

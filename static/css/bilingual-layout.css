@@ -816,18 +816,27 @@ html[data-theme="dark"] body.gallery:not(.home-page) .city-hero-brushes {
   line-height: 1.8;
 }
 
+.gallery .join-channel-layout {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  gap: clamp(10px, 2vw, 22px);
+}
+
 .gallery .join-channels {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
+  display: grid;
+  justify-self: center;
+  inline-size: min(100%, 8rem);
+  gap: 6px;
 }
 
 .gallery .join-channel {
   display: inline-flex;
+  justify-content: center;
   align-items: center;
   gap: 7px;
-  min-block-size: 36px;
-  padding: 7px 13px;
+  min-block-size: 34px;
+  padding: 6px 8px;
   border: 1px solid var(--resource-line);
   border-radius: 999px;
   background: var(--resource-fill);
@@ -852,11 +861,20 @@ html[data-theme="dark"] body.gallery:not(.home-page) .city-hero-brushes {
 }
 
 .gallery .join-channel-rednote {
-  --channel-icon: url("../art/social-rednote.svg");
+  --channel-icon: url("../art/social-rednote.svg?v=2");
 }
 
-.gallery .join-channel-group {
-  --channel-icon: url("../art/social-group.svg");
+.gallery .join-channel-rednote::before {
+  inline-size: 26px;
+  block-size: 16px;
+}
+
+.gallery .join-channel-email {
+  --channel-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='white' stroke-width='1.45' stroke-linecap='round' stroke-linejoin='round'%3E%3Crect x='1.75' y='3.5' width='12.5' height='9' rx='1.5'/%3E%3Cpath d='m2 5 6 4.25L14 5'/%3E%3C/svg%3E");
+}
+
+.gallery .join-channel-github {
+  --channel-icon: url("../art/social-github.svg");
 }
 
 .gallery .join-channel:disabled {
@@ -868,34 +886,34 @@ html[data-theme="dark"] body.gallery:not(.home-page) .city-hero-brushes {
   border-color: currentColor;
 }
 
-.gallery .join-contact {
+.gallery .join-group {
   display: flex;
-  flex-wrap: wrap;
+  flex-direction: column;
   align-items: center;
-  justify-content: flex-end;
-  gap: 10px 14px;
-  margin-block-start: 24px;
-}
-
-.gallery .join-contact-label {
-  color: var(--muted);
-  font-size: 14px;
-  font-weight: 500;
-}
-
-.gallery .join-email-text {
-  min-block-size: 42px;
-  padding: 8px 20px;
-  border: 1px solid transparent;
-  border-radius: 999px;
-  background: var(--accent);
-  color: var(--theme-on-accent, #fff);
+  gap: 6px;
+  margin: 0;
+  padding-inline-start: clamp(8px, 1.5vw, 18px);
+  border-inline-start: 1px solid var(--line);
+  text-align: center;
   font-size: 14px;
   font-weight: 650;
+  line-height: 1.3;
 }
 
-.gallery .join-email-text:hover {
-  background: color-mix(in srgb, var(--accent) 83%, var(--ink));
+.gallery .join-group-qr {
+  display: block;
+  inline-size: min(100%, 112px);
+  block-size: auto;
+  aspect-ratio: 1;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #fff;
+}
+
+.gallery .join-group-note {
+  color: var(--muted);
+  font-size: 11px;
+  font-weight: 500;
 }
 
 @media (max-width: 760px) {
