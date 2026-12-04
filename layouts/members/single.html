@@ -5,7 +5,7 @@
   <a class="breadcrumb" href="{{ partial "local-url.html" "/members/" }}">← {{ i18n "ui_008" }}</a>
   <header class="member-profile-heading">
     {{ with .Params.photo }}
-      <img class="member-photo" src="{{ . }}" alt="" width="145" height="206">
+      <img class="member-photo" src="{{ . | strings.TrimPrefix "/" | relURL }}" alt="" width="145" height="206">
     {{ else }}
       <div class="member-monogram" aria-hidden="true">{{ substr .Title 0 1 }}</div>
     {{ end }}

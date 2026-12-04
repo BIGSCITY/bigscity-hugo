@@ -2,7 +2,7 @@
 <article class="member-card">
   <a href="{{ .url }}" class="member-photo-link">
     {{ if .photo }}
-      <img class="member-photo" src="{{ .photo }}" alt="{{ $name }}" width="145" height="206">
+      <img class="member-photo" src="{{ .photo | strings.TrimPrefix "/" | relURL }}" alt="{{ $name }}" width="145" height="206">
     {{ else }}
       <span class="member-avatar" aria-label="{{ $name }}">{{ substr $name 0 1 }}</span>
     {{ end }}
