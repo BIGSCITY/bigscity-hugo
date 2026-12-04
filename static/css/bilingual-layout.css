@@ -861,12 +861,12 @@ html[data-theme="dark"] body.gallery:not(.home-page) .city-hero-brushes {
 }
 
 .gallery .join-channel-rednote {
-  --channel-icon: url("../art/social-rednote.svg?v=2");
+  --channel-icon: url("../art/social-rednote-mask.png");
 }
 
 .gallery .join-channel-rednote::before {
-  inline-size: 26px;
-  block-size: 16px;
+  inline-size: 20px;
+  block-size: 20px;
 }
 
 .gallery .join-channel-email {
@@ -908,12 +908,6 @@ html[data-theme="dark"] body.gallery:not(.home-page) .city-hero-brushes {
   overflow: hidden;
   border-radius: 8px;
   background: #fff;
-}
-
-.gallery .join-group-note {
-  color: var(--muted);
-  font-size: 11px;
-  font-weight: 500;
 }
 
 @media (max-width: 760px) {

@@ -39,8 +39,7 @@
           </div>
           <figure class="join-group">
             <figcaption>{{ .Params.group_label }}</figcaption>
-            <img class="join-group-qr" src="{{ "art/discussion-group-preview.svg" | relURL }}" width="116" height="116" alt="{{ .Params.group_placeholder }}">
-            <span class="join-group-note">{{ .Params.group_placeholder }}</span>
+            <img class="join-group-qr" src="{{ "art/discussion-group-preview.svg" | relURL }}" width="116" height="116" alt="{{ .Params.group_qr_alt }}">
           </figure>
         </div>
       </div>
@@ -54,7 +53,6 @@
             <div class="join-group">
               <span>{{ $other.group_label }}</span>
               <span class="join-group-qr"></span>
-              <span class="join-group-note">{{ $other.group_placeholder }}</span>
             </div>
           </div>
         </div>

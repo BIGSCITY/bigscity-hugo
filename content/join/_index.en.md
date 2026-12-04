@@ -17,7 +17,7 @@
   "contact_heading": "Social Channels",
   "coming_soon": "Coming soon",
   "group_label": "Discussion Group",
-  "group_placeholder": "Placeholder QR code",
+  "group_qr_alt": "QR code for the lab homepage",
   "channels": [
     {
       "kind": "wechat",
