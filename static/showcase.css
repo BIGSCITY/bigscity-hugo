@@ -389,9 +389,9 @@ html[data-theme="light"] .gallery .publication-app {
 }
 
 .gallery :is(.publication-app, .paper-actions) .chip-resource-rednote::before {
-  inline-size: 30px;
-  block-size: 13px;
-  mask-image: url("art/social-rednote-wordmark.png");
+  inline-size: 28px;
+  block-size: 11px;
+  mask-image: url("art/social-rednote.svg");
 }
 
 .gallery .paper-actions .chip-resource {
@@ -429,7 +429,7 @@ html[data-theme="light"] .gallery .publication-app {
 }
 
 .gallery .publication-app .authors .author-director,
-.gallery .member-publications .publication-app .authors .author-member {
+.gallery .member-publications .publication-app .authors .author-current {
   font-weight: 650;
 }
 
@@ -437,11 +437,11 @@ html[data-theme="light"] .gallery .publication-app {
   color: var(--accent);
 }
 
-.gallery .member-publications .publication-app .authors .author-member {
+.gallery .member-publications .publication-app .authors .author-current:not(.author-director) {
   color: #a78bfa;
 }
 
-html[data-theme="light"] .gallery .member-publications .publication-app .authors .author-member {
+html[data-theme="light"] .gallery .member-publications .publication-app .authors .author-current:not(.author-director) {
   color: #6743ad;
 }
 

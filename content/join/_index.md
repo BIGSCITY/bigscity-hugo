@@ -16,7 +16,7 @@
   ],
   "contact_heading": "联系方式",
   "coming_soon": "即将开放",
-  "group_label": "交流群",
+  "group_label": "微信交流群",
   "group_qr_alt": "扫码访问实验室首页",
   "email": "bigscity@126.com",
   "channels": [

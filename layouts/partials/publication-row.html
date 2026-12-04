@@ -1,5 +1,6 @@
 {{- $topics := .topics -}}
 {{- if not $topics -}}{{- $topics = partial "publication-topics.html" . -}}{{- end -}}
+{{- $currentMember := .current_member_id -}}
 <article class="publication-row" id="{{ .id }}">
   <div class="publication-meta">
     <span class="paper-chip chip-venue" title="{{ .display_venue_full }}">{{ .display_venue_line }}</span>
@@ -7,7 +8,7 @@
   </div>
   <div class="publication-copy">
     <h3>{{ .display_title }}</h3>
-    <p class="authors">{{ range $i, $author := .display_authors }}{{ if $i }}<span class="author-comma">, </span>{{ end }}<a class="publication-author{{ if eq .member_id "jingyuan-wang" }} author-director{{ else if and .member_id (site.GetPage (printf "/members/%s/" .member_id)) }} author-member{{ end }}" href="{{ .url }}">{{ .label }}</a>{{ end }}</p>
+    <p class="authors">{{ range $i, $author := .display_authors }}{{ if $i }}<span class="author-comma">, </span>{{ end }}<a class="publication-author{{ if eq .member_id "jingyuan-wang" }} author-director{{ else if and .member_id (site.GetPage (printf "/members/%s/" .member_id)) }} author-member{{ end }}{{ if and $currentMember (eq .member_id $currentMember) }} author-current{{ end }}" href="{{ .url }}">{{ .label }}</a>{{ end }}</p>
     <div class="paper-highlights">
       {{ range partial "publication-resource-badges.html" .links }}
         <a class="paper-chip chip-resource chip-resource-{{ .kind }}" href="{{ .url }}" target="_blank" rel="noopener">{{ .label }}</a>

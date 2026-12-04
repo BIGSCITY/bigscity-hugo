@@ -44,8 +44,9 @@
         <a href="{{ partial "local-url.html" (print "/publications/?member=" .Params.member_id) }}">{{ i18n "ui_045" }}</a>
       </div>
       <div class="publication-app publication-results">
+        {{ $currentMember := .Params.member_id }}
         {{ range sort $papers "year" "desc" }}
-          {{ partial "database-paper-row.html" . }}
+          {{ partial "publication-row.html" (merge (partial "paper-display.html" .) (dict "current_member_id" $currentMember)) }}
         {{ end }}
       </div>
     </section>
