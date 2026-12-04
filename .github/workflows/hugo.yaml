@@ -28,9 +28,10 @@ jobs:
         uses: actions/configure-pages@v6
       - name: Build with Hugo
         env:
-          HUGO_CANONIFYURLS: "true"
           PAGES_BASE_URL: ${{ steps.pages.outputs.base_url }}
-        run: hugo --environment production --minify --baseURL "${PAGES_BASE_URL%/}/"
+        run: |
+          BASE_URL="${PAGES_BASE_URL/#http:\/\//https:\/\/}"
+          hugo --environment production --minify --baseURL "${BASE_URL%/}/"
       - uses: actions/upload-pages-artifact@v5
         with:
           path: public

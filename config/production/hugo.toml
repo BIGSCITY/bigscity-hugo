@@ -1,2 +1,2 @@
-baseURL = 'https://www.bigscity.net/'
+baseURL = 'https://bigscity.ai/'
 publishDir = 'public'

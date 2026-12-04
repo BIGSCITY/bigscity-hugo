@@ -11,10 +11,10 @@
 {{ $papersCSS := "css/gallery-publications.css?v=12" }}
 {{ $papersJS := "gallery-publications.js?v=27" }}
 {{ if or (eq .Section "publications") (and .IsPage (in (slice "projects" "members") .Section)) }}
-<link rel="stylesheet" href="{{ $papersCSS | absURL }}">
+<link rel="stylesheet" href="{{ $papersCSS | relURL }}">
 {{ end }}
 {{ if eq .Section "publications" }}
-<script defer src="{{ $papersJS | absURL }}"></script>
+<script defer src="{{ $papersJS | relURL }}"></script>
 {{ end }}
 <link rel="stylesheet" href="/css/gallery-news.css?v=1">
 <link rel="stylesheet" href="/css/gallery-theme.css?v=4">
@@ -26,8 +26,8 @@
 <script defer src="/effects.js?v=1"></script>
 <link rel="stylesheet" href="/showcase.css?v=20">
 <link rel="stylesheet" href="/apple-theme.css?v=3">
-<link rel="stylesheet" href="{{ "css/mairl-proportions.css" | absURL }}">
-<link rel="stylesheet" href="{{ "css/bilingual-layout.css?v=47" | absURL }}">
+<link rel="stylesheet" href="{{ "css/mairl-proportions.css" | relURL }}">
+<link rel="stylesheet" href="{{ "css/bilingual-layout.css?v=47" | relURL }}">
 {{ if .IsHome }}<link rel="stylesheet" href="{{ "css/home-city.css?v=18" | relURL }}">{{ end }}
 {{ if and (eq .Section "projects") .IsSection }}
 <link rel="stylesheet" href="{{ "css/gallery-chapters.css?v=12" | relURL }}">
