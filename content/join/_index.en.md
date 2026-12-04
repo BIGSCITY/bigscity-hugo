@@ -18,6 +18,7 @@
   "coming_soon": "Coming soon",
   "group_label": "Discussion Group",
   "group_qr_alt": "QR code for the lab homepage",
+  "email": "bigscity@126.com",
   "channels": [
     {
       "kind": "wechat",
@@ -27,11 +28,6 @@
       "kind": "rednote",
       "label": "RedNote",
       "url": "https://www.xiaohongshu.com/user/profile/6571e60e000000001c0183f5"
-    },
-    {
-      "kind": "email",
-      "label": "Email",
-      "url": "mailto:bigscity@126.com"
     },
     {
       "kind": "github",

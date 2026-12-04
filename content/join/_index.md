@@ -18,6 +18,7 @@
   "coming_soon": "即将开放",
   "group_label": "交流群",
   "group_qr_alt": "扫码访问实验室首页",
+  "email": "bigscity@126.com",
   "channels": [
     {
       "kind": "wechat",
@@ -27,11 +28,6 @@
       "kind": "rednote",
       "label": "小红书",
       "url": "https://www.xiaohongshu.com/user/profile/6571e60e000000001c0183f5"
-    },
-    {
-      "kind": "email",
-      "label": "邮箱",
-      "url": "mailto:bigscity@126.com"
     },
     {
       "kind": "github",
