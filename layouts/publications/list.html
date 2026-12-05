@@ -1,5 +1,6 @@
 {{ define "main" }}
-{{ $listedVenues := slice "PNAS" "TPAMI" "TKDE" "TMC" "TOIS" "KDD" "NeurIPS" "ICML" "ICLR" "AAAI" "ICDE" "VLDB" "UbiComp" }}
+{{ $listedVenues := slice "PNAS" "TPAMI" "TKDE" "TMC" "TOIS" "KDD" "NeurIPS" "ICML" "ICLR" "AAAI" "ICDE" "VLDB" }}
+{{ $bookNeighbor := "UbiComp" }}
 {{ $papers := slice }}
 {{ $categoryLabels := dict }}
 {{ range hugo.Data.publication_labels.categories }}
@@ -7,9 +8,11 @@
 {{ end }}
 {{ range partial "papers-for-language.html" . }}
   {{ $venueFilter := "other" }}
-  {{ if in .rank_badges "UTD24" }}
+  {{ if eq .publication_type "book" }}
+    {{ $venueFilter = "venue:Book" }}
+  {{ else if in .rank_badges "UTD24" }}
     {{ $venueFilter = "UTD24" }}
-  {{ else if in $listedVenues .venue_key }}
+  {{ else if or (in $listedVenues .venue_key) (eq .venue_key $bookNeighbor) }}
     {{ $venueFilter = print "venue:" .venue_key }}
   {{ end }}
   {{ $topics := partial "publication-topics.html" . }}
@@ -32,6 +35,11 @@
     {{ range $listedVenues }}
     <button type="button" data-rank="venue:{{ . }}" aria-pressed="false">{{ . }}</button>
     {{ end }}
+    <div class="publication-venue-pair">
+      <button type="button" data-rank="venue:{{ $bookNeighbor }}" aria-pressed="false">{{ $bookNeighbor }}</button>
+      <button type="button" data-rank="venue:Book" aria-pressed="false">Book</button>
+    </div>
+    <button type="button" data-rank="venue:IEEE Trans" aria-pressed="false">IEEE Trans</button>
     <button type="button" data-rank="other" aria-pressed="false">{{ index $categoryLabels "other" }}</button>
   </div>
   <div class="primary-filters" role="group" aria-label="{{ i18n "ui_057" }}"></div>

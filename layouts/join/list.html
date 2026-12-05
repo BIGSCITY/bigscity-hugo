@@ -2,7 +2,7 @@
 {{ $other := dict }}
 {{ range first 1 .Translations }}{{ $other = .Params }}{{ end }}
 {{ $otherTracks := $other.tracks | default (slice) }}
-<section class="section-index join-page wrap" aria-labelledby="join-title">
+<section class="section-index wrap" aria-labelledby="join-title">
   <header class="section-index-heading">
     <h1 id="join-title">{{ .Title }}</h1>
   </header>

@@ -243,6 +243,12 @@ html[data-theme="light"] .gallery .publication-app {
   gap: 6px;
 }
 
+.publication-venue-pair {
+  display: flex;
+  flex: none;
+  gap: inherit;
+}
+
 .gallery .publication-app :is(.view-switch, .primary-filters, .publication-rank-filter)[hidden] {
   display: none;
 }

@@ -108,6 +108,7 @@
    if(state.view==='category')return primaryMatch(p,state.category);
    if(state.rank==='all')return true;
    if(state.rank==='CCF-A'||state.rank==='UTD24')return p.rank_badges.includes(state.rank);
+   if(state.rank==='venue:IEEE Trans')return /ieee transactions on/i.test(p.venue_full);
    return p.venue_filter===state.rank;
   }));
   if(state.view==='category'&&state.category==='all'){
