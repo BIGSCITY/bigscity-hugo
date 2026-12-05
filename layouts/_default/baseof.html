@@ -28,7 +28,7 @@
 <link rel="stylesheet" href="{{ "showcase.css?v=29" | relURL }}">
 <link rel="stylesheet" href="{{ "apple-theme.css?v=3" | relURL }}">
 <link rel="stylesheet" href="{{ "css/mairl-proportions.css" | relURL }}">
-<link rel="stylesheet" href="{{ "css/bilingual-layout.css?v=59" | relURL }}">
+<link rel="stylesheet" href="{{ "css/bilingual-layout.css?v=60" | relURL }}">
 {{ if .IsHome }}<link rel="stylesheet" href="{{ "css/home-city.css?v=18" | relURL }}">{{ end }}
 {{ if and (eq .Section "projects") .IsSection }}
 <link rel="stylesheet" href="{{ "css/gallery-chapters.css?v=12" | relURL }}">
@@ -46,7 +46,7 @@
     <a href="{{ partial "local-url.html" (printf "/%s/" .section) }}" data-nav-label="{{ $label }}"{{ if eq $section .section }} aria-current="page"{{ end }}><span>{{ $label }}</span></a>
   {{ end }}
 </nav>
-{{ range .Translations }}<a class="language-toggle" href="{{ .RelPermalink }}" hreflang="{{ .Language.Locale }}">{{ if eq .Language.Lang "en" }}英文{{ else }}Chinese{{ end }}</a>{{ end }}
+{{ range .Translations }}<a class="language-toggle" href="{{ .RelPermalink }}" hreflang="{{ .Language.Locale }}">{{ if eq .Language.Lang "en" }}English{{ else }}中文{{ end }}</a>{{ end }}
 <button class="theme-toggle" type="button" data-theme-toggle hidden>
   <svg class="theme-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M20.5 14.2A9 9 0 0 1 9.8 3.5a9 9 0 1 0 10.7 10.7Z"/></svg>
   <svg class="theme-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42m0-14.14-1.42 1.42m-11.3 11.3-1.42 1.42"/></svg>

@@ -292,14 +292,27 @@ html[data-theme="dark"] .gallery .site-header .brand-icon-light {
   position: absolute;
   inset-block-start: var(--team-panel-padding);
   inset-inline-end: var(--team-panel-padding);
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
   margin: 0;
-  padding: 5px 12px;
+  padding: 6px 14px;
+  border: 1px solid color-mix(in srgb, var(--accent) 24%, transparent);
   border-radius: 999px;
   background: color-mix(in srgb, var(--accent) 10%, transparent);
   color: var(--accent);
-  font-size: .8125rem;
-  font-weight: 650;
-  line-height: 1.35;
+  font-size: clamp(.9375rem, 1.25vw, 1.0625rem);
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.gallery .team-index .team-director-label::before {
+  content: "";
+  flex: none;
+  inline-size: 6px;
+  block-size: 6px;
+  border-radius: 50%;
+  background: currentColor;
 }
 
 .gallery .team-index .member-directory {
@@ -307,11 +320,23 @@ html[data-theme="dark"] .gallery .site-header .brand-icon-light {
 }
 
 .gallery .team-index .team-group-title {
+  display: flex;
+  align-items: center;
+  gap: 10px;
   margin: 0 0 12px;
   padding-block-end: 14px;
   border-block-end: 1px solid var(--line);
   font-size: clamp(21px, 2.1vw, 27px);
   line-height: 1.2;
+}
+
+.gallery .team-index .team-group-title::before {
+  content: "";
+  flex: none;
+  inline-size: 3px;
+  block-size: .8em;
+  border-radius: 2px;
+  background: var(--accent);
 }
 
 .gallery .team-index .member-card h3 {
@@ -322,7 +347,7 @@ html[data-theme="dark"] .gallery .site-header .brand-icon-light {
 
 @media (min-width: 701px) {
   .gallery .team-index .member-card h3 {
-    padding-inline-end: 100px;
+    padding-inline-end: 124px;
   }
 }
 
@@ -392,9 +417,9 @@ html[data-theme="dark"] .gallery .site-header .brand-icon-light {
   inline-size: clamp(42px, 4vw, 54px);
   aspect-ratio: 1;
   overflow: hidden;
-  border: 1px solid var(--line);
+  border: 1px solid color-mix(in srgb, var(--accent) 25%, var(--line));
   border-radius: 50%;
-  background: color-mix(in srgb, var(--accent) 7%, var(--panel));
+  background: color-mix(in srgb, var(--accent) 9%, var(--panel));
 }
 
 .gallery .student-profile-name {
@@ -418,7 +443,7 @@ html[data-theme="dark"] .gallery .site-header .brand-icon-light {
   place-items: center;
   inline-size: 100%;
   block-size: 100%;
-  color: var(--muted);
+  color: color-mix(in srgb, var(--accent) 72%, var(--ink));
   font-size: 0.95rem;
   font-weight: 600;
 }
