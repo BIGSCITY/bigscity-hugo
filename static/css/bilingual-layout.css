@@ -198,8 +198,16 @@ html[data-theme="dark"] .gallery .site-header .brand-icon-light {
   letter-spacing: -.03em;
 }
 
+.gallery .section-index.team-index {
+  padding-block-start: clamp(22px, 2.8vw, 34px);
+}
+
 .gallery .team-index .section-index-heading {
-  margin-block-end: clamp(22px, 2.6vw, 36px);
+  margin-block-end: clamp(12px, 1.4vw, 18px);
+}
+
+.gallery .team-index .section-index-heading h1 {
+  font-size: clamp(28px, 3.4vw, 42px);
 }
 
 .gallery .project-exhibit {
@@ -266,34 +274,61 @@ html[data-theme="dark"] .gallery .site-header .brand-icon-light {
   font-weight: 620;
 }
 
-.gallery .team-index .director-feature .member-card {
-  align-items: center;
-  gap: clamp(20px, 3vw, 34px);
-  padding: clamp(16px, 2.4vw, 30px);
+.gallery .team-index :is(.director-feature .member-card, .member-directory) {
+  --team-panel-padding: clamp(16px, 2.35vw, 30px);
+  padding: var(--team-panel-padding);
   border: 1px solid var(--line);
-  border-radius: 16px;
+  border-radius: 20px;
   background: var(--panel);
 }
 
+.gallery .team-index .director-feature .member-card {
+  position: relative;
+  align-items: start;
+  gap: clamp(16px, 2.5vw, 28px);
+}
+
+.gallery .team-index .team-director-label {
+  position: absolute;
+  inset-block-start: var(--team-panel-padding);
+  inset-inline-end: var(--team-panel-padding);
+  margin: 0;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--accent) 10%, transparent);
+  color: var(--accent);
+  font-size: .8125rem;
+  font-weight: 650;
+  line-height: 1.35;
+}
+
 .gallery .team-index .member-directory {
-  margin-block-start: clamp(26px, 3vw, 36px);
+  margin-block-start: clamp(16px, 2vw, 24px);
 }
 
 .gallery .team-index .team-group-title {
-  margin: 0 0 clamp(14px, 2vw, 22px);
-  font-size: clamp(24px, 2.7vw, 36px);
+  margin: 0 0 12px;
+  padding-block-end: 14px;
+  border-block-end: 1px solid var(--line);
+  font-size: clamp(21px, 2.1vw, 27px);
   line-height: 1.2;
 }
 
 .gallery .team-index .member-card h3 {
-  margin: 10px 0;
-  font-size: clamp(25px, 2.6vw, 36px);
+  margin: 0 0 8px;
+  font-size: clamp(24px, 2.4vw, 34px);
   line-height: 1.15;
+}
+
+@media (min-width: 701px) {
+  .gallery .team-index .member-card h3 {
+    padding-inline-end: 100px;
+  }
 }
 
 .gallery .team-index .member-directory-grid {
   grid-template-columns: repeat(5, minmax(0, 1fr));
-  gap: clamp(12px, 1.6vw, 20px);
+  gap: clamp(8px, 1.4vw, 16px);
 }
 
 @media (max-width: 700px) {
@@ -327,20 +362,26 @@ html[data-theme="dark"] .gallery .site-header .brand-icon-light {
 
 .gallery .student-profile-link {
   display: flex;
+  flex-direction: column;
   align-items: center;
-  gap: 12px;
+  gap: 8px;
   min-inline-size: 0;
-  padding: 10px 14px;
-  border: 1px solid var(--line);
+  padding: 10px 6px;
+  border: 0;
   border-radius: 12px;
-  background: var(--panel);
+  background: transparent;
   color: var(--ink);
-  transition: border-color 0.2s ease, color 0.2s ease;
+  transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 .gallery .student-profile-link:is(:hover, :focus-visible) {
-  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 8%, transparent);
   color: var(--accent);
+}
+
+.gallery .student-profile-link:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
 }
 
 .gallery .student-portrait {
@@ -348,18 +389,18 @@ html[data-theme="dark"] .gallery .site-header .brand-icon-light {
   flex: none;
   display: grid;
   place-items: center;
-  inline-size: 38px;
-  block-size: 38px;
+  inline-size: clamp(42px, 4vw, 54px);
+  aspect-ratio: 1;
   overflow: hidden;
   border: 1px solid var(--line);
   border-radius: 50%;
-  background: var(--bg);
+  background: color-mix(in srgb, var(--accent) 7%, var(--panel));
 }
 
 .gallery .student-profile-name {
   min-inline-size: 0;
   padding: 0;
-  text-align: start;
+  text-align: center;
   font-size: clamp(14.5px, 1.15vw, 16px);
   font-weight: 600;
   line-height: 1.3;

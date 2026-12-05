@@ -1,5 +1,6 @@
 {{- $name := .name -}}
-<article class="member-card">
+<article class="member-card" aria-labelledby="director-title">
+  <h2 class="team-director-label" id="director-title">{{ i18n "teamFaculty" }}</h2>
   <a href="{{ .url }}" class="member-photo-link">
     {{ if .photo }}
       <img class="member-photo" src="{{ .photo | strings.TrimPrefix "/" | relURL }}" alt="{{ $name }}" width="145" height="206">

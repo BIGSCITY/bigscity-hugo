@@ -8,13 +8,10 @@
 <section class="section-index team-index wrap" aria-labelledby="team-title">
 <header class="section-index-heading"><h1 id="team-title">{{ i18n "ui_008" }}</h1></header>
 {{ with index $catalog.memberMap "jingyuan-wang" }}
-<section class="members-lead" aria-labelledby="faculty-title">
-  <h2 class="team-group-title" id="faculty-title">{{ i18n "teamFaculty" }}</h2>
-  <div class="director-feature">{{ partial "member-card.html" . }}</div>
-</section>
+<div class="director-feature">{{ partial "member-card.html" . }}</div>
 {{ end }}
-<section class="member-directory" id="members" aria-labelledby="students-title">
-  <h2 class="team-group-title" id="students-title">{{ i18n "teamMembers" }}</h2>
+<section class="member-directory" id="members" aria-labelledby="members-title">
+  <h2 class="team-group-title" id="members-title">{{ i18n "teamMembers" }}</h2>
   <div class="member-directory-grid">
     {{ range sort $members "sortKey" }}{{ with .page }}
       <a class="student-profile-link" href="{{ .RelPermalink }}">
