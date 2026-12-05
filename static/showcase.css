@@ -215,10 +215,47 @@ html[data-theme="light"] .gallery .publication-app {
   background: transparent;
 }
 
+.gallery .back-to-top {
+  position: fixed;
+  inset-inline-end: max(1rem, env(safe-area-inset-right));
+  inset-block-end: max(1rem, env(safe-area-inset-bottom));
+  z-index: 20;
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: var(--panel);
+  color: var(--accent);
+  box-shadow: 0 4px 16px #0002;
+  cursor: pointer;
+}
+
+.gallery .back-to-top[hidden] { display: none; }
+.gallery .back-to-top:hover { border-color: var(--accent); }
+.gallery .back-to-top:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
 .gallery .publication-app .publication-rank-filter {
   display: flex;
   flex-wrap: wrap;
   gap: 6px;
+}
+
+.publication-rank-tail {
+  display: contents;
+}
+
+.publication-rank-tail.is-wrapped {
+  display: flex;
+  flex: 0 0 100%;
+  flex-wrap: wrap;
+  gap: inherit;
+}
+
+.publication-rank-tail button[hidden] {
+  display: none;
 }
 
 .gallery .publication-app :is(.view-switch, .primary-filters, .publication-rank-filter)[hidden] {
@@ -240,7 +277,7 @@ html[data-theme="light"] .gallery .publication-app {
 }
 
 .gallery .publication-app .publication-rank-filter button {
-  padding-inline: 10px;
+  padding-inline: 9px;
 }
 
 .gallery .publication-app .view-switch button {

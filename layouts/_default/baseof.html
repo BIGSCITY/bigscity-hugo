@@ -5,12 +5,12 @@
 <link rel="icon" type="image/png" sizes="32x32" href="{{ "art/bigscity-favicon-32.png?v=4" | relURL }}">
 <link rel="icon" type="image/png" sizes="64x64" href="{{ "art/bigscity-favicon-64.png?v=4" | relURL }}">
 <link rel="stylesheet" href="{{ "css/design.css" | relURL }}">
-<script defer src="{{ "site.js?v=2" | relURL }}"></script>
+<script defer src="{{ "site.js?v=3" | relURL }}"></script>
 <script defer src="{{ "motion.js" | relURL }}"></script>
 <link rel="stylesheet" href="{{ "css/experience.css?v=2" | relURL }}">
 <script defer src="{{ "experience.js?v=13" | relURL }}"></script>
 {{ $papersCSS := "css/gallery-publications.css?v=12" }}
-{{ $papersJS := "gallery-publications.js?v=27" }}
+{{ $papersJS := "gallery-publications.js?v=28" }}
 {{ if or (eq .Section "publications") (and .IsPage (in (slice "projects" "members") .Section)) }}
 <link rel="stylesheet" href="{{ $papersCSS | relURL }}">
 {{ end }}
@@ -25,7 +25,7 @@
 <link rel="stylesheet" href="{{ "materials.css?v=2" | relURL }}">
 <link rel="stylesheet" href="{{ "effects.css?v=1" | relURL }}">
 <script defer src="{{ "effects.js?v=1" | relURL }}"></script>
-<link rel="stylesheet" href="{{ "showcase.css?v=25" | relURL }}">
+<link rel="stylesheet" href="{{ "showcase.css?v=26" | relURL }}">
 <link rel="stylesheet" href="{{ "apple-theme.css?v=3" | relURL }}">
 <link rel="stylesheet" href="{{ "css/mairl-proportions.css" | relURL }}">
 <link rel="stylesheet" href="{{ "css/bilingual-layout.css?v=57" | relURL }}">
@@ -57,6 +57,9 @@
 </button>
 </header>
 <main id="main">{{ block "main" . }}{{ end }}</main>
+<button type="button" class="back-to-top" data-back-to-top aria-label="{{ if eq .Language.Lang "zh" }}返回顶部{{ else }}Back to top{{ end }}" hidden>
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5m-6 6 6-6 6 6"/></svg>
+</button>
 <dialog class="lab-dialog" id="detail-dialog" aria-labelledby="detail-title"><div class="dialog-head"><h2 id="detail-title">{{ i18n "ui_032" }}</h2><button class="dialog-close" aria-label="{{ i18n "ui_033" }}">×</button></div><p>{{ i18n "ui_034" }}</p><a class="text-link" href="{{ partial "local-url.html" "/projects/owm/" }}">{{ i18n "ui_035" }}</a></dialog><div class="toast" role="status" aria-live="polite"></div>
 {{ partial "statcounter.html" . }}
 </body></html>

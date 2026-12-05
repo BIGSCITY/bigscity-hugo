@@ -8,12 +8,17 @@
     {
       "id": "spatial-temporal-data",
       "zh": "时空数据挖掘",
-      "en": "Spatial Temporal Data"
+      "en": "Spatiotemporal Data"
+    },
+    {
+      "id": "time-series",
+      "zh": "时间序列",
+      "en": "Time Series"
     },
     {
       "id": "operations-research",
       "zh": "AI 原生运筹学",
-      "en": "AI-native Operations Research"
+      "en": "AI for Operations Research"
     },
     {
       "id": "e-health",
@@ -36,9 +41,14 @@
       "en": "Machine Learning Theory"
     },
     {
+      "id": "recommendation",
+      "zh": "推荐",
+      "en": "Recommendation"
+    },
+    {
       "id": "surveys",
-      "zh": "综述",
-      "en": "Surveys"
+      "zh": "综述与图书",
+      "en": "Surveys & Books"
     },
     {
       "id": "other",
@@ -51,7 +61,7 @@
     "Urban Data-Traffic Prediction": "spatial-temporal-data",
     "Urban Data-Representation Learning": "spatial-temporal-data",
     "Urban Data-Trajectory": "spatial-temporal-data",
-    "Time Series": "spatial-temporal-data",
+    "Time Series": "time-series",
     "AI for Operational Research": "operations-research",
     "AI for Health Management": "e-health",
     "AI for Finance": "quantitative-finance",
@@ -75,10 +85,6 @@
     "Urban Data-Trajectory": {
       "zh": "轨迹分析",
       "en": "Trajectory Analysis"
-    },
-    "Time Series": {
-      "zh": "时间序列",
-      "en": "Time Series"
     },
     "AI for Education": {
       "zh": "智慧教育",

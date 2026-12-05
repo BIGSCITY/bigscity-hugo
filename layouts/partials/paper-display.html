@@ -7,6 +7,9 @@
     {{- $rankBadges = $rankBadges | append $badge -}}
   {{- end -}}
 {{- end -}}
+{{- if eq .publication_type "book" -}}
+  {{- $rankBadges = $rankBadges | append "Book" -}}
+{{- end -}}
 {{- $authors := slice -}}
 {{- range .author_entries -}}
   {{- $name := .label | default .name -}}

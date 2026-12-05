@@ -606,7 +606,7 @@
     "other": "Agentic Embodied AI"
   },
   "ui_215": {
-    "other": "AI-native Operations Research"
+    "other": "AI for Operations Research"
   },
   "paperCount": {
     "one": "{{ .Count }} paper",

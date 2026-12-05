@@ -23,6 +23,24 @@ function closeMenu() {
 }
 nav?.querySelectorAll('a').forEach(link => link.addEventListener('click', closeMenu));
 document.addEventListener('keydown', event => {if (event.key === 'Escape' && nav?.classList.contains('open')) {closeMenu();menu?.focus({preventScroll:true});}});
+const backToTop = document.querySelector('[data-back-to-top]');
+if (backToTop) {
+  const main = document.querySelector('#main');
+  const updateBackToTop = () => {
+    const viewport = document.documentElement.clientHeight;
+    backToTop.hidden = window.scrollY < viewport / 2 || document.documentElement.scrollHeight < viewport * 1.5;
+  };
+  window.addEventListener('scroll', updateBackToTop, { passive: true });
+  window.addEventListener('resize', updateBackToTop);
+  new ResizeObserver(updateBackToTop).observe(main);
+  backToTop.addEventListener('click', () => {
+    main.tabIndex = -1;
+    main.focus({ preventScroll: true });
+    const behavior = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth';
+    window.scrollTo({ top: 0, behavior });
+  });
+  updateBackToTop();
+}
 document.querySelectorAll('[data-paper-browser]').forEach(browser => {
   const facets={tag:new Set(),year:new Set(),theme:new Set()};
   const buttons=[...browser.querySelectorAll('[data-facet]')];

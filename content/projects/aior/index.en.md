@@ -1,5 +1,5 @@
 {
-  "title": "AI-native Operations Research",
+  "title": "AI for Operations Research",
   "key": "aior",
   "order": 4,
   "category": "AI-driven combinatorial optimization",
