@@ -25,7 +25,7 @@
       {{ with .Content }}<div class="member-bio prose">{{ . }}</div>{{ end }}
       <div class="member-links">
         {{ with .Params.homepage }}
-          <a class="member-resource member-homepage" href="{{ . }}" target="_blank" rel="noopener">{{ i18n "ui_044" }}</a>
+          <a class="member-resource member-homepage" href="{{ . }}" target="_blank" rel="noopener">{{ $.Params.homepage_label | default (i18n "ui_044") }}</a>
         {{ else }}
           <button class="member-resource member-homepage" type="button" disabled>{{ i18n "ui_044" }}</button>
         {{ end }}

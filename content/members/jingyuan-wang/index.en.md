@@ -7,6 +7,7 @@
   "position": "Professor, Ph.D. Supervisor · Beihang University",
   "email_display": "jywang at buaa dot edu dot cn",
   "homepage": "https://sem.buaa.edu.cn/info/1201/13554.htm",
+  "homepage_label": "Official Page",
   "dblp": "https://dblp.org/pid/75/5135-1.html",
   "github": "",
   "scholar": "https://scholar.google.com/citations?user=qsLImx8AAAAJ&hl=zh-CN&oi=sra",

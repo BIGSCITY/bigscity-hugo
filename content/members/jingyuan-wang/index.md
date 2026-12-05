@@ -7,6 +7,7 @@
   "position": "教授、博士生导师 · 北京航空航天大学",
   "email_display": "jywang at buaa dot edu dot cn",
   "homepage": "https://sem.buaa.edu.cn/info/1201/13554.htm",
+  "homepage_label": "官方主页",
   "dblp": "https://dblp.org/pid/75/5135-1.html",
   "github": "",
   "scholar": "https://scholar.google.com/citations?user=qsLImx8AAAAJ&hl=zh-CN&oi=sra",

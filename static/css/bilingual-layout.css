@@ -301,7 +301,7 @@ html[data-theme="dark"] .gallery .site-header .brand-icon-light {
   border-radius: 999px;
   background: color-mix(in srgb, var(--accent) 10%, transparent);
   color: var(--accent);
-  font-size: clamp(.9375rem, 1.25vw, 1.0625rem);
+  font-size: clamp(1rem, 1.8vw, 1.375rem);
   font-weight: 700;
   line-height: 1.25;
 }
@@ -313,6 +313,13 @@ html[data-theme="dark"] .gallery .site-header .brand-icon-light {
   block-size: 6px;
   border-radius: 50%;
   background: currentColor;
+}
+
+@media (max-width: 370px) {
+  .gallery .team-index .team-director-label {
+    gap: 6px;
+    padding-inline: 10px;
+  }
 }
 
 .gallery .team-index .member-directory {
@@ -347,7 +354,7 @@ html[data-theme="dark"] .gallery .site-header .brand-icon-light {
 
 @media (min-width: 701px) {
   .gallery .team-index .member-card h3 {
-    padding-inline-end: 124px;
+    padding-inline-end: 145px;
   }
 }
 
