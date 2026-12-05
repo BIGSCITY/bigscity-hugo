@@ -243,18 +243,13 @@ html[data-theme="light"] .gallery .publication-app {
   gap: 6px;
 }
 
-.publication-rank-tail {
-  display: contents;
-}
-
-.publication-rank-tail.is-wrapped {
+.publication-book-filter {
   display: flex;
-  flex: 0 0 100%;
-  flex-wrap: wrap;
+  flex: none;
   gap: inherit;
 }
 
-.publication-rank-tail button[hidden] {
+.publication-book-filter button[hidden] {
   display: none;
 }
 

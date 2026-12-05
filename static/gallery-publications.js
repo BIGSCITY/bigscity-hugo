@@ -10,9 +10,10 @@
  const topicFilters=root.querySelector('.primary-filters');
  const rankFilters=root.querySelector('.publication-rank-filter');
  const rankButtons=[...rankFilters.querySelectorAll('[data-rank]')];
- const rankTail=rankFilters.querySelector('.publication-rank-tail');
- const ieeeButton=rankTail.querySelector('[data-rank="venue:IEEE Trans"]');
- const mainRankButtons=rankButtons.filter(button=>button!==ieeeButton);
+ const bookFilter=rankFilters.querySelector('.publication-book-filter');
+ const ieeeButton=bookFilter.querySelector('[data-rank="venue:IEEE Trans"]');
+ const bookButton=bookFilter.querySelector('[data-rank="venue:Book"]');
+ const previousVenue=bookFilter.previousElementSibling;
  const memberNames=new Map();
  for(const p of papers){
   for(const a of p.author_entries||[])if(a.member_id&&!memberNames.has(a.member_id))memberNames.set(a.member_id,(p.display_authors||[]).find(b=>b.member_id===a.member_id)?.label?.replace(/[*†]+$/,'')||a.name);
@@ -73,11 +74,10 @@
  function fitVenueFilters(){
   if(rankFilters.hidden)return;
   const gap=parseFloat(getComputedStyle(rankFilters).columnGap);
-  const requiredWidth=mainRankButtons.reduce((width,button)=>width+button.getBoundingClientRect().width,0)
-    +gap*(mainRankButtons.length-1);
-  const wraps=requiredWidth>rankFilters.clientWidth;
-  rankTail.classList.toggle('is-wrapped',wraps);
-  ieeeButton.hidden=!wraps&&state.rank!==ieeeButton.dataset.rank&&document.activeElement!==ieeeButton;
+  // Compare Book on its own with the space left on the preceding button's line.
+  const remaining=rankFilters.getBoundingClientRect().right-previousVenue.getBoundingClientRect().right-gap;
+  const bookStartsLine=bookButton.getBoundingClientRect().width>remaining;
+  ieeeButton.hidden=!bookStartsLine&&state.rank!==ieeeButton.dataset.rank&&document.activeElement!==ieeeButton;
  }
  function renderFilters(){
   const focused=topicFilters.contains(document.activeElement)?document.activeElement.dataset:null;

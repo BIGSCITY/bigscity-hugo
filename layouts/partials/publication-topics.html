@@ -29,12 +29,14 @@
 {{- if not $categories -}}{{- $categories = slice "other" -}}{{- end -}}
 {{- if or (in $categories "time-series") (findRE `(?im)^time[ -]series\b` (delimit $secondary "\n")) -}}
   {{- $categories = complement (slice "spatial-temporal-data") $categories | append "time-series" -}}
-  {{- $secondary = complement (slice "Time Series") $secondary -}}
 {{- end -}}
 {{- if findRE `(?i)\brecommendations?\b` (.title_en | default .title) -}}
   {{- $categories = $categories | append "recommendation" -}}
 {{- end -}}
 {{- if eq .publication_type "book" -}}
   {{- $categories = $categories | append "surveys" -}}
+{{- end -}}
+{{- range where $config.categories "id" "in" $categories -}}
+  {{- $secondary = complement (slice .en) $secondary -}}
 {{- end -}}
 {{- return (dict "categories" (uniq $categories) "secondary" (uniq $secondary)) -}}

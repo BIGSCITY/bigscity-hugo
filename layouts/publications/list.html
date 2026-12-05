@@ -35,11 +35,11 @@
     {{ range $listedVenues }}
     <button type="button" data-rank="venue:{{ . }}" aria-pressed="false">{{ . }}</button>
     {{ end }}
-    <div class="publication-rank-tail">
+    <div class="publication-book-filter">
       <button type="button" data-rank="venue:IEEE Trans" aria-pressed="false" hidden>IEEE Trans</button>
       <button type="button" data-rank="venue:Book" aria-pressed="false">Book</button>
-      <button type="button" data-rank="other" aria-pressed="false">{{ index $categoryLabels "other" }}</button>
     </div>
+    <button type="button" data-rank="other" aria-pressed="false">{{ index $categoryLabels "other" }}</button>
   </div>
   <div class="primary-filters" role="group" aria-label="{{ i18n "ui_057" }}"></div>
   <div class="author-context" hidden><span></span><button type="button" data-author-clear aria-label="{{ i18n "ui_056" }}">×</button></div>
