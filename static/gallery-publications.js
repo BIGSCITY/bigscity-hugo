@@ -10,10 +10,6 @@
  const topicFilters=root.querySelector('.primary-filters');
  const rankFilters=root.querySelector('.publication-rank-filter');
  const rankButtons=[...rankFilters.querySelectorAll('[data-rank]')];
- const bookFilter=rankFilters.querySelector('.publication-book-filter');
- const ieeeButton=bookFilter.querySelector('[data-rank="venue:IEEE Trans"]');
- const bookButton=bookFilter.querySelector('[data-rank="venue:Book"]');
- const previousVenue=bookFilter.previousElementSibling;
  const memberNames=new Map();
  for(const p of papers){
   for(const a of p.author_entries||[])if(a.member_id&&!memberNames.has(a.member_id))memberNames.set(a.member_id,(p.display_authors||[]).find(b=>b.member_id===a.member_id)?.label?.replace(/[*†]+$/,'')||a.name);
@@ -71,14 +67,6 @@
   if(key===earlierYears)return t(`${firstIndividualYear} 年以前`,`Before ${firstIndividualYear}`);
   return key==='unknown'?t('年份待补','Year unavailable'):key;
  };
- function fitVenueFilters(){
-  if(rankFilters.hidden)return;
-  const gap=parseFloat(getComputedStyle(rankFilters).columnGap);
-  // Compare Book on its own with the space left on the preceding button's line.
-  const remaining=rankFilters.getBoundingClientRect().right-previousVenue.getBoundingClientRect().right-gap;
-  const bookStartsLine=bookButton.getBoundingClientRect().width>remaining;
-  ieeeButton.hidden=!bookStartsLine&&state.rank!==ieeeButton.dataset.rank&&document.activeElement!==ieeeButton;
- }
  function renderFilters(){
   const focused=topicFilters.contains(document.activeElement)?document.activeElement.dataset:null;
   const view=state.view;
@@ -88,7 +76,6 @@
   topicFilters.hidden=view==='ranking';
   rankFilters.hidden=view!=='ranking';
   for(const button of rankButtons)button.setAttribute('aria-pressed',button.dataset.rank===state.rank);
-  fitVenueFilters();
   topicFilters.classList.toggle('is-year',view==='year');
   topicFilters.classList.toggle('is-category',view==='category');
   if(view!=='ranking'){
@@ -121,7 +108,6 @@
    if(state.view==='category')return primaryMatch(p,state.category);
    if(state.rank==='all')return true;
    if(state.rank==='CCF-A'||state.rank==='UTD24')return p.rank_badges.includes(state.rank);
-   if(state.rank===ieeeButton.dataset.rank)return p.ieee_transactions;
    return p.venue_filter===state.rank;
   }));
   if(state.view==='category'&&state.category==='all'){
@@ -168,9 +154,6 @@
   if(anchor)requestAnimationFrame(()=>document.getElementById(anchor)?.scrollIntoView());
  }
  addEventListener('popstate',renderFromURL);
- new ResizeObserver(fitVenueFilters).observe(rankFilters);
- document.fonts.ready.then(fitVenueFilters);
- ieeeButton.addEventListener('blur',fitVenueFilters);
  viewSwitch.hidden=false;
  root.querySelector('.publication-tools').hidden=false;
  renderFromURL();
