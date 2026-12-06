@@ -1,10 +1,17 @@
 {
-  "title": "高世骏",
-  "name_en": "Shijun Gao",
+  "title": "Shijun Gao",
   "member_id": "shijun-gao",
   "roster_order": 66,
-  "role": "成员",
-  "research": "智能体"
+  "name": {
+    "zh": "高世骏",
+    "en": "Shijun Gao"
+  },
+  "role": {
+    "zh": "成员",
+    "en": "Member"
+  },
+  "research": {
+    "zh": "智能体",
+    "en": "AI agents"
+  }
 }
-
-

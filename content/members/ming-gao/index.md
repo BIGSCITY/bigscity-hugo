@@ -1,10 +1,17 @@
 {
-  "title": "高铭",
-  "name_en": "Ming Gao",
+  "title": "Ming Gao",
   "member_id": "ming-gao",
   "roster_order": 61,
-  "role": "成员",
-  "research": "智能体"
+  "name": {
+    "zh": "高铭",
+    "en": "Ming Gao"
+  },
+  "role": {
+    "zh": "成员",
+    "en": "Member"
+  },
+  "research": {
+    "zh": "智能体",
+    "en": "AI agents"
+  }
 }
-
-

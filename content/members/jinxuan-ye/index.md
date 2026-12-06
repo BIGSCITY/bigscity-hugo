@@ -1,10 +1,17 @@
 {
-  "title": "叶锦轩",
-  "name_en": "Jinxuan Ye",
+  "title": "Jinxuan Ye",
   "member_id": "jinxuan-ye",
   "roster_order": 48,
-  "role": "成员",
-  "research": "具身智能"
+  "name": {
+    "zh": "叶锦轩",
+    "en": "Jinxuan Ye"
+  },
+  "role": {
+    "zh": "成员",
+    "en": "Member"
+  },
+  "research": {
+    "zh": "具身智能",
+    "en": "Embodied intelligence"
+  }
 }
-
-

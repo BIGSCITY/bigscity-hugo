@@ -1,9 +1,13 @@
 {
-  "title": "马昊业",
-  "name_en": "Haoye Ma",
+  "title": "Haoye Ma",
   "member_id": "haoye-ma",
   "roster_order": 71,
-  "role": "待定"
+  "name": {
+    "zh": "马昊业",
+    "en": "Haoye Ma"
+  },
+  "role": {
+    "zh": "待定",
+    "en": "To be confirmed"
+  }
 }
-
-

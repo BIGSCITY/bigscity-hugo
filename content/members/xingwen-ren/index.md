@@ -1,10 +1,17 @@
 {
-  "title": "任兴文",
-  "name_en": "Xingwen Ren",
+  "title": "Xingwen Ren",
   "member_id": "xingwen-ren",
   "roster_order": 45,
-  "role": "成员",
-  "research": "具身智能"
+  "name": {
+    "zh": "任兴文",
+    "en": "Xingwen Ren"
+  },
+  "role": {
+    "zh": "成员",
+    "en": "Member"
+  },
+  "research": {
+    "zh": "具身智能",
+    "en": "Embodied intelligence"
+  }
 }
-
-

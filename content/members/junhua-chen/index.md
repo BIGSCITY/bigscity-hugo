@@ -1,10 +1,17 @@
 {
-  "title": "陈俊华",
+  "title": "Junhua Chen",
   "member_id": "junhua-chen",
   "roster_order": 62,
-  "role": "成员",
-  "name_en": "Junhua Chen",
-  "research": "运筹学"
+  "name": {
+    "zh": "陈俊华",
+    "en": "Junhua Chen"
+  },
+  "role": {
+    "zh": "成员",
+    "en": "Member"
+  },
+  "research": {
+    "zh": "运筹学",
+    "en": "Operations research"
+  }
 }
-
-

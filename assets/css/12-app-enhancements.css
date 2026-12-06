@@ -1,0 +1,316 @@
+/* Bilingual inline toggling, button normalization, brush fade, and smooth PJAX transitions. */
+lang-t {
+  display: contents;
+}
+
+html[data-lang="en"] [data-lang-node="zh"],
+html[data-lang="zh"] [data-lang-node="en"] {
+  display: none !important;
+}
+
+.gallery .site-header .language-toggle {
+  padding-block: 0;
+  background: transparent;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+html[data-lang="zh"] .gallery .site-header .main-nav > a::after {
+  content: attr(data-nav-label-zh);
+}
+
+html[data-lang="en"] .gallery .site-header .main-nav > a::after {
+  content: attr(data-nav-label-en);
+}
+
+.gallery .join-card-sizing {
+  visibility: hidden;
+  user-select: none;
+  pointer-events: none;
+}
+
+.city-hero-brushes {
+  transition: filter .24s ease, opacity .24s ease;
+}
+
+.gallery .project-article .project-cover,
+.gallery .chapter-cover-stage {
+  background: var(--panel);
+}
+
+/* Progressive LQIP blur-up image loading */
+.blur-up-wrap {
+  position: relative;
+  overflow: hidden;
+  background-color: var(--panel);
+}
+
+.blur-up-wrap::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: var(--lqip);
+  background-size: cover;
+  background-position: center;
+  filter: blur(18px);
+  transform: scale(1.12);
+  transition: opacity 280ms cubic-bezier(.22, 1, .36, 1);
+  pointer-events: none;
+}
+
+.blur-up-wrap.is-loaded::before {
+  opacity: 0;
+}
+
+.blur-up-wrap > .blur-up-img {
+  position: relative;
+  z-index: 1;
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+img[data-blur-up] {
+  position: relative;
+  z-index: 1;
+  opacity: 0;
+  transition: opacity 280ms cubic-bezier(.22, 1, .36, 1);
+}
+
+img[data-blur-up].is-loaded {
+  opacity: 1;
+}
+
+.is-instant,
+.is-instant::before {
+  transition: none !important;
+}
+
+.gallery .project-article .project-cover.blur-up-wrap {
+  inline-size: min(100%, calc(min(520px, 60svh) * 1.5));
+  aspect-ratio: 3 / 2;
+}
+
+.gallery .director-feature .member-photo-link.blur-up-wrap {
+  aspect-ratio: 25 / 32;
+  border-radius: var(--radius);
+}
+
+@media (max-width: 900px), (min-aspect-ratio: 12/5), (max-height: 560px) {
+  .gallery .chapter-steps article > .chapter-inline-cover.blur-up-wrap {
+    grid-column: 1;
+    aspect-ratio: 3 / 2;
+    margin-block: 0;
+  }
+}
+
+@media (max-width: 640px), (max-width: 900px) and (orientation: portrait) {
+  .gallery .chapter-steps article > .chapter-inline-cover.blur-up-wrap {
+    grid-column: 1;
+  }
+}
+
+#main {
+  transition: opacity 180ms cubic-bezier(.22, 1, .36, 1);
+}
+
+#main.is-transitioning {
+  opacity: 0;
+}
+
+@keyframes bigscity-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes bigscity-fade-out {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+.gallery .site-header {
+  view-transition-name: site-header;
+}
+
+.gallery #main {
+  view-transition-name: main-content;
+}
+
+.gallery .back-to-top:not([hidden]) {
+  view-transition-name: site-btt;
+}
+
+::view-transition-group(site-header),
+::view-transition-group(site-btt) {
+  animation: none;
+}
+
+::view-transition-old(site-header),
+::view-transition-old(site-btt) {
+  display: none;
+}
+
+::view-transition-new(site-header),
+::view-transition-new(site-btt) {
+  animation: none;
+}
+
+::view-transition-old(main-content) {
+  animation: 150ms cubic-bezier(.22, 1, .36, 1) both bigscity-fade-out;
+}
+
+::view-transition-new(main-content) {
+  animation: 180ms cubic-bezier(.22, 1, .36, 1) both bigscity-fade-in;
+}
+
+/* Icon-only circular theme toggle */
+.gallery .site-header .theme-toggle {
+  width: 38px;
+  height: 38px;
+  min-height: 38px;
+  padding: 0;
+  border-radius: 50%;
+  gap: 0;
+}
+
+@media (max-width: 700px) {
+  .gallery .site-header .theme-toggle {
+    width: 34px;
+    height: 34px;
+    min-width: 34px;
+    min-height: 34px;
+    padding: 0;
+  }
+}
+
+/* Keep single-row navigation down to 741px; show hamburger dropdown only at <= 740px */
+@media (max-width: 1100px) {
+  .gallery .site-header .main-nav {
+    display: flex;
+    position: static;
+    padding: 0;
+    background: transparent;
+    border-bottom: 0;
+    gap: clamp(12px, 1.8vw, 22px);
+  }
+
+  .gallery .site-header .menu-toggle {
+    display: none;
+  }
+
+  .gallery .site-header .theme-toggle {
+    order: 0;
+  }
+}
+
+@media (max-width: 740px) {
+  .gallery .site-header .main-nav {
+    display: none;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    padding: 18px 6%;
+    background: var(--bg);
+    border-bottom: 1px solid var(--line);
+    gap: 16px 22px;
+    z-index: 30;
+  }
+
+  .gallery .site-header .main-nav.open {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .gallery .site-header .menu-toggle {
+    display: inline-flex;
+    order: 4;
+    align-items: center;
+    gap: 6px;
+    min-height: 34px;
+    padding: 0 11px;
+    border-radius: 999px;
+    font-size: 12.5px;
+    color: var(--ink);
+  }
+
+  .gallery .site-header .theme-toggle {
+    order: 3;
+  }
+
+  .gallery .site-header .language-toggle {
+    order: 2;
+  }
+
+  .gallery .site-header .brand {
+    order: 1;
+    margin-inline-end: auto;
+  }
+}
+
+/* Non-clickable framed research direction cards on the homepage */
+.city-hero-directions .city-direction-card {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-block-size: 62px;
+  block-size: 100%;
+  padding: 13px 16px;
+  border: 1px solid color-mix(in srgb, var(--line) 72%, transparent);
+  border-radius: 14px;
+  background: color-mix(in srgb, #ffffff 55%, transparent);
+  cursor: default;
+  user-select: text;
+}
+
+html[data-theme="dark"] .city-hero-directions .city-direction-card {
+  background: color-mix(in srgb, #15243d 48%, transparent);
+  border-color: color-mix(in srgb, #6e88b3 34%, transparent);
+}
+
+.city-direction-icon {
+  display: grid;
+  place-items: center;
+  flex: none;
+  inline-size: 34px;
+  block-size: 34px;
+  border-radius: 10px;
+  background: color-mix(in srgb, var(--accent) 11%, transparent);
+  color: var(--accent);
+}
+
+.city-direction-label {
+  color: var(--ink);
+  font-size: clamp(.875rem, 1.1vw, 1.05rem);
+  font-weight: 500;
+  line-height: 1.35;
+}
+
+@media (max-width: 480px) {
+  .city-hero-directions .city-direction-card {
+    min-block-size: 54px;
+    padding: 11px 14px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  #main,
+  .city-hero-brushes,
+  .blur-up-wrap::before,
+  img[data-blur-up] {
+    transition: none;
+  }
+  ::view-transition-old(main-content),
+  ::view-transition-new(main-content) {
+    animation: none;
+  }
+}

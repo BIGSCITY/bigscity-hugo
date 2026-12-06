@@ -1,18 +1,31 @@
 {
-  "roster_order": 35,
   "title": "Shu Li",
   "member_id": "shu-li",
-  "role": "校友",
+  "order": 134,
+  "roster_order": 35,
+  "draft": false,
   "group": "alumni",
   "cohort": 2016,
-  "degree": "",
-  "research": "",
-  "organization": "美团",
-  "position": "美团",
-  "order": 134,
+  "organization_url": "https://www.meituan.com/",
   "source": "../bigscity-hugo/content/students-alumni/_index.html",
-  "draft": false,
-  "organization_url": "https://www.meituan.com/"
+  "name": {
+    "zh": "Shu Li",
+    "en": "Shu Li"
+  },
+  "role": {
+    "zh": "校友",
+    "en": "Alumni"
+  },
+  "organization": {
+    "zh": "美团",
+    "en": "Meituan"
+  },
+  "position": {
+    "zh": "美团",
+    "en": "Meituan"
+  },
+  "bio": {
+    "zh": "[美团](https://www.meituan.com/)。",
+    "en": "[Meituan](https://www.meituan.com/)."
+  }
 }
-
-[美团](https://www.meituan.com/)。

@@ -1,0 +1,7 @@
+{{- $path := strings.TrimPrefix "/" . -}}
+{{- $out := "" | safeCSS -}}
+{{- with resources.Get $path -}}
+  {{- $tiny := .Resize "24x webp q35" -}}
+  {{- $out = printf "--lqip: url('data:%s;base64,%s')" $tiny.MediaType.Type ($tiny.Content | base64Encode) | safeCSS -}}
+{{- end -}}
+{{- return $out -}}

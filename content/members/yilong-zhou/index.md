@@ -1,10 +1,17 @@
 {
-  "title": "周弈龙",
+  "title": "Yilong Zhou",
   "member_id": "yilong-zhou",
   "roster_order": 41,
-  "role": "成员",
-  "name_en": "Yilong Zhou",
-  "research": "智能体"
+  "name": {
+    "zh": "周弈龙",
+    "en": "Yilong Zhou"
+  },
+  "role": {
+    "zh": "成员",
+    "en": "Member"
+  },
+  "research": {
+    "zh": "智能体",
+    "en": "AI agents"
+  }
 }
-
-

@@ -1,18 +1,31 @@
 {
-  "roster_order": 37,
   "title": "Yalin Deng",
   "member_id": "yalin-deng",
-  "role": "校友",
+  "order": 136,
+  "roster_order": 37,
+  "draft": false,
   "group": "alumni",
   "cohort": 2016,
-  "degree": "",
-  "research": "",
-  "organization": "中债",
-  "position": "中债",
-  "order": 136,
+  "organization_url": "https://www.chinabond.com.cn/",
   "source": "../bigscity-hugo/content/students-alumni/_index.html",
-  "draft": false,
-  "organization_url": "https://www.chinabond.com.cn/"
+  "name": {
+    "zh": "Yalin Deng",
+    "en": "Yalin Deng"
+  },
+  "role": {
+    "zh": "校友",
+    "en": "Alumni"
+  },
+  "organization": {
+    "zh": "中债",
+    "en": "China Bond"
+  },
+  "position": {
+    "zh": "中债",
+    "en": "China Bond"
+  },
+  "bio": {
+    "zh": "[中债](https://www.chinabond.com.cn/)。",
+    "en": "[China Bond](https://www.chinabond.com.cn/)."
+  }
 }
-
-[中债](https://www.chinabond.com.cn/)。

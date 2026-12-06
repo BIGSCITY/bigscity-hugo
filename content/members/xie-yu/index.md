@@ -1,10 +1,17 @@
 {
-  "title": "于勰",
+  "title": "Xie Yu",
   "member_id": "xie-yu",
   "roster_order": 43,
-  "role": "成员",
-  "name_en": "Xie Yu",
-  "research": "运筹学"
+  "name": {
+    "zh": "于勰",
+    "en": "Xie Yu"
+  },
+  "role": {
+    "zh": "成员",
+    "en": "Member"
+  },
+  "research": {
+    "zh": "运筹学",
+    "en": "Operations research"
+  }
 }
-
-

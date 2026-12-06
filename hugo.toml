@@ -1,8 +1,5 @@
 baseURL = 'http://localhost:1313/'
 title = 'BIGSCity · Big Data & Intelligence Group on Smart Cities'
-defaultContentLanguage = 'zh'
-defaultContentLanguageInSubdir = true
-disableDefaultLanguageRedirect = true
 disableKinds = ['taxonomy', 'term', 'RSS', 'sitemap']
 publishDir = 'dist'
 buildFuture = false
@@ -15,24 +12,19 @@ labDisplayName = "BIGSCity"
 unsafe = false
 
 [outputs]
-home = ['HTML', 'Search']
-
-[outputFormats.Search]
-mediaType = 'application/json'
-baseName = 'search'
-isPlainText = true
+home = ['HTML']
 
 [[module.mounts]]
 source = 'content'
 target = 'content'
-files = ['! notes/**', '! members/**']
+files = ['! notes/**', '! updates/**', '! members/**', '! publications/*/**']
 
 # Public roster from the member workbook and the approved additions.
 [[module.mounts]]
 source = 'content/members'
 target = 'content/members'
 files = [
-  '_index*.md',
+  '_index.md',
   'jingyuan-wang/**',
   'dayan-pan/**',
   'kai-feng/**',
@@ -57,23 +49,47 @@ files = [
 ]
 
 [[module.mounts]]
+source = 'static'
+target = 'static'
+files = [
+  '! paper-figures',
+  '! paper-figures/**',
+  '! research-figures',
+  '! research-figures/**',
+  '! art/bigscity-brand-icon-dark.webp',
+  '! art/bigscity-brand-icon-light.webp',
+  '! art/bigscity-brand-icon.webp',
+  '! art/bigscity-brand-wordmark.webp',
+  '! art/favicon.svg',
+  '! art/home-night-brush-top.webp',
+  '! art/home-smart-city-dark.webp',
+  '! art/home-smart-city.webp',
+  '! art/city.svg',
+  '! art/landscape.svg',
+  '! art/world.svg',
+  '! photos/jingyuan-wang.jpg',
+]
+
+[[module.mounts]]
+source = 'assets'
+target = 'assets'
+
+[[module.mounts]]
+source = 'static/art'
+target = 'assets/art'
+
+[[module.mounts]]
+source = 'static/photos'
+target = 'assets/photos'
+
+[[module.mounts]]
+source = 'data/site.json'
+target = 'data/site.json'
+
+[[module.mounts]]
 source = 'data/publications_database.json'
 target = 'data/publications_database.json'
 
 [[module.mounts]]
 source = 'data/publication_labels.json'
 target = 'data/publication_labels.json'
-
-[[module.mounts]]
-source = 'static/paper-figures'
-target = 'assets/paper-figures'
-
-[languages.zh]
-  locale = 'zh-CN'
-  label = '中文'
-  weight = 1
-
-[languages.en]
-  locale = 'en'
-  label = 'English'
-  weight = 2

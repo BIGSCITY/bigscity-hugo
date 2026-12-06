@@ -1,72 +1,83 @@
 {{ define "main" }}
-{{ $other := dict }}
-{{ range first 1 .Translations }}{{ $other = .Params }}{{ end }}
-{{ $otherTracks := $other.tracks | default (slice) }}
+{{ $s := hugo.Data.site }}
+{{ $join := $s.join }}
 <section class="section-index wrap" aria-labelledby="join-title">
   <header class="section-index-heading">
-    <h1 id="join-title">{{ .Title }}</h1>
+    <h1 id="join-title">{{ partial "bi.html" $join.title }}</h1>
   </header>
 
   <div class="join-grid">
-    {{ range $i, $track := .Params.tracks }}
+    {{ range $join.tracks }}
     <article class="join-card">
       <div class="join-card-content">
-        <h2>{{ $track.title }}</h2>
-        <p class="join-card-body">{{ $track.body }}</p>
+        <h2>{{ partial "bi.html" .title }}</h2>
+        <p class="join-card-body">{{ partial "bi.html" .body }}</p>
       </div>
-      {{ if lt $i (len $otherTracks) }}
-        {{ with index $otherTracks $i }}
-          <div class="join-card-content join-card-sizing" aria-hidden="true" lang="{{ (index $.Translations 0).Language.Locale }}">
-            <h2>{{ .title }}</h2>
-            <p class="join-card-body">{{ .body }}</p>
-          </div>
-        {{ end }}
-      {{ end }}
+      <div class="join-card-content join-card-sizing" aria-hidden="true" lang="en">
+        <h2>{{ .title.en }}</h2>
+        <p class="join-card-body">{{ .body.en }}</p>
+      </div>
+      <div class="join-card-content join-card-sizing" aria-hidden="true" lang="zh-CN">
+        <h2>{{ .title.zh }}</h2>
+        <p class="join-card-body">{{ .body.zh }}</p>
+      </div>
     </article>
     {{ end }}
     <article class="join-card">
       <div class="join-card-content">
-        <h2>{{ .Params.contact_heading }}</h2>
+        <h2>{{ partial "bi.html" $join.contact_heading }}</h2>
         <div class="join-channel-layout">
           <div class="join-channels">
-            {{ range .Params.channels }}
+            {{ range $join.channels }}
               {{ if .url }}
-                <a class="join-channel join-channel-{{ .kind }}" href="{{ .url }}" target="_blank" rel="noopener">{{ .label }}</a>
+                <a class="join-channel join-channel-{{ .kind }}" href="{{ .url }}" target="_blank" rel="noopener">{{ partial "bi.html" .label }}</a>
               {{ else }}
-                <button class="join-channel join-channel-{{ .kind }}" type="button" disabled title="{{ $.Params.coming_soon }}">{{ .label }}</button>
+                <button class="join-channel join-channel-{{ .kind }}" type="button" disabled title="{{ $join.coming_soon.en }}">{{ partial "bi.html" .label }}</button>
               {{ end }}
             {{ end }}
           </div>
           <div class="join-contact-details">
             <figure class="join-group">
-              <figcaption>{{ .Params.group_label }}</figcaption>
-              <img class="join-group-qr" src="{{ "art/discussion-group-preview.svg" | relURL }}" width="104" height="104" alt="{{ .Params.group_qr_alt }}">
+              <figcaption>{{ partial "bi.html" $join.group_label }}</figcaption>
+              <img class="join-group-qr" src="{{ "art/discussion-group-preview.svg" | relURL }}" width="104" height="104" alt="{{ $join.group_qr_alt.en }}">
             </figure>
-            {{ with .Params.email }}
+            {{ with $join.email }}
               <a class="join-channel join-channel-email" href="mailto:{{ . }}">{{ . }}</a>
             {{ end }}
           </div>
         </div>
       </div>
-      {{ with $other.contact_heading }}
-        <div class="join-card-content join-card-sizing" aria-hidden="true" lang="{{ (index $.Translations 0).Language.Locale }}">
-          <h2>{{ . }}</h2>
-          <div class="join-channel-layout">
-            <div class="join-channels">
-              {{ range $other.channels }}<span class="join-channel join-channel-{{ .kind }}">{{ .label }}</span>{{ end }}
+      <div class="join-card-content join-card-sizing" aria-hidden="true" lang="en">
+        <h2>{{ $join.contact_heading.en }}</h2>
+        <div class="join-channel-layout">
+          <div class="join-channels">
+            {{ range $join.channels }}<span class="join-channel join-channel-{{ .kind }}">{{ .label.en }}</span>{{ end }}
+          </div>
+          <div class="join-contact-details">
+            <div class="join-group">
+              <span>{{ $join.group_label.en }}</span>
+              <span class="join-group-qr"></span>
             </div>
-            <div class="join-contact-details">
-              <div class="join-group">
-                <span>{{ $other.group_label }}</span>
-                <span class="join-group-qr"></span>
-              </div>
-              {{ with $other.email }}<span class="join-channel join-channel-email">{{ . }}</span>{{ end }}
-            </div>
+            {{ with $join.email }}<span class="join-channel join-channel-email">{{ . }}</span>{{ end }}
           </div>
         </div>
-      {{ end }}
+      </div>
+      <div class="join-card-content join-card-sizing" aria-hidden="true" lang="zh-CN">
+        <h2>{{ $join.contact_heading.zh }}</h2>
+        <div class="join-channel-layout">
+          <div class="join-channels">
+            {{ range $join.channels }}<span class="join-channel join-channel-{{ .kind }}">{{ .label.zh }}</span>{{ end }}
+          </div>
+          <div class="join-contact-details">
+            <div class="join-group">
+              <span>{{ $join.group_label.zh }}</span>
+              <span class="join-group-qr"></span>
+            </div>
+            {{ with $join.email }}<span class="join-channel join-channel-email">{{ . }}</span>{{ end }}
+          </div>
+        </div>
+      </div>
     </article>
   </div>
-
 </section>
 {{ end }}

@@ -1,10 +1,17 @@
 {
-  "title": "苏弘康",
+  "title": "Hongkang Su",
   "member_id": "hongkang-su",
   "roster_order": 59,
-  "role": "成员",
-  "name_en": "Hongkang Su",
-  "research": "运筹学"
+  "name": {
+    "zh": "苏弘康",
+    "en": "Hongkang Su"
+  },
+  "role": {
+    "zh": "成员",
+    "en": "Member"
+  },
+  "research": {
+    "zh": "运筹学",
+    "en": "Operations research"
+  }
 }
-
-

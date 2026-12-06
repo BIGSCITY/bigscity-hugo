@@ -1,0 +1,5 @@
+{{- if reflect.IsMap . -}}
+  <lang-t data-lang-node="zh">{{ .zh }}</lang-t><lang-t data-lang-node="en">{{ .en }}</lang-t>
+{{- else -}}
+  {{ . }}
+{{- end -}}

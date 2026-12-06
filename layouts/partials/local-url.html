@@ -1,5 +1,0 @@
-{{- $root := strings.TrimSuffix "/" (urls.Parse site.Home.Permalink).Path -}}
-{{- if and $root (hasPrefix . "/") (not (hasPrefix . "//")) (not (hasPrefix . (print $root "/"))) -}}
-  {{- return (print $root .) -}}
-{{- end -}}
-{{- return . -}}

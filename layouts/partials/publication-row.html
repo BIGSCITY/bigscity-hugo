@@ -11,7 +11,7 @@
     <p class="authors">{{ range $i, $author := .display_authors }}{{ if $i }}<span class="author-comma">, </span>{{ end }}<a class="publication-author{{ if eq .member_id "jingyuan-wang" }} author-director{{ else if and .member_id (site.GetPage (printf "/members/%s/" .member_id)) }} author-member{{ end }}{{ if and $currentMember (eq .member_id $currentMember) }} author-current{{ end }}" href="{{ .url }}">{{ .label }}</a>{{ end }}</p>
     <div class="paper-highlights">
       {{ range partial "publication-resource-badges.html" .links }}
-        <a class="paper-chip chip-resource chip-resource-{{ .kind }}" href="{{ .url }}" target="_blank" rel="noopener">{{ .label }}</a>
+        <a class="paper-chip chip-resource chip-resource-{{ .kind }}" href="{{ .url }}" target="_blank" rel="noopener">{{ partial "bi.html" .label }}</a>
       {{ end }}
       {{ range $topics.categories }}
         {{ range where hugo.Data.publication_labels.categories "id" . }}

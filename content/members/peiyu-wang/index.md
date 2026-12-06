@@ -1,9 +1,13 @@
 {
-  "title": "王培宇",
+  "title": "Peiyu Wang",
   "member_id": "peiyu-wang",
   "roster_order": 67,
-  "role": "成员",
-  "name_en": "Peiyu Wang"
+  "name": {
+    "zh": "王培宇",
+    "en": "Peiyu Wang"
+  },
+  "role": {
+    "zh": "成员",
+    "en": "Member"
+  }
 }
-
-

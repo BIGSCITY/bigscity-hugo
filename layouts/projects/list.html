@@ -1,7 +1,8 @@
 {{ define "main" }}
+{{ $s := hugo.Data.site }}
 <div class="section-index project-exhibit wrap">
   <header class="section-index-heading">
-    <h1 id="projects-title">{{ i18n "ui_006" }}</h1>
+    <h1 id="projects-title">{{ partial "bi.html" $s.ui.projects }}</h1>
   </header>
   {{ partial "projects.html" . }}
 </div>

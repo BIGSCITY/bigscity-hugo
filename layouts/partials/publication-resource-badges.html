@@ -1,3 +1,4 @@
+{{- $s := hugo.Data.site -}}
 {{- $badges := slice -}}
 {{- $localPDF := "" -}}
 {{- $arxiv := slice -}}
@@ -23,13 +24,13 @@
 {{- end -}}
 {{- range .code -}}
   {{- if findRE "^https?://" . -}}
-    {{- $badges = $badges | append (dict "url" . "label" (i18n "publicationCode") "kind" "code") -}}
+    {{- $badges = $badges | append (dict "url" . "label" $s.ui.code "kind" "code") -}}
     {{- break -}}
   {{- end -}}
 {{- end -}}
 {{- $socials := slice
-  (dict "kind" "wechat" "label" (i18n "ui_218") "hosts" (slice "mp.weixin.qq.com"))
-  (dict "kind" "rednote" "label" (i18n "ui_219") "hosts" (slice "xiaohongshu.com" "www.xiaohongshu.com" "xhslink.com")) -}}
+  (dict "kind" "wechat" "label" $s.ui.wechat "hosts" (slice "mp.weixin.qq.com"))
+  (dict "kind" "rednote" "label" $s.ui.rednote "hosts" (slice "xiaohongshu.com" "www.xiaohongshu.com" "xhslink.com")) -}}
 {{- $posts := .posts -}}
 {{- range $socials -}}
   {{- $channel := . -}}

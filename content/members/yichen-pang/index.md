@@ -1,10 +1,17 @@
 {
-  "title": "庞亦琛",
-  "name_en": "Yichen Pang",
+  "title": "Yichen Pang",
   "member_id": "yichen-pang",
   "roster_order": 57,
-  "role": "成员",
-  "research": "运筹学"
+  "name": {
+    "zh": "庞亦琛",
+    "en": "Yichen Pang"
+  },
+  "role": {
+    "zh": "成员",
+    "en": "Member"
+  },
+  "research": {
+    "zh": "运筹学",
+    "en": "Operations research"
+  }
 }
-
-

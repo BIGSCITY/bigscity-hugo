@@ -1,5 +1,3 @@
 {
-  "title": "研究论文"
+  "title": "Publications"
 }
-
-

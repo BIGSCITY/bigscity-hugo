@@ -1,0 +1,316 @@
+{
+  "brand": {
+    "name": "BIGSCity",
+    "wordmark": "BIGSCITY",
+    "full_name": {
+      "zh": "智慧城市大数据智能实验室",
+      "en": "Big Data & Intelligence Group on Smart Cities"
+    },
+    "description": {
+      "zh": "智慧城市大数据智能实验室。以人工智能与大数据创新技术，驱动现代城市更智慧的管理、生产、服务与生活",
+      "en": "BIGSCity · Big Data & Intelligence Group on Smart Cities. Innovative AI and Big Data Technologies for Smarter Management, Production, Services, and Living in Modern Cities."
+    },
+    "home_aria": {
+      "zh": "BIGSCITY 首页",
+      "en": "BIGSCITY home"
+    }
+  },
+  "nav": {
+    "aria": {
+      "zh": "主导航",
+      "en": "Main navigation"
+    },
+    "skip": {
+      "zh": "跳到正文",
+      "en": "Skip to content"
+    },
+    "menu": {
+      "zh": "菜单",
+      "en": "Menu"
+    },
+    "open_menu": {
+      "zh": "展开导航",
+      "en": "Open navigation"
+    },
+    "close_menu": {
+      "zh": "收起导航",
+      "en": "Close navigation"
+    },
+    "back_to_top": {
+      "zh": "返回顶部",
+      "en": "Back to top"
+    },
+    "items": [
+      {
+        "section": "publications",
+        "path": "publications/",
+        "label": {
+          "zh": "论文",
+          "en": "Publications"
+        }
+      },
+      {
+        "section": "projects",
+        "path": "projects/",
+        "label": {
+          "zh": "项目",
+          "en": "Projects"
+        }
+      },
+      {
+        "section": "members",
+        "path": "members/",
+        "label": {
+          "zh": "团队",
+          "en": "Team"
+        }
+      },
+      {
+        "section": "join",
+        "path": "join/",
+        "label": {
+          "zh": "联系我们",
+          "en": "Contact Us"
+        }
+      }
+    ]
+  },
+  "theme": {
+    "light": {
+      "zh": "白天",
+      "en": "Light"
+    },
+    "dark": {
+      "zh": "夜间",
+      "en": "Dark"
+    },
+    "to_light": {
+      "zh": "切换到白天模式",
+      "en": "Switch to light mode"
+    },
+    "to_dark": {
+      "zh": "切换到夜间模式",
+      "en": "Switch to dark mode"
+    }
+  },
+  "home": {
+    "intro": {
+      "zh": "以人工智能与大数据创新技术，驱动现代城市更智慧的管理、生产、服务与生活",
+      "en": "Innovative AI and Big Data Technologies for Smarter Management, Production, Services, and Living in Modern Cities."
+    },
+    "directions_aria": {
+      "zh": "研究方向",
+      "en": "Research areas"
+    }
+  },
+  "join": {
+    "title": {
+      "zh": "联系我们",
+      "en": "Contact Us"
+    },
+    "tracks": [
+      {
+        "title": {
+          "zh": "学生招收",
+          "en": "Students & Interns"
+        },
+        "body": {
+          "zh": "实验室常年招收具有自驱力的本科实习生、硕士研究生以及博士研究生，欢迎感兴趣的同学发送简历。",
+          "en": "Our lab is recruiting highly self-motivated undergraduate interns, master's students, and Ph.D. students. Interested candidates are welcome to send their CVs."
+        }
+      },
+      {
+        "title": {
+          "zh": "师资与博士后",
+          "en": "Faculty & Postdocs"
+        },
+        "body": {
+          "zh": "实验室长期招聘青年教师与博士后，欢迎有志于相关前沿研究方向的学者来信联系与交流。",
+          "en": "We are also recruiting junior faculty and postdoctoral researchers to join our research group. Interested candidates are welcome to reach out and discuss potential opportunities."
+        }
+      },
+      {
+        "title": {
+          "zh": "开源合作伙伴",
+          "en": "Open-Source Partners"
+        },
+        "body": {
+          "zh": "欢迎高校、科研机构、企业及开源社区参与我们的开源项目，一起开展研究、开发工具和建设社区。",
+          "en": "We welcome universities, research institutions, companies, and open-source communities to contribute to our projects and collaborate on research, software, and community development."
+        }
+      }
+    ],
+    "contact_heading": {
+      "zh": "联系方式",
+      "en": "Social Channels"
+    },
+    "coming_soon": {
+      "zh": "即将开放",
+      "en": "Coming soon"
+    },
+    "group_label": {
+      "zh": "微信交流群",
+      "en": "Discussion Group"
+    },
+    "group_qr_alt": {
+      "zh": "扫码访问实验室首页",
+      "en": "QR code for the lab homepage"
+    },
+    "email": "bigscity@126.com",
+    "channels": [
+      {
+        "kind": "wechat",
+        "label": {
+          "zh": "公众号",
+          "en": "WeChat"
+        }
+      },
+      {
+        "kind": "rednote",
+        "label": {
+          "zh": "小红书",
+          "en": "RedNote"
+        },
+        "url": "https://www.xiaohongshu.com/user/profile/6571e60e000000001c0183f5"
+      },
+      {
+        "kind": "github",
+        "label": {
+          "zh": "GitHub",
+          "en": "GitHub"
+        },
+        "url": "https://github.com/BIGSCITY"
+      }
+    ]
+  },
+  "ui": {
+    "publications": {
+      "zh": "论文",
+      "en": "Publications"
+    },
+    "projects": {
+      "zh": "项目",
+      "en": "Projects"
+    },
+    "team": {
+      "zh": "团队",
+      "en": "Team"
+    },
+    "director": {
+      "zh": "主任",
+      "en": "Director"
+    },
+    "members": {
+      "zh": "成员",
+      "en": "Members"
+    },
+    "details": {
+      "zh": "详细信息",
+      "en": "Details"
+    },
+    "view_project": {
+      "zh": "查看项目",
+      "en": "View project"
+    },
+    "project_papers": {
+      "zh": "项目论文",
+      "en": "Project publications"
+    },
+    "related_papers": {
+      "zh": "相关论文",
+      "en": "Related publications"
+    },
+    "urban_tools": {
+      "zh": "城市计算相关工具",
+      "en": "Urban computing tools"
+    },
+    "code": {
+      "zh": "代码",
+      "en": "Code"
+    },
+    "docs": {
+      "zh": "文档",
+      "en": "Documentation"
+    },
+    "personal_website": {
+      "zh": "个人主页",
+      "en": "Personal website"
+    },
+    "github": {
+      "zh": "代码主页",
+      "en": "GitHub"
+    },
+    "dblp": {
+      "zh": "DBLP",
+      "en": "DBLP"
+    },
+    "scholar": {
+      "zh": "谷歌学术",
+      "en": "Google Scholar"
+    },
+    "email": {
+      "zh": "邮箱",
+      "en": "Email"
+    },
+    "research_area": {
+      "zh": "研究方向",
+      "en": "Research area"
+    },
+    "view_in_library": {
+      "zh": "在论文库中查看",
+      "en": "View in the publication library"
+    },
+    "by_year": {
+      "zh": "按年份",
+      "en": "By Year"
+    },
+    "by_category": {
+      "zh": "按主题",
+      "en": "By Category"
+    },
+    "by_ranking": {
+      "zh": "按发表类别",
+      "en": "By Publication"
+    },
+    "all": {
+      "zh": "全部",
+      "en": "All"
+    },
+    "publication_view_aria": {
+      "zh": "展示方式",
+      "en": "Browse publications"
+    },
+    "publication_rank_aria": {
+      "zh": "论文分级",
+      "en": "Paper ranking"
+    },
+    "primary_categories_aria": {
+      "zh": "一级研究分类",
+      "en": "Primary research categories"
+    },
+    "clear_author": {
+      "zh": "清除作者筛选",
+      "en": "Clear author filter"
+    },
+    "no_results_title": {
+      "zh": "没有找到匹配论文",
+      "en": "No matching publications"
+    },
+    "no_results_body": {
+      "zh": "试试其他筛选条件，或重置筛选。",
+      "en": "Try a different filter or reset the filters."
+    },
+    "reset_filters": {
+      "zh": "重置筛选",
+      "en": "Reset filters"
+    },
+    "wechat": {
+      "zh": "公众号",
+      "en": "WeChat"
+    },
+    "rednote": {
+      "zh": "小红书",
+      "en": "RedNote"
+    }
+  }
+}

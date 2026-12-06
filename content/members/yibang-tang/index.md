@@ -1,7 +1,12 @@
 {
-  "title": "唐怡浜",
+  "title": "Yibang Tang",
   "member_id": "yibang-tang",
-  "name_en": "Yibang Tang",
-  "role": "成员"
+  "name": {
+    "zh": "唐怡浜",
+    "en": "Yibang Tang"
+  },
+  "role": {
+    "zh": "成员",
+    "en": "Member"
+  }
 }
-

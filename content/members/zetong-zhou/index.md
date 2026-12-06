@@ -1,10 +1,17 @@
 {
-  "title": "周泽同",
+  "title": "Zetong Zhou",
   "member_id": "zetong-zhou",
   "roster_order": 55,
-  "role": "成员",
-  "name_en": "Zetong Zhou",
-  "research": "运筹学"
+  "name": {
+    "zh": "周泽同",
+    "en": "Zetong Zhou"
+  },
+  "role": {
+    "zh": "成员",
+    "en": "Member"
+  },
+  "research": {
+    "zh": "运筹学",
+    "en": "Operations research"
+  }
 }
-
-

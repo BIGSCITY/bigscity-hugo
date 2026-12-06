@@ -1,17 +1,38 @@
 {
-  "roster_order": 18,
-  "title": "贾焕庭",
+  "title": "Huanting Jia",
   "member_id": "huanting-jia",
-  "role": "成员",
+  "order": 117,
+  "roster_order": 18,
+  "draft": false,
   "group": "members",
   "cohort": 2019,
-  "degree": "硕士",
-  "research": "金融科技",
-  "organization": "北京航空航天大学",
-  "position": "硕士 · 北京航空航天大学",
-  "order": 117,
   "source": "../bigscity-hugo/content/students-alumni/_index.html",
-  "draft": false
+  "name": {
+    "zh": "贾焕庭",
+    "en": "Huanting Jia"
+  },
+  "role": {
+    "zh": "成员",
+    "en": "Member"
+  },
+  "degree": {
+    "zh": "硕士",
+    "en": "MSc"
+  },
+  "organization": {
+    "zh": "北京航空航天大学",
+    "en": "BUAA"
+  },
+  "position": {
+    "zh": "硕士 · 北京航空航天大学",
+    "en": "MSc · BUAA"
+  },
+  "research": {
+    "zh": "金融科技",
+    "en": "Fintech"
+  },
+  "bio": {
+    "zh": "研究方向：金融科技。",
+    "en": "Research interests: Fintech."
+  }
 }
-
-研究方向：金融科技。

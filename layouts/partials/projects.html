@@ -1,27 +1,30 @@
+{{ $s := hugo.Data.site }}
 {{ $projects := sort (where (where site.RegularPages "Section" "projects") "Params.featured" true) "Params.order" }}
 {{ if $projects }}
 <section class="wrap chapter-experience" id="research-exhibits" aria-labelledby="projects-title">
   <div class="chapter-visual">
-    <div class="chapter-cover chapter-cover-stage" data-chapter-cover>
+    <div class="chapter-cover chapter-cover-stage blur-up-wrap" data-chapter-cover style="{{ with index $projects 0 }}{{ partial "lqip.html" (printf "art/%s-cover.webp" .Params.key) }}{{ end }}">
       {{ range $i, $project := $projects }}
-      <img class="chapter-cover-slide{{ if eq $i 0 }} active{{ end }}" data-chapter-slide="chapter-{{ .Params.order }}" src="{{ printf "art/%s-cover.webp" .Params.key | relURL }}" alt="{{ .Params.cover_alt }}" width="1536" height="1024"{{ if gt $i 0 }} aria-hidden="true"{{ end }}>
+      <img class="chapter-cover-slide{{ if eq $i 0 }} active{{ end }}" data-chapter-slide="chapter-{{ .Params.order }}" src="{{ printf "art/%s-cover.webp" .Params.key | relURL }}" alt="{{ .Params.cover_alt.en }}" width="1536" height="1024"{{ if gt $i 0 }} aria-hidden="true"{{ end }}>
       {{ end }}
     </div>
     <div class="chapter-head">
-      <span data-chapter-title>{{ with index $projects 0 }}{{ .Params.chapter_title | default .Title }}{{ end }}</span>
-      <nav class="chapter-nav" aria-label="{{ i18n "ui_006" }}">
-        {{ range $i, $project := $projects }}<a href="#chapter-{{ .Params.order }}" aria-label="{{ .Params.chapter_title | default .Title }}"{{ if eq $i 0 }} class="active" aria-current="step"{{ end }}></a>{{ end }}
+      <span data-chapter-title>{{ with index $projects 0 }}{{ .Params.name.en }}{{ end }}</span>
+      <nav class="chapter-nav" aria-label="{{ $s.ui.projects.en }}">
+        {{ range $i, $project := $projects }}<a href="#chapter-{{ .Params.order }}" aria-label="{{ .Params.name.en }}"{{ if eq $i 0 }} class="active" aria-current="step"{{ end }}></a>{{ end }}
       </nav>
     </div>
   </div>
   <div class="chapter-steps">
     {{ range $projects }}
-    <article id="chapter-{{ .Params.order }}" data-title="{{ .Params.chapter_title | default .Title }}">
-      <img class="chapter-inline-cover" src="{{ printf "art/%s-cover.webp" .Params.key | relURL }}" alt="{{ .Params.cover_alt }}" width="1536" height="1024" loading="lazy">
+    <article id="chapter-{{ .Params.order }}" data-title="{{ .Params.name.en }}" data-title-zh="{{ .Params.name.zh }}" data-title-en="{{ .Params.name.en }}">
+      <div class="chapter-inline-cover blur-up-wrap" style="{{ partial "lqip.html" (printf "art/%s-cover.webp" .Params.key) }}">
+        <img class="blur-up-img" data-blur-up src="{{ printf "art/%s-cover.webp" .Params.key | relURL }}" alt="{{ .Params.cover_alt.en }}" width="1536" height="1024" loading="lazy">
+      </div>
       <p class="chapter-label">{{ printf "%02d" (int .Params.order) }} / {{ .Params.category_en }}</p>
-      <h3 class="project-chapter-title">{{ .Params.chapter_title | default .Title }}</h3>
-      <p>{{ .Params.description }}</p>
-      <a class="text-link" href="{{ .RelPermalink }}">{{ i18n "projectView" }}</a>
+      <h3 class="project-chapter-title">{{ partial "bi.html" .Params.name }}</h3>
+      <p>{{ partial "bi.html" .Params.lead }}</p>
+      <a class="text-link" href="{{ .RelPermalink }}">{{ partial "bi.html" $s.ui.view_project }}</a>
     </article>
     {{ end }}
   </div>

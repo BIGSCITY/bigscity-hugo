@@ -1,7 +1,12 @@
 {
-  "title": "吴中源",
+  "title": "Zhongyuan Wu",
   "member_id": "zhongyuan-wu",
-  "name_en": "Zhongyuan Wu",
-  "role": "成员"
+  "name": {
+    "zh": "吴中源",
+    "en": "Zhongyuan Wu"
+  },
+  "role": {
+    "zh": "成员",
+    "en": "Member"
+  }
 }
-

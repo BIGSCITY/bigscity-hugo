@@ -1,10 +1,17 @@
 {
-  "title": "王文瑞",
-  "name_en": "Wenrui Wang",
+  "title": "Wenrui Wang",
   "member_id": "wenrui-wang",
   "roster_order": 64,
-  "role": "成员",
-  "research": "运筹学"
+  "name": {
+    "zh": "王文瑞",
+    "en": "Wenrui Wang"
+  },
+  "role": {
+    "zh": "成员",
+    "en": "Member"
+  },
+  "research": {
+    "zh": "运筹学",
+    "en": "Operations research"
+  }
 }
-
-

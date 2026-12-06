@@ -1,39 +1,53 @@
-{{ define "main" }}{{ $catalog := partial "catalog.html" . }}<article class="project-article wrap"><a class="breadcrumb" href="{{ partial "local-url.html" "/projects/" }}">← {{ i18n "ui_006" }}</a><header class="project-article-heading"><h1 class="project-chapter-title">{{ .Params.chapter_title | default .Title }}</h1>
-{{ with .Params.description }}<p class="project-lead">{{ . }}</p>{{ end }}
-</header><img class="project-cover" style="view-transition-name: project-{{ .Params.key }}" src="{{ printf "art/%s-cover.webp" .Params.key | relURL }}" alt="{{ .Params.cover_alt }}" width="1536" height="1024"><div class="project-summary prose">{{ .Content }}</div>
-{{ $sections := slice }}
-{{ with where $catalog.papers "project" .Params.key }}
-  {{ $sections = $sections | append (dict "label" "ui_050" "papers" .) }}
-{{ end }}
-{{ if in (slice "aior" "citys") .Params.key }}
-  {{ $sections = $sections | append (dict "label" "ui_051" "papers" (where $catalog.papers "topic" .Params.topic)) }}
-{{ end }}
-{{ if $sections }}
-  {{ $database := dict }}
-  {{ range hugo.Data.publications_database }}
-    {{ $paper := . }}
-    {{ range (slice .id | append .aliases) }}
-      {{ $database = merge $database (dict . $paper) }}
-    {{ end }}
+{{ define "main" }}
+{{ $s := hugo.Data.site }}
+{{ $projectPapers := where hugo.Data.publications_database "projects" "intersect" (slice .Params.key) }}
+<article class="project-article wrap">
+  <a class="breadcrumb" href="{{ "projects/" | relURL }}">← {{ partial "bi.html" $s.ui.projects }}</a>
+  <header class="project-article-heading">
+    <h1 class="project-chapter-title">{{ partial "bi.html" .Params.name }}</h1>
+    {{ with .Params.lead }}<p class="project-lead">{{ partial "bi.html" . }}</p>{{ end }}
+  </header>
+  <div class="project-cover blur-up-wrap" style="view-transition-name: project-{{ .Params.key }}; {{ partial "lqip.html" (printf "art/%s-cover.webp" .Params.key) }}">
+    <img class="blur-up-img" data-blur-up src="{{ printf "art/%s-cover.webp" .Params.key | relURL }}" alt="{{ .Params.cover_alt.en }}" width="1536" height="1024">
+  </div>
+  {{ with .Params.body }}
+    <div class="project-summary prose">
+      <div data-lang-node="zh">{{ .zh | markdownify }}</div>
+      <div data-lang-node="en">{{ .en | markdownify }}</div>
+    </div>
   {{ end }}
-  {{ $shown := slice }}
-  {{ range $sections }}
+  {{ if $projectPapers }}
     <section class="project-related">
-      <h2>{{ i18n .label }}</h2>
+      <h2>{{ partial "bi.html" $s.ui.related_papers }}</h2>
       <div class="publication-app publication-results">
-        {{ range .papers }}
-          {{ $key := print "paper-" .id }}
-          {{ with index $database $key }}
-            {{ if not (in $shown .id) }}
-              {{ partial "database-paper-row.html" . }}
-              {{ $shown = $shown | append .id }}
-            {{ end }}
-          {{ else }}
-            {{ partial "paper-row.html" . }}
-          {{ end }}
+        {{ range sort $projectPapers "year" "desc" }}
+          {{ partial "publication-row.html" (partial "paper-display.html" .) }}
         {{ end }}
       </div>
     </section>
   {{ end }}
+  {{ with .Params.resources }}
+    <section class="project-resources">
+      <h2>{{ partial "bi.html" $s.ui.urban_tools }}</h2>
+      <div class="project-resource-list">
+        {{ range . }}
+          <article>
+            <div>
+              <h3><a href="{{ .url }}" target="_blank" rel="noopener">{{ .name }}</a></h3>
+              <p>{{ partial "bi.html" .description }}</p>
+            </div>
+            <div>
+              <a href="{{ .url }}" target="_blank" rel="noopener">{{ partial "bi.html" $s.ui.code }}</a>
+              {{ with .docs }}<a href="{{ . }}" target="_blank" rel="noopener">{{ partial "bi.html" $s.ui.docs }}</a>{{ end }}
+              {{ with .paper }}
+                {{ $paperHref := cond (hasPrefix . "/") (strings.TrimPrefix "/" . | relURL) . }}
+                <a href="{{ $paperHref }}">{{ partial "bi.html" $s.ui.publications }}</a>
+              {{ end }}
+            </div>
+          </article>
+        {{ end }}
+      </div>
+    </section>
+  {{ end }}
+</article>
 {{ end }}
-{{ with .Params.resources }}<section class="project-resources"><h2>{{ i18n "ui_047" }}</h2><div class="project-resource-list">{{ range . }}<article><div><h3><a href="{{ .url }}" target="_blank" rel="noopener">{{ .name }}</a></h3><p>{{ .description }}</p></div><div><a href="{{ .url }}" target="_blank" rel="noopener">{{ i18n "ui_048" }}</a>{{ with .docs }}<a href="{{ . }}" target="_blank" rel="noopener">{{ i18n "ui_049" }}</a>{{ end }}{{ with .paper }}<a href="{{ . }}">{{ i18n "ui_007" }}</a>{{ end }}</div></article>{{ end }}</div></section>{{ end }}</article>{{ end }}

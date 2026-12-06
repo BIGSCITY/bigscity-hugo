@@ -1,18 +1,31 @@
 {
-  "roster_order": 34,
   "title": "Chao Chen",
   "member_id": "chao-chen",
-  "role": "校友",
+  "order": 133,
+  "roster_order": 34,
+  "draft": false,
   "group": "alumni",
   "cohort": 2016,
-  "degree": "",
-  "research": "",
-  "organization": "高德地图",
-  "position": "高德地图",
-  "order": 133,
+  "organization_url": "https://mobile.amap.com/#/",
   "source": "../bigscity-hugo/content/students-alumni/_index.html",
-  "draft": false,
-  "organization_url": "https://mobile.amap.com/#/"
+  "name": {
+    "zh": "Chao Chen",
+    "en": "Chao Chen"
+  },
+  "role": {
+    "zh": "校友",
+    "en": "Alumni"
+  },
+  "organization": {
+    "zh": "高德地图",
+    "en": "Amap"
+  },
+  "position": {
+    "zh": "高德地图",
+    "en": "Amap"
+  },
+  "bio": {
+    "zh": "[高德地图](https://mobile.amap.com/#/)。",
+    "en": "[Amap](https://mobile.amap.com/#/)."
+  }
 }
-
-[高德地图](https://mobile.amap.com/#/)。

@@ -1,20 +1,32 @@
 {{ define "main" }}
-{{ if eq site.Language.Lang "zh" }}{{ partial "chinese-legacy-urls.html" . }}{{ end }}
+{{ $s := hugo.Data.site }}
 {{ $projects := sort (where (where site.RegularPages "Section" "projects") "Params.featured" true) "Params.order" }}
 <section class="city-hero" aria-labelledby="hero-title">
   <div class="city-hero-feature">
     <div class="city-hero-art" aria-hidden="true"></div>
-    <h1 id="hero-title">{{ site.Params.labDisplayName }}</h1>
-    <p class="city-hero-name">{{ .Title }}</p>
-    <p class="city-hero-intro">{{ .Params.intro }}</p>
+    <h1 id="hero-title">{{ $s.brand.name }}</h1>
+    <p class="city-hero-name">{{ partial "bi.html" $s.brand.full_name }}</p>
+    <p class="city-hero-intro">{{ partial "bi.html" $s.home.intro }}</p>
   </div>
-  <nav class="city-hero-directions" aria-label="{{ i18n "ui_015" }}">
+  <section class="city-hero-directions" aria-label="{{ $s.home.directions_aria.en }}">
     <ul role="list">
       {{ range $projects }}
-      {{ $label := partial "project-label.html" .Params.key | default .Title }}
-      <li><a href="{{ .RelPermalink }}">{{ $label }}</a></li>
+      <li class="city-direction-card">
+        <span class="city-direction-icon" aria-hidden="true">
+          {{- if eq .Params.key "citys" -}}
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18M5 21V8l5-3v16M10 21V4l5 3v14M15 21v-9l4-2v11M7.5 11h0M7.5 14.5h0M12.5 9h0M12.5 12.5h0M12.5 16h0M17 14h0"/></svg>
+          {{- else if eq .Params.key "owm" -}}
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="4.5" width="17" height="15" rx="2.5"/><path d="M3.5 9h17M8 16v-2.5M12 16v-4.5M16 16v-3.5"/></svg>
+          {{- else if eq .Params.key "voltron" -}}
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M8 10.5h.01M16 10.5h.01M9.5 14.5h5"/><rect x="4.5" y="6" width="15" height="12" rx="3.5"/><path d="M2.5 11.5v3M21.5 11.5v3"/></svg>
+          {{- else -}}
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="6" r="2.2"/><path d="M8.2 18h4.3a2.5 2.5 0 0 0 2.5-2.5v-1a2.5 2.5 0 0 0-2.5-2.5h-1a2.5 2.5 0 0 1-2.5-2.5v-1A2.5 2.5 0 0 1 11.5 6h4.3"/><path d="m13.5 4 2.3 2-2.3 2"/></svg>
+          {{- end -}}
+        </span>
+        <span class="city-direction-label">{{ partial "bi.html" .Params.name }}</span>
+      </li>
       {{ end }}
     </ul>
-  </nav>
+  </section>
 </section>
 {{ end }}

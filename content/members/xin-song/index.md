@@ -1,18 +1,31 @@
 {
-  "roster_order": 26,
   "title": "Xin Song",
   "member_id": "xin-song",
-  "role": "校友",
+  "order": 125,
+  "roster_order": 26,
+  "draft": false,
   "group": "alumni",
   "cohort": 2014,
-  "degree": "",
-  "research": "",
-  "organization": "百度",
-  "position": "百度",
-  "order": 125,
+  "organization_url": "http://home.baidu.com/",
   "source": "../bigscity-hugo/content/students-alumni/_index.html",
-  "draft": false,
-  "organization_url": "http://home.baidu.com/"
+  "name": {
+    "zh": "Xin Song",
+    "en": "Xin Song"
+  },
+  "role": {
+    "zh": "校友",
+    "en": "Alumni"
+  },
+  "organization": {
+    "zh": "百度",
+    "en": "Baidu"
+  },
+  "position": {
+    "zh": "百度",
+    "en": "Baidu"
+  },
+  "bio": {
+    "zh": "[百度](http://home.baidu.com/)。",
+    "en": "[Baidu](http://home.baidu.com/)."
+  }
 }
-
-[百度](http://home.baidu.com/)。

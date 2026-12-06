@@ -1,10 +1,17 @@
 {
-  "title": "张博睿",
-  "name_en": "Borui Zhang",
+  "title": "Borui Zhang",
   "member_id": "borui-zhang",
   "roster_order": 60,
-  "role": "成员",
-  "research": "智能体"
+  "name": {
+    "zh": "张博睿",
+    "en": "Borui Zhang"
+  },
+  "role": {
+    "zh": "成员",
+    "en": "Member"
+  },
+  "research": {
+    "zh": "智能体",
+    "en": "AI agents"
+  }
 }
-
-

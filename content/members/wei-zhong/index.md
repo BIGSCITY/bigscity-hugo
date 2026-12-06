@@ -1,9 +1,13 @@
 {
-  "title": "钟唯",
-  "name_en": "Wei Zhong",
+  "title": "Wei Zhong",
   "member_id": "wei-zhong",
   "roster_order": 74,
-  "role": "待定"
+  "name": {
+    "zh": "钟唯",
+    "en": "Wei Zhong"
+  },
+  "role": {
+    "zh": "待定",
+    "en": "To be confirmed"
+  }
 }
-
-

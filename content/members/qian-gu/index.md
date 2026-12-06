@@ -1,18 +1,31 @@
 {
-  "roster_order": 28,
   "title": "Qian Gu",
   "member_id": "qian-gu",
-  "role": "校友",
+  "order": 127,
+  "roster_order": 28,
+  "draft": false,
   "group": "alumni",
   "cohort": 2014,
-  "degree": "",
-  "research": "",
-  "organization": "高德地图",
-  "position": "高德地图",
-  "order": 127,
+  "organization_url": "https://mobile.amap.com/#/",
   "source": "../bigscity-hugo/content/students-alumni/_index.html",
-  "draft": false,
-  "organization_url": "https://mobile.amap.com/#/"
+  "name": {
+    "zh": "Qian Gu",
+    "en": "Qian Gu"
+  },
+  "role": {
+    "zh": "校友",
+    "en": "Alumni"
+  },
+  "organization": {
+    "zh": "高德地图",
+    "en": "Amap"
+  },
+  "position": {
+    "zh": "高德地图",
+    "en": "Amap"
+  },
+  "bio": {
+    "zh": "[高德地图](https://mobile.amap.com/#/)。",
+    "en": "[Amap](https://mobile.amap.com/#/)."
+  }
 }
-
-[高德地图](https://mobile.amap.com/#/)。

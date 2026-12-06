@@ -1,7 +1,12 @@
 {
-  "title": "白瑞",
+  "title": "Rui Bai",
   "member_id": "rui-bai",
-  "name_en": "Rui Bai",
-  "role": "成员"
+  "name": {
+    "zh": "白瑞",
+    "en": "Rui Bai"
+  },
+  "role": {
+    "zh": "成员",
+    "en": "Member"
+  }
 }
-

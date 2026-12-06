@@ -1,9 +1,13 @@
 {
-  "title": "刘子楠",
-  "name_en": "Zinan Liu",
+  "title": "Zinan Liu",
   "member_id": "zinan-liu",
   "roster_order": 69,
-  "role": "成员"
+  "name": {
+    "zh": "刘子楠",
+    "en": "Zinan Liu"
+  },
+  "role": {
+    "zh": "成员",
+    "en": "Member"
+  }
 }
-
-

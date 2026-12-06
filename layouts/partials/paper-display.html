@@ -18,13 +18,10 @@
     {{- $memberID := .member_id | default (path.Base $url) -}}
     {{- $url = printf "/publications/?member=%s" ($memberID | urlquery) -}}
   {{- end -}}
-  {{- $roleLabel := "" -}}
-  {{- with .role -}}
-    {{- $roleLabel = i18n (print "publicationAuthorRole_" .) -}}
-  {{- end -}}
-  {{- if $roleLabel -}}{{- $name = .name | default $name -}}{{- end -}}
+  {{- if .role -}}{{- $name = .name | default $name -}}{{- end -}}
   {{- $name = .name_en | default $name -}}
-  {{- $authors = $authors | append (merge . (dict "label" $name "url" (partial "local-url.html" $url) "role_label" $roleLabel)) -}}
+  {{- $resolvedUrl := strings.TrimPrefix "/" $url | relURL -}}
+  {{- $authors = $authors | append (merge . (dict "label" $name "url" $resolvedUrl)) -}}
 {{- end -}}
 {{- $venueKey := .venue | default "" -}}
 {{- with .year -}}
@@ -44,9 +41,7 @@
 -}}
 {{- with index $chineseJournalAbbreviations $venueKey -}}
   {{- $venueName = . -}}
-  {{- if eq site.Language.Lang "en" -}}
-    {{- $venueFull = $paper.venue_full_en | default $venueFull -}}
-  {{- end -}}
+  {{- $venueFull = $paper.venue_full_en | default $venueFull -}}
 {{- end -}}
 {{- if and (eq $venueKey "ACL") (hasPrefix $venueFull "Findings") -}}
   {{- $venueName = "ACL Findings" -}}

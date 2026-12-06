@@ -1,50 +1,61 @@
 {{ define "main" }}
-{{ $papers := where hugo.Data.publications_database "member_ids" "intersect" (slice .Params.member_id) }}
-{{ $affiliation := .Params.organization | default .Params.position }}
+{{ $s := hugo.Data.site }}
+{{ $p := .Params }}
+{{ $papers := where hugo.Data.publications_database "member_ids" "intersect" (slice $p.member_id) }}
+{{ $affiliation := $p.organization | default $p.position }}
 <article class="member-profile section-index wrap">
-  <a class="breadcrumb" href="{{ partial "local-url.html" "/members/" }}">← {{ i18n "ui_008" }}</a>
+  <a class="breadcrumb" href="{{ "members/" | relURL }}">← {{ partial "bi.html" $s.ui.team }}</a>
   <header class="member-profile-heading">
-    {{ with .Params.photo }}
-      <img class="member-photo" src="{{ . | strings.TrimPrefix "/" | relURL }}" alt="" width="145" height="206">
+    {{ with $p.photo }}
+      <div class="member-photo blur-up-wrap" style="{{ partial "lqip.html" . }}">
+        <img class="blur-up-img" data-blur-up src="{{ strings.TrimPrefix "/" . | relURL }}" alt="" width="145" height="206">
+      </div>
     {{ else }}
-      <div class="member-monogram" aria-hidden="true">{{ substr .Title 0 1 }}</div>
+      <div class="member-monogram" aria-hidden="true">{{ partial "bi.html" (dict "zh" (substr $p.name.zh 0 1) "en" (substr $p.name.en 0 1)) }}</div>
     {{ end }}
     <div class="member-profile-copy">
-      <h1>{{ .Title }}</h1>
-      {{ if or $affiliation .Params.degree }}
+      <h1>{{ partial "bi.html" $p.name }}</h1>
+      {{ if or $affiliation $p.degree }}
         <div class="member-profile-credentials">
-          {{ with $affiliation }}<p>{{ . }}</p>{{ end }}
-          {{ with .Params.degree }}<p class="member-profile-degree">{{ . }}</p>{{ end }}
+          {{ with $affiliation }}<p>{{ partial "bi.html" . }}</p>{{ end }}
+          {{ with $p.degree }}<p class="member-profile-degree">{{ partial "bi.html" . }}</p>{{ end }}
         </div>
       {{ end }}
     </div>
     <div class="member-profile-detail">
-      {{ with .Params.research }}
-        <p class="member-profile-research"><strong>{{ i18n "publicationTopic" }}</strong> {{ . }}</p>
+      {{ with $p.research }}
+        <p class="member-profile-research"><strong>{{ partial "bi.html" $s.ui.research_area }}</strong> {{ partial "bi.html" . }}</p>
       {{ end }}
-      {{ with .Content }}<div class="member-bio prose">{{ . }}</div>{{ end }}
-      <div class="member-links">
-        {{ with .Params.homepage }}
-          <a class="member-resource member-homepage" href="{{ . }}" target="_blank" rel="noopener">{{ $.Params.homepage_label | default (i18n "ui_044") }}</a>
-        {{ else }}
-          <button class="member-resource member-homepage" type="button" disabled>{{ i18n "ui_044" }}</button>
+      {{ with $p.bio }}
+        {{ if or .zh .en }}
+          <div class="member-bio prose">
+            {{ with .zh }}<div data-lang-node="zh">{{ . | markdownify }}</div>{{ end }}
+            {{ with .en }}<div data-lang-node="en">{{ . | markdownify }}</div>{{ end }}
+          </div>
         {{ end }}
-        {{ with .Params.github }}<a href="{{ . }}" target="_blank" rel="noopener">{{ i18n "githubProfile" }}</a>{{ end }}
-        {{ with .Params.dblp }}<a class="member-resource member-dblp" href="{{ . }}" target="_blank" rel="noopener">{{ i18n "dblpProfile" }}</a>{{ end }}
-        {{ with .Params.scholar }}<a class="member-resource member-scholar" href="{{ . }}" target="_blank" rel="noopener">{{ i18n "ui_220" }}</a>{{ end }}
-        {{ with .Params.email }}<a href="mailto:{{ . }}">{{ i18n "ui_041" }}</a>{{ end }}
-        {{ with .Params.email_display }}<span class="member-resource member-email">{{ . }}</span>{{ end }}
+      {{ end }}
+      <div class="member-links">
+        {{ with $p.homepage }}
+          <a class="member-resource member-homepage" href="{{ . }}" target="_blank" rel="noopener">{{ partial "bi.html" ($p.homepage_label | default $s.ui.personal_website) }}</a>
+        {{ else }}
+          <button class="member-resource member-homepage" type="button" disabled>{{ partial "bi.html" $s.ui.personal_website }}</button>
+        {{ end }}
+        {{ with $p.github }}<a href="{{ . }}" target="_blank" rel="noopener">{{ partial "bi.html" $s.ui.github }}</a>{{ end }}
+        {{ with $p.dblp }}<a class="member-resource member-dblp" href="{{ . }}" target="_blank" rel="noopener">{{ partial "bi.html" $s.ui.dblp }}</a>{{ end }}
+        {{ with $p.scholar }}<a class="member-resource member-scholar" href="{{ . }}" target="_blank" rel="noopener">{{ partial "bi.html" $s.ui.scholar }}</a>{{ end }}
+        {{ with $p.email }}<a href="mailto:{{ . }}">{{ partial "bi.html" $s.ui.email }}</a>{{ end }}
+        {{ with $p.email_display }}<span class="member-resource member-email">{{ . }}</span>{{ end }}
       </div>
     </div>
   </header>
   {{ if $papers }}
     <section class="member-publications">
       <div class="section-heading">
-        <h2>{{ i18n "ui_007" }}</h2>
-        <a href="{{ partial "local-url.html" (print "/publications/?member=" .Params.member_id) }}">{{ i18n "ui_045" }}</a>
+        <h2>{{ partial "bi.html" $s.ui.publications }}</h2>
+        <a href="{{ "publications/" | relURL }}?member={{ $p.member_id }}">{{ partial "bi.html" $s.ui.view_in_library }}</a>
       </div>
       <div class="publication-app publication-results">
-        {{ $currentMember := .Params.member_id }}
+        {{ $currentMember := $p.member_id }}
         {{ range sort $papers "year" "desc" }}
           {{ partial "publication-row.html" (merge (partial "paper-display.html" .) (dict "current_member_id" $currentMember)) }}
         {{ end }}

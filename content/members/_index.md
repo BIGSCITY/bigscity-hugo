@@ -1,5 +1,3 @@
 {
-  "title": "团队"
+  "title": "Team"
 }
-
-

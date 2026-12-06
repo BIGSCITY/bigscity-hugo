@@ -1,24 +1,30 @@
-{{- $name := .name -}}
+{{- $s := hugo.Data.site -}}
+{{- $p := .Params -}}
 <article class="member-card" aria-labelledby="director-title">
-  <h2 class="team-director-label" id="director-title">{{ i18n "teamFaculty" }}</h2>
-  <a href="{{ .url }}" class="member-photo-link">
-    {{ if .photo }}
-      <img class="member-photo" src="{{ .photo | strings.TrimPrefix "/" | relURL }}" alt="{{ $name }}" width="145" height="206">
+  <h2 class="team-director-label" id="director-title">{{ partial "bi.html" $s.ui.director }}</h2>
+  <a href="{{ .RelPermalink }}" class="member-photo-link{{ if $p.photo }} blur-up-wrap{{ end }}"{{ if $p.photo }} style="{{ partial "lqip.html" $p.photo }}"{{ end }}>
+    {{ if $p.photo }}
+      <img class="member-photo" data-blur-up src="{{ $p.photo | strings.TrimPrefix "/" | relURL }}" alt="{{ $p.name.en }}" width="145" height="206">
     {{ else }}
-      <span class="member-avatar" aria-label="{{ $name }}">{{ substr $name 0 1 }}</span>
+      <span class="member-avatar" aria-label="{{ $p.name.en }}">{{ partial "bi.html" (dict "zh" (substr $p.name.zh 0 1) "en" (substr $p.name.en 0 1)) }}</span>
     {{ end }}
   </a>
   <div class="member-card-copy">
-    <h3><a href="{{ .url }}">{{ $name }}</a></h3>
-    <p class="member-position">{{ .position }}</p>
-    {{ with .bio }}<div class="member-card-bio">{{ . | markdownify }}</div>{{ end }}
+    <h3><a href="{{ .RelPermalink }}">{{ partial "bi.html" $p.name }}</a></h3>
+    <p class="member-position">{{ partial "bi.html" $p.position }}</p>
+    {{ with $p.card_bio }}
+      <div class="member-card-bio">
+        <div data-lang-node="zh">{{ .zh | markdownify }}</div>
+        <div data-lang-node="en">{{ .en | markdownify }}</div>
+      </div>
+    {{ end }}
     <div class="member-links">
-      <a class="member-details-link" href="{{ .url }}">{{ i18n "ui_039" }}</a>
-      {{ with .dblp }}
-        <a class="member-resource member-dblp" href="{{ . }}" target="_blank" rel="noopener">{{ i18n "dblpProfile" }}</a>
+      <a class="member-details-link" href="{{ .RelPermalink }}">{{ partial "bi.html" $s.ui.details }}</a>
+      {{ with $p.dblp }}
+        <a class="member-resource member-dblp" href="{{ . }}" target="_blank" rel="noopener">{{ partial "bi.html" $s.ui.dblp }}</a>
       {{ end }}
-      {{ with .scholar }}
-        <a class="member-resource member-scholar" href="{{ . }}" target="_blank" rel="noopener">{{ i18n "ui_220" }}</a>
+      {{ with $p.scholar }}
+        <a class="member-resource member-scholar" href="{{ . }}" target="_blank" rel="noopener">{{ partial "bi.html" $s.ui.scholar }}</a>
       {{ end }}
     </div>
   </div>
