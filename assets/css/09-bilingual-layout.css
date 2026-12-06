@@ -304,12 +304,13 @@ html[data-lang="zh"] .team-bilingual > [data-lang-node="en"] {
 }
 
 .gallery .team-index .team-section-label {
-  display: flex;
+  --team-label-inset: 14px;
+  position: relative;
+  display: grid;
   align-items: center;
-  gap: 8px;
-  inline-size: fit-content;
+  inline-size: clamp(124px, 18vw, 176px);
   margin: 0;
-  padding: 6px 14px;
+  padding: 6px var(--team-label-inset);
   border: 1px solid color-mix(in srgb, var(--accent) 24%, transparent);
   border-radius: 999px;
   background: color-mix(in srgb, var(--accent) 10%, transparent);
@@ -320,15 +321,28 @@ html[data-lang="zh"] .team-bilingual > [data-lang-node="en"] {
 }
 
 .gallery .team-index .team-section-label > svg {
-  flex: none;
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: var(--team-label-inset);
   inline-size: .95em;
   block-size: .95em;
+  margin-block: auto;
+}
+
+.gallery .team-index .team-section-label > .team-bilingual {
+  text-align: center;
+  white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+  .gallery .team-index .team-section-label {
+    --team-label-inset: 7px;
+  }
 }
 
 @media (max-width: 370px) {
-  .gallery .team-index .team-section-label {
-    gap: 6px;
-    padding-inline: 8px;
+  .gallery .team-index .director-feature {
+    --director-photo-width: 108px;
   }
 }
 
@@ -355,7 +369,7 @@ html[data-lang="zh"] .team-bilingual > [data-lang-node="en"] {
 
 @media (min-width: 701px) {
   .gallery .team-index .member-card h3 {
-    padding-inline-end: 145px;
+    padding-inline-end: clamp(136px, 18vw, 176px);
   }
 }
 
