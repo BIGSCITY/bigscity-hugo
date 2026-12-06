@@ -200,7 +200,7 @@ html[data-theme="dark"] .gallery .site-header .brand-icon-light {
 
 .gallery .section-index.team-index {
   --team-label-font-size: clamp(1rem, 1.8vw, 1.375rem);
-  --team-label-width: calc(7.2 * var(--team-label-font-size));
+  --team-label-width: calc(6.8 * var(--team-label-font-size));
   padding-block-start: clamp(22px, 2.8vw, 34px);
 }
 
@@ -306,13 +306,13 @@ html[data-lang="zh"] .team-bilingual > [data-lang-node="en"] {
 }
 
 .gallery .team-index .team-section-label {
-  --team-label-inset: clamp(5px, .55vw, 7px);
-  position: relative;
   display: grid;
+  grid-template-columns: 1.2em minmax(0, 1fr);
   align-items: center;
+  column-gap: .22em;
   inline-size: var(--team-label-width);
   margin: 0;
-  padding: 6px var(--team-label-inset);
+  padding: 6px .38em;
   border: 1px solid color-mix(in srgb, var(--accent) 24%, transparent);
   border-radius: 999px;
   background: color-mix(in srgb, var(--accent) 10%, transparent);
@@ -323,12 +323,9 @@ html[data-lang="zh"] .team-bilingual > [data-lang-node="en"] {
 }
 
 .gallery .team-index .team-section-label > svg {
-  position: absolute;
-  inset-block: 0;
-  inset-inline-start: var(--team-label-inset);
+  justify-self: center;
   inline-size: .95em;
   block-size: .95em;
-  margin-block: auto;
 }
 
 .gallery .team-index .team-section-label > .team-bilingual {
