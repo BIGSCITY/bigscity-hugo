@@ -102,6 +102,31 @@
   width: min(100%, max(6rem, calc(150svh - 295px)));
 }
 
+.gallery .single-project {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(20px, 5vw, 72px);
+  padding-block: clamp(24px, 4vw, 42px) clamp(36px, 6vw, 84px);
+}
+
+.gallery .single-project-cover {
+  aspect-ratio: 3 / 2;
+  border-radius: var(--radius);
+}
+
+.gallery .single-project-copy > p {
+  margin-block: 12px 16px;
+  color: var(--muted);
+  line-height: 1.65;
+}
+
+@media (max-width: 700px) {
+  .gallery .single-project {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
 @media (width > 900px) and (height > 560px) and (aspect-ratio < 12/5) {
   html:has(.project-index-page) {
     --project-sticky-top: 120px;

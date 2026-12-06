@@ -1,0 +1,6 @@
+{{- $ui := hugo.Data.site.ui -}}
+{{- with .Params.project_url -}}
+  <a class="text-link" href="{{ . }}">{{ partial "bi.html" $ui.view_project }}</a>
+{{- else -}}
+  <a class="text-link" href="{{ site.Home.RelPermalink }}">{{ partial "bi.html" $ui.lab_homepage }}</a>
+{{- end -}}

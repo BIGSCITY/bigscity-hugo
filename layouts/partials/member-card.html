@@ -7,7 +7,7 @@
       <circle cx="7" cy="10" r="3.25"/>
       <path d="M1.5 20a5.5 5.5 0 0 1 11 0v1h-11z"/>
     </svg>
-    {{ partial "bi.html" $s.ui.director }}
+    <span class="team-bilingual">{{ partial "bi.html" $s.ui.director }}</span>
   </h2>
   <a href="{{ .RelPermalink }}" class="member-photo-link{{ if $p.photo }} blur-up-wrap{{ end }}"{{ if $p.photo }} style="{{ partial "lqip.html" $p.photo }}"{{ end }}>
     {{ if $p.photo }}
@@ -17,21 +17,21 @@
     {{ end }}
   </a>
   <div class="member-card-copy">
-    <h3><a href="{{ .RelPermalink }}">{{ partial "bi.html" $p.name }}</a></h3>
-    <p class="member-position">{{ partial "bi.html" $p.position }}</p>
+    <h3><a href="{{ .RelPermalink }}"><span class="team-bilingual">{{ partial "bi.html" $p.name }}</span></a></h3>
+    <p class="member-position team-bilingual">{{ partial "bi.html" $p.position }}</p>
     {{ with $p.card_bio }}
-      <div class="member-card-bio">
+      <div class="member-card-bio team-bilingual">
         <div data-lang-node="zh">{{ .zh | markdownify }}</div>
         <div data-lang-node="en">{{ .en | markdownify }}</div>
       </div>
     {{ end }}
     <div class="member-links">
-      <a class="member-details-link" href="{{ .RelPermalink }}">{{ partial "bi.html" $s.ui.details }}</a>
+      <a class="member-details-link" href="{{ .RelPermalink }}"><span class="team-bilingual">{{ partial "bi.html" $s.ui.details }}</span></a>
       {{ with $p.dblp }}
-        <a class="member-resource member-dblp" href="{{ . }}" target="_blank" rel="noopener">{{ partial "bi.html" $s.ui.dblp }}</a>
+        <a class="member-resource member-dblp" href="{{ . }}" target="_blank" rel="noopener"><span class="team-bilingual">{{ partial "bi.html" $s.ui.dblp }}</span></a>
       {{ end }}
       {{ with $p.scholar }}
-        <a class="member-resource member-scholar" href="{{ . }}" target="_blank" rel="noopener">{{ partial "bi.html" $s.ui.scholar }}</a>
+        <a class="member-resource member-scholar" href="{{ . }}" target="_blank" rel="noopener"><span class="team-bilingual">{{ partial "bi.html" $s.ui.scholar }}</span></a>
       {{ end }}
     </div>
   </div>

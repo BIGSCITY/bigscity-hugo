@@ -212,6 +212,10 @@
       "zh": "查看项目",
       "en": "View project"
     },
+    "lab_homepage": {
+      "zh": "实验室首页",
+      "en": "Lab homepage"
+    },
     "project_papers": {
       "zh": "项目论文",
       "en": "Project publications"

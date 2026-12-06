@@ -6,7 +6,7 @@
   {{ $members = $members | append (dict "sortKey" (printf "%s-%s" $surname .Params.member_id) "page" .) }}
 {{ end }}
 <section class="section-index team-index wrap" aria-labelledby="team-title">
-<header class="section-index-heading"><h1 id="team-title">{{ partial "bi.html" $s.ui.team }}</h1></header>
+<header class="section-index-heading"><h1 class="team-bilingual" id="team-title">{{ partial "bi.html" $s.ui.team }}</h1></header>
 {{ with site.GetPage "/members/jingyuan-wang/" }}
 <div class="director-feature">{{ partial "member-card.html" . }}</div>
 {{ end }}
@@ -17,7 +17,7 @@
       <path d="M2.5 19a6.5 6.5 0 0 1 13 0v1h-13z"/>
       <path d="M15.5 5a3 3 0 1 1 0 6m1.5 2.5a5.5 5.5 0 0 1 4.5 5.5v1H18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
     </svg>
-    {{ partial "bi.html" $s.ui.members }}
+    <span class="team-bilingual">{{ partial "bi.html" $s.ui.members }}</span>
   </h2>
   <div class="member-directory-grid">
     {{ range sort $members "sortKey" }}{{ with .page }}
@@ -25,7 +25,7 @@
         <span class="student-portrait{{ with .Params.photo }} blur-up-wrap{{ end }}" aria-hidden="true"{{ with .Params.photo }} style="{{ partial "lqip.html" . }}"{{ end }}>
           {{ with .Params.photo }}<img class="student-photo" data-blur-up src="{{ strings.TrimPrefix "/" . | relURL }}" alt="" loading="lazy">{{ else }}<span class="member-avatar">{{ partial "bi.html" (dict "zh" (substr .Params.name.zh 0 1) "en" (substr .Params.name.en 0 1)) }}</span>{{ end }}
         </span>
-        <span class="student-profile-name">{{ partial "bi.html" .Params.name }}</span>
+        <span class="student-profile-name team-bilingual">{{ partial "bi.html" .Params.name }}</span>
       </a>
     {{ end }}{{ end }}
   </div>

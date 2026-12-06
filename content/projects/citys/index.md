@@ -3,6 +3,7 @@
   "key": "citys",
   "order": 1,
   "featured": true,
+  "listed": true,
   "draft": false,
   "category_en": "URBAN COMPUTING",
   "topic": "cities",
