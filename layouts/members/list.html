@@ -11,7 +11,14 @@
 <div class="director-feature">{{ partial "member-card.html" . }}</div>
 {{ end }}
 <section class="member-directory" id="members" aria-labelledby="members-title">
-  <h2 class="team-group-title" id="members-title">{{ partial "bi.html" $s.ui.members }}</h2>
+  <h2 class="team-section-label" id="members-title">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <circle cx="9" cy="8" r="3.4"/>
+      <path d="M2.5 19a6.5 6.5 0 0 1 13 0v1h-13z"/>
+      <path d="M15.5 5a3 3 0 1 1 0 6m1.5 2.5a5.5 5.5 0 0 1 4.5 5.5v1H18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+    </svg>
+    {{ partial "bi.html" $s.ui.members }}
+  </h2>
   <div class="member-directory-grid">
     {{ range sort $members "sortKey" }}{{ with .page }}
       <a class="student-profile-link" href="{{ .RelPermalink }}">

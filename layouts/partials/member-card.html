@@ -1,7 +1,14 @@
 {{- $s := hugo.Data.site -}}
 {{- $p := .Params -}}
 <article class="member-card" aria-labelledby="director-title">
-  <h2 class="team-director-label" id="director-title">{{ partial "bi.html" $s.ui.director }}</h2>
+  <h2 class="team-section-label team-director-label" id="director-title">
+    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M10 5V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v11a1 1 0 0 1-1 1h-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+      <circle cx="7" cy="10" r="3.25"/>
+      <path d="M1.5 20a5.5 5.5 0 0 1 11 0v1h-11z"/>
+    </svg>
+    {{ partial "bi.html" $s.ui.director }}
+  </h2>
   <a href="{{ .RelPermalink }}" class="member-photo-link{{ if $p.photo }} blur-up-wrap{{ end }}"{{ if $p.photo }} style="{{ partial "lqip.html" $p.photo }}"{{ end }}>
     {{ if $p.photo }}
       <img class="member-photo" data-blur-up src="{{ $p.photo | strings.TrimPrefix "/" | relURL }}" alt="{{ $p.name.en }}" width="145" height="206">
