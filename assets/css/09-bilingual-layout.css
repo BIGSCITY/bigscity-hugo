@@ -199,6 +199,8 @@ html[data-theme="dark"] .gallery .site-header .brand-icon-light {
 }
 
 .gallery .section-index.team-index {
+  --team-label-font-size: clamp(1rem, 1.8vw, 1.375rem);
+  --team-label-width: calc(7.2 * var(--team-label-font-size));
   padding-block-start: clamp(22px, 2.8vw, 34px);
 }
 
@@ -304,18 +306,18 @@ html[data-lang="zh"] .team-bilingual > [data-lang-node="en"] {
 }
 
 .gallery .team-index .team-section-label {
-  --team-label-inset: 14px;
+  --team-label-inset: clamp(5px, .55vw, 7px);
   position: relative;
   display: grid;
   align-items: center;
-  inline-size: clamp(124px, 18vw, 176px);
+  inline-size: var(--team-label-width);
   margin: 0;
   padding: 6px var(--team-label-inset);
   border: 1px solid color-mix(in srgb, var(--accent) 24%, transparent);
   border-radius: 999px;
   background: color-mix(in srgb, var(--accent) 10%, transparent);
   color: var(--accent);
-  font-size: clamp(1rem, 1.8vw, 1.375rem);
+  font-size: var(--team-label-font-size);
   font-weight: 700;
   line-height: 1.25;
 }
@@ -332,12 +334,6 @@ html[data-lang="zh"] .team-bilingual > [data-lang-node="en"] {
 .gallery .team-index .team-section-label > .team-bilingual {
   text-align: center;
   white-space: nowrap;
-}
-
-@media (max-width: 900px) {
-  .gallery .team-index .team-section-label {
-    --team-label-inset: 7px;
-  }
 }
 
 @media (max-width: 370px) {
@@ -369,7 +365,7 @@ html[data-lang="zh"] .team-bilingual > [data-lang-node="en"] {
 
 @media (min-width: 701px) {
   .gallery .team-index .member-card h3 {
-    padding-inline-end: clamp(136px, 18vw, 176px);
+    padding-inline-end: var(--team-label-width);
   }
 }
 
