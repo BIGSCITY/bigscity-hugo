@@ -1,51 +1,23 @@
-{{ $s := hugo.Data.site }}
 {{ $projects := sort (where (where site.RegularPages "Section" "projects") "Params.listed" true) "Params.order" }}
-{{ if eq (len $projects) 1 }}
-{{ with index $projects 0 }}
-{{ $cover := printf "art/%s-cover.webp" .Params.key }}
-{{ $image := resources.Get $cover }}
-<article class="single-project" aria-labelledby="single-project-title">
-  <div class="single-project-cover">
-    <div class="single-project-image blur-up-wrap" style="{{ partial "lqip.html" $cover }}; --project-cover-ratio: {{ $image.Width }} / {{ $image.Height }};">
-      <img class="blur-up-img" data-blur-up src="{{ $cover | relURL }}" alt="{{ .Params.cover_alt.en }}" width="{{ $image.Width }}" height="{{ $image.Height }}">
+{{ with $projects }}
+<div class="project-list">
+  {{ range . }}
+  {{ $titleID := printf "project-%s-title" .File.ContentBaseName }}
+  {{ $cover := printf "art/%s-cover.webp" .Params.key }}
+  {{ $coverAlt := .Params.cover_alt.en }}
+  <article class="project-entry" aria-labelledby="{{ $titleID }}">
+    {{ with resources.Get $cover }}
+    <div class="project-entry-cover">
+      <img src="{{ $cover | relURL }}" alt="{{ $coverAlt }}" width="{{ .Width }}" height="{{ .Height }}" decoding="async">
     </div>
-  </div>
-  <div class="single-project-copy">
-    <h2 class="project-chapter-title" id="single-project-title">{{ partial "bi.html" .Params.name }}</h2>
-    {{ with .Params.tagline }}<p>{{ . | markdownify }}</p>{{ end }}
-    <p>{{ partial "bi.html" .Params.lead }}</p>
-    {{ partial "project-destination.html" . }}
-  </div>
-</article>
-{{ end }}
-{{ else if $projects }}
-<section class="wrap chapter-experience" id="research-exhibits" aria-labelledby="projects-title">
-  <div class="chapter-visual">
-    <div class="chapter-cover chapter-cover-stage blur-up-wrap" data-chapter-cover style="{{ with index $projects 0 }}{{ partial "lqip.html" (printf "art/%s-cover.webp" .Params.key) }}{{ end }}">
-      {{ range $i, $project := $projects }}
-      <img class="chapter-cover-slide{{ if eq $i 0 }} active{{ end }}" data-chapter-slide="chapter-{{ .Params.order }}" src="{{ printf "art/%s-cover.webp" .Params.key | relURL }}" alt="{{ .Params.cover_alt.en }}" width="1536" height="1024"{{ if gt $i 0 }} aria-hidden="true"{{ end }}>
-      {{ end }}
-    </div>
-    <div class="chapter-head">
-      <span data-chapter-title>{{ with index $projects 0 }}{{ .Params.name.en }}{{ end }}</span>
-      <nav class="chapter-nav" aria-label="{{ $s.ui.projects.en }}">
-        {{ range $i, $project := $projects }}<a href="#chapter-{{ .Params.order }}" aria-label="{{ .Params.name.en }}"{{ if eq $i 0 }} class="active" aria-current="step"{{ end }}></a>{{ end }}
-      </nav>
-    </div>
-  </div>
-  <div class="chapter-steps">
-    {{ range $projects }}
-    <article id="chapter-{{ .Params.order }}" data-title="{{ .Params.name.en }}" data-title-zh="{{ .Params.name.zh }}" data-title-en="{{ .Params.name.en }}">
-      <div class="chapter-inline-cover blur-up-wrap" style="{{ partial "lqip.html" (printf "art/%s-cover.webp" .Params.key) }}">
-        <img class="blur-up-img" data-blur-up src="{{ printf "art/%s-cover.webp" .Params.key | relURL }}" alt="{{ .Params.cover_alt.en }}" width="1536" height="1024" loading="lazy">
-      </div>
-      <p class="chapter-label">{{ printf "%02d" (int .Params.order) }} / {{ .Params.category_en }}</p>
-      <h3 class="project-chapter-title">{{ partial "bi.html" .Params.name }}</h3>
-      {{ with .Params.tagline }}<p>{{ . | markdownify }}</p>{{ end }}
-      <p>{{ partial "bi.html" .Params.lead }}</p>
-      {{ partial "project-destination.html" . }}
-    </article>
     {{ end }}
-  </div>
-</section>
+    <div class="project-entry-copy">
+      <h2 class="project-chapter-title" id="{{ $titleID }}">{{ partial "bi.html" .Params.name }}</h2>
+      {{ with .Params.tagline }}<p class="project-intro">{{ . | markdownify }}</p>{{ end }}
+      {{ with .Params.lead }}<p class="project-intro">{{ partial "bi.html" . }}</p>{{ end }}
+      {{ partial "project-destination.html" . }}
+    </div>
+  </article>
+  {{ end }}
+</div>
 {{ end }}

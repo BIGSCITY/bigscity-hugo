@@ -226,7 +226,7 @@ html[data-lang="zh"] .team-bilingual > [data-lang-node="en"] {
   padding-block-end: 0;
 }
 
-.gallery :is(.chapter-steps, .single-project) .project-chapter-title {
+.gallery :is(.chapter-steps, .project-entry) .project-chapter-title {
   font-size: clamp(30px, 3.05vw, 44px);
   font-weight: 600;
   line-height: 1.15;
@@ -234,7 +234,7 @@ html[data-lang="zh"] .team-bilingual > [data-lang-node="en"] {
   text-wrap: balance;
 }
 
-.gallery .project-exhibit :is(.chapter-steps, .single-project) .text-link {
+.gallery .project-exhibit :is(.chapter-steps, .project-entry) .text-link {
   display: inline-flex;
   align-items: center;
   min-block-size: 44px;
@@ -475,7 +475,7 @@ html[data-lang="zh"] .team-bilingual > [data-lang-node="en"] {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
-  .gallery :is(.chapter-steps, .single-project) .project-chapter-title {
+  .gallery :is(.chapter-steps, .project-entry) .project-chapter-title {
     font-size: clamp(1.625rem, 6.8vw, 1.875rem);
   }
 

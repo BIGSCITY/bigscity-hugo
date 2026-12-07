@@ -337,7 +337,8 @@ html[data-theme="light"] .gallery .publication-app {
   overflow-wrap: anywhere;
 }
 
-.gallery .publication-app .publication-row h3 {
+.gallery .publication-app .publication-row h3,
+.gallery .project-entry .project-intro {
   max-width: none;
   margin: 0;
   color: var(--ink);
