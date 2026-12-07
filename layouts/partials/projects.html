@@ -5,8 +5,10 @@
 {{ $cover := printf "art/%s-cover.webp" .Params.key }}
 {{ $image := resources.Get $cover }}
 <article class="single-project" aria-labelledby="single-project-title">
-  <div class="single-project-cover blur-up-wrap" style="{{ partial "lqip.html" $cover }}; aspect-ratio: {{ $image.Width }} / {{ $image.Height }};">
-    <img class="blur-up-img" data-blur-up src="{{ $cover | relURL }}" alt="{{ .Params.cover_alt.en }}" width="{{ $image.Width }}" height="{{ $image.Height }}">
+  <div class="single-project-cover">
+    <div class="single-project-image blur-up-wrap" style="{{ partial "lqip.html" $cover }}; --project-cover-ratio: {{ $image.Width }} / {{ $image.Height }};">
+      <img class="blur-up-img" data-blur-up src="{{ $cover | relURL }}" alt="{{ .Params.cover_alt.en }}" width="{{ $image.Width }}" height="{{ $image.Height }}">
+    </div>
   </div>
   <div class="single-project-copy">
     <h2 class="project-chapter-title" id="single-project-title">{{ partial "bi.html" .Params.name }}</h2>

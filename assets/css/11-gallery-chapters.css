@@ -111,7 +111,14 @@
 }
 
 .gallery .single-project-cover {
+  display: grid;
+  place-items: center;
   aspect-ratio: 3 / 2;
+}
+
+.gallery .single-project-image {
+  inline-size: min(100%, calc(100% * var(--project-cover-ratio) / 1.5));
+  aspect-ratio: var(--project-cover-ratio);
   border-radius: var(--radius);
 }
 
