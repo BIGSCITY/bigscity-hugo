@@ -39,7 +39,7 @@
           <div class="join-contact-details">
             <figure class="join-group">
               <figcaption>{{ partial "bi.html" $join.group_label }}</figcaption>
-              <img class="join-group-qr" src="{{ "art/discussion-group-preview.svg" | relURL }}" width="104" height="104" alt="{{ $join.group_qr_alt.en }}">
+              <img class="join-group-qr" src="{{ "art/discussion-group-qr.png" | relURL }}" width="104" height="104" alt="{{ $join.group_qr_alt.en }}">
             </figure>
             {{ with $join.email }}
               <a class="join-channel join-channel-email" href="mailto:{{ . }}">{{ . }}</a>
