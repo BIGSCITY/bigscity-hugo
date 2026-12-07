@@ -3,12 +3,14 @@
 {{ if eq (len $projects) 1 }}
 {{ with index $projects 0 }}
 {{ $cover := printf "art/%s-cover.webp" .Params.key }}
+{{ $image := resources.Get $cover }}
 <article class="single-project" aria-labelledby="single-project-title">
-  <div class="single-project-cover blur-up-wrap" style="{{ partial "lqip.html" $cover }}">
-    <img class="blur-up-img" data-blur-up src="{{ $cover | relURL }}" alt="{{ .Params.cover_alt.en }}" width="1536" height="1024">
+  <div class="single-project-cover blur-up-wrap" style="{{ partial "lqip.html" $cover }}; aspect-ratio: {{ $image.Width }} / {{ $image.Height }};">
+    <img class="blur-up-img" data-blur-up src="{{ $cover | relURL }}" alt="{{ .Params.cover_alt.en }}" width="{{ $image.Width }}" height="{{ $image.Height }}">
   </div>
   <div class="single-project-copy">
     <h2 class="project-chapter-title" id="single-project-title">{{ partial "bi.html" .Params.name }}</h2>
+    {{ with .Params.tagline }}<p>{{ . | markdownify }}</p>{{ end }}
     <p>{{ partial "bi.html" .Params.lead }}</p>
     {{ partial "project-destination.html" . }}
   </div>
@@ -37,6 +39,7 @@
       </div>
       <p class="chapter-label">{{ printf "%02d" (int .Params.order) }} / {{ .Params.category_en }}</p>
       <h3 class="project-chapter-title">{{ partial "bi.html" .Params.name }}</h3>
+      {{ with .Params.tagline }}<p>{{ . | markdownify }}</p>{{ end }}
       <p>{{ partial "bi.html" .Params.lead }}</p>
       {{ partial "project-destination.html" . }}
     </article>

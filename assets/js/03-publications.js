@@ -53,10 +53,10 @@
       const yearParam = params.get('year');
       const year = /^\d{4}$/.test(yearParam) ? yearBucket(Number(yearParam)) : yearParam;
       const rankParam = params.get('rank');
-      let rank = rankParam;
-      if (!rankOptions.includes(rankParam)) {
-        if (['venue:MS', 'venue:JF'].includes(rankParam)) rank = 'UTD24';
-        else if (rankParam?.startsWith('venue:') || ['CIKM', 'EMNLP', 'ICDM'].includes(rankParam)) rank = 'other';
+      let rank = rankParam === 'venue:IEEE Trans' ? 'venue:ACM/IEEE Trans' : rankParam;
+      if (!rankOptions.includes(rank)) {
+        if (['venue:MS', 'venue:JF'].includes(rank)) rank = 'UTD24';
+        else if (rank?.startsWith('venue:') || ['CIKM', 'EMNLP', 'ICDM'].includes(rank)) rank = 'other';
       }
       if (categoryOrder.has(category)) state.category = category;
       if (years.includes(year)) state.year = year;
@@ -143,7 +143,7 @@
         if (state.view === 'category') return primaryMatch(p, state.category);
         if (state.rank === 'all') return true;
         if (state.rank === 'CCF-A' || state.rank === 'UTD24') return p.rank_badges.includes(state.rank);
-        if (state.rank === 'venue:IEEE Trans') return /ieee transactions on/i.test(p.venue_full);
+        if (state.rank === 'venue:ACM/IEEE Trans') return /\b(?:ACM|IEEE) Transactions on\b/i.test(p.venue_full);
         return p.venue_filter === state.rank;
       }));
       if (state.view === 'category' && state.category === 'all') {
