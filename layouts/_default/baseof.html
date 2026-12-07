@@ -61,7 +61,7 @@
   const tKey = 'bigscity.theme', lKey = 'bigscity.lang';
   let theme = null, lang = null;
   try {
-    const st = localStorage.getItem(tKey) || localStorage.getItem('mairl.apple.theme.v1');
+    const st = localStorage.getItem(tKey);
     if (st === 'light' || st === 'dark') theme = st;
     const sl = localStorage.getItem(lKey);
     if (sl === 'zh' || sl === 'en') lang = sl;
