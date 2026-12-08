@@ -27,8 +27,9 @@
     {{- $pageTitleEn = .Title -}}
   {{- end -}}
 {{- end -}}
-{{- $fullTitleZh := cond .IsHome (printf "%s · %s" $s.brand.name $s.brand.full_name.zh) (printf "%s · %s · %s" $pageTitleZh $s.brand.name $s.brand.full_name.zh) -}}
-{{- $fullTitleEn := cond .IsHome (printf "%s · %s" $s.brand.name $s.brand.full_name.en) (printf "%s · %s · %s" $pageTitleEn $s.brand.name $s.brand.full_name.en) -}}
+{{- $siteTitle := "BIGSCITY Lab" -}}
+{{- $fullTitleZh := cond .IsHome $siteTitle (printf "%s · %s" $siteTitle $pageTitleZh) -}}
+{{- $fullTitleEn := cond .IsHome $siteTitle (printf "%s · %s" $siteTitle $pageTitleEn) -}}
 {{- $bodyClass := "gallery" -}}
 {{- if .IsHome -}}
   {{- $bodyClass = "gallery home-page" -}}
