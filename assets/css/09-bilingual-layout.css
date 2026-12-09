@@ -49,7 +49,6 @@ body.gallery {
 .gallery .site-header .brand {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
   min-block-size: 44px;
 }
 
@@ -66,10 +65,6 @@ html:not([data-theme="dark"]) .gallery .site-header .brand-icon-dark {
 
 html[data-theme="dark"] .gallery .site-header .brand-icon-light {
   display: none;
-}
-
-.gallery .site-header .brand-wordmark-text {
-  line-height: 1;
 }
 
 .gallery .site-header .main-nav {
@@ -139,10 +134,6 @@ html[data-theme="dark"] .gallery .site-header .brand-icon-light {
     min-height: 34px;
   }
 
-  .gallery .site-header .brand {
-    gap: 8px;
-  }
-
   .gallery .site-header .brand-icon {
     inline-size: 30px;
   }
@@ -152,11 +143,6 @@ html[data-theme="dark"] .gallery .site-header .brand-icon-light {
   .gallery .site-header {
     gap: 6px;
     padding-inline: 4%;
-  }
-
-  .gallery .site-header .brand {
-    font-size: 21px;
-    letter-spacing: -.04em;
   }
 
   .gallery .site-header .brand-icon {
@@ -843,6 +829,22 @@ html[data-theme="dark"] body.gallery:not(.home-page) .city-hero-brushes {
 }
 
 /* Contact page */
+.gallery .join-brand {
+  inline-size: min(100%, 52rem);
+  margin: clamp(40px, 6vw, 72px) auto 0;
+}
+
+.gallery .join-brand img {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+}
+
+html:not([data-theme="dark"]) .gallery .join-brand-dark,
+html[data-theme="dark"] .gallery .join-brand-light {
+  display: none;
+}
+
 .gallery .join-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
