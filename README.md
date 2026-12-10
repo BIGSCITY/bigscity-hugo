@@ -1,57 +1,28 @@
-# MAIRL · Managerial AI Research Lab（Apple 配色版）
+# BIGSCITY Lab 官网
 
-## 用 Hugo 本地预览
+智慧城市大数据智能实验室（Big Data & Intelligence Group on Smart Cities）的中英文网站，使用 Hugo 和 GitHub Pages 发布。网站提供实验室介绍、论文、项目、团队与联系方式。
 
-在 VS Code 打开本文件所在的 `lab-prototypes` 文件夹。在集成终端执行：
+- [正式站](https://bigscity.ai/)
+- [维护预览站](https://lizim1001.github.io/bigscity-hugo/)
+
+## 本地预览
+
+安装 Hugo Extended。在仓库根目录运行以下命令，然后打开 [本地站点](http://localhost:1313/)。GitHub Actions 使用 Hugo Extended 0.170.1。
 
 ```bash
 hugo server
 ```
 
-浏览器访问 <http://localhost:1313/>。Hugo 会监听模板、数据和内容改动。按 `Ctrl+C` 停止服务。
+## 日常更新
 
-本机已在项目内准备了 Hugo 0.170.1。如果 VS Code 提示找不到 `hugo`，可直接运行 `./.local/bin/hugo server`。在其他 Mac 上，可用 Homebrew 安装后运行 `hugo server`：
+| 工作 | 修改入口 |
+| --- | --- |
+| 新增论文 | [论文数据库](data/publications_database.json) |
+| 新增项目 | [项目内容](content/projects/)和 [项目封面](static/art/) |
+| 新增成员 | [成员内容](content/members/)和 [公开名单配置](hugo.toml) |
 
-```bash
-brew install hugo
-```
+## 维护文档
 
-需要生成静态部署文件时，在同一个目录执行 `hugo`。生产环境输出到 `public/`。
-
-## 网站内容
-
-- `content/_index.md` 保存首页简介。
-- `content/projects/` 和 `content/members/` 分别保存开源项目与成员资料。
-- `data/publications_database.json` 是论文库的数据源。论文列表、成员页的关联论文和全站搜索都读取这份数据。
-- `data/publication_labels.json` 保存论文分类的显示名称。
-- `layouts/` 是 Hugo 模板，`static/showcase.css` 提供基础组件样式，`static/apple-theme.css` 提供 Apple 明暗配色。
-- `designs/` 中的版本用于查阅设计历史。日常预览和构建从项目根目录启动。
-
-## 成员：照片、简介和链接
-
-编辑 `content/members/<member-id>/index.md`，照片放在 `static/photos/`：
-
-```yaml
----
-title: 真实姓名
-name_en: English Name
-member_id: your-id
-role: 博士生
-position: 真实单位
-photo: /photos/your-photo.jpg
-homepage: https://真实个人主页/
-github: https://github.com/真实账户
-scholar: https://scholar.google.com/citations?user=真实ID
-dblp: https://dblp.org/pid/真实ID.html
-email: 真实邮箱
-author_names: [论文中使用的姓名]
-order: 10
-draft: true
----
-
-这里填写个人介绍、研究兴趣和经历。
-```
-
-照片、简介和真实链接直接出现在成员卡片；成员个人页提供完整介绍和自动汇聚的论文。空链接不会出现按钮。
-
-王静远老师的照片和简介沿用旧站本人资料，已接入现有个人主页及经核对的 DBLP。准确的个人 GitHub / Scholar 链接和学生资料按提供的信息补入。
+- [项目结构](doc/项目结构.md)说明各目录在网站中的用途。
+- [使用说明](doc/使用说明.md)提供日常维护、预览、检查和发布步骤。
+- [AGENTS.md](doc/AGENTS.md)提供可直接交给 AI 助手的维护提示词。使用时请在任务开头明确要求先读该文件。
