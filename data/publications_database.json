@@ -4581,9 +4581,9 @@
         "label": "Yilong Zhou",
         "url": "/members/yilong-zhou/",
         "member_id": "yilong-zhou",
-        "member_name": "周奕龙",
+        "member_name": "周弈龙",
         "aliases": [
-          "周奕龙",
+          "周弈龙",
           "Yilong Zhou",
           "Yilong-Zhou",
           "Zhou Yilong",
@@ -4714,9 +4714,9 @@
         "label": "Yilong Zhou",
         "url": "/members/yilong-zhou/",
         "member_id": "yilong-zhou",
-        "member_name": "周奕龙",
+        "member_name": "周弈龙",
         "aliases": [
-          "周奕龙",
+          "周弈龙",
           "Yilong Zhou",
           "Yilong-Zhou",
           "Zhou Yilong",
@@ -10785,6 +10785,659 @@
     "venue_full_zh": "预印本 · 2025",
     "venue_en": "arXiv25",
     "venue_full_en": "arXiv preprint arXiv:2512.04747, 2025.",
+    "rank_en": ""
+  },
+  {
+    "member_ids": [
+      "zimeng-li",
+      "jingyuan-wang",
+      "xie-yu",
+      "yifan-yang"
+    ],
+    "author_entries": [
+      {
+        "name": "Zimeng Li",
+        "label": "Zimeng Li",
+        "url": "/members/zimeng-li/",
+        "member_id": "zimeng-li",
+        "member_name": "Zimeng Li",
+        "aliases": [
+          "Zimeng Li",
+          "Zimeng-Li",
+          "Li Zimeng",
+          "Li-Zimeng",
+          "李梓萌"
+        ]
+      },
+      {
+        "name": "Hongjun Li",
+        "label": "Hongjun Li",
+        "url": "/publications/?author=Hongjun%20Li",
+        "aliases": [
+          "Hongjun Li"
+        ]
+      },
+      {
+        "name": "Jingyuan Wang",
+        "label": "Jingyuan Wang",
+        "url": "/members/jingyuan-wang/",
+        "member_id": "jingyuan-wang",
+        "member_name": "王静远",
+        "aliases": [
+          "Jingyuan Wang",
+          "王静远",
+          "Jingyuan-Wang",
+          "Wang Jingyuan",
+          "Wang-Jingyuan",
+          "王静远老师",
+          "王静远教授",
+          "J. Wang"
+        ]
+      },
+      {
+        "name": "Xie Yu",
+        "label": "Xie Yu",
+        "url": "/members/xie-yu/",
+        "member_id": "xie-yu",
+        "member_name": "于勰",
+        "aliases": [
+          "Xie Yu",
+          "于勰",
+          "Xie-Yu",
+          "Yu Xie",
+          "Yu-Xie"
+        ]
+      },
+      {
+        "name": "Yifan Yang",
+        "label": "Yifan Yang",
+        "url": "/members/yifan-yang/",
+        "member_id": "yifan-yang",
+        "member_name": "杨宜凡",
+        "aliases": [
+          "Yifan Yang",
+          "杨宜凡",
+          "Yifan-Yang",
+          "Yang Yifan",
+          "Yang-Yifan"
+        ]
+      }
+    ],
+    "id": "paper-db-0c0c4c4070a1",
+    "title": "Uniform Consistency of ReLU Networks Trained by Lipschitz-Regularized Least Squares",
+    "authors": "Zimeng Li, Hongjun Li, Jingyuan Wang, Xie Yu, Yifan Yang",
+    "venue": "AAAI27",
+    "venue_full": "Accepted to the 41st AAAI Conference on Artificial Intelligence (AAAI-27), Montréal, Canada, 2027.",
+    "year": 2027,
+    "rank": "CCF-A",
+    "groups": [
+      {
+        "primary": "人工智能理论",
+        "secondary": []
+      }
+    ],
+    "tags_raw": "机器学习理论",
+    "links": {
+      "pdf": [],
+      "code": [],
+      "posts": []
+    },
+    "aliases": [],
+    "title_zh": "",
+    "title_en": "Uniform Consistency of ReLU Networks Trained by Lipschitz-Regularized Least Squares",
+    "venue_zh": "AAAI 人工智能会议",
+    "venue_full_zh": "已录用 · 第 41 届 AAAI 人工智能会议 · 2027",
+    "venue_en": "AAAI27",
+    "venue_full_en": "Accepted to the 41st AAAI Conference on Artificial Intelligence (AAAI-27), Montréal, Canada, 2027.",
+    "rank_en": "CCF-A"
+  },
+  {
+    "member_ids": [
+      "zehua-liu",
+      "yibang-tang",
+      "zhongyuan-wu",
+      "yilong-zhou",
+      "jinxuan-ye",
+      "jingyuan-wang"
+    ],
+    "author_entries": [
+      {
+        "name": "Zehua Liu",
+        "label": "Zehua Liu",
+        "url": "/members/zehua-liu/",
+        "member_id": "zehua-liu",
+        "member_name": "刘泽华",
+        "aliases": [
+          "Zehua Liu",
+          "刘泽华",
+          "Zehua-Liu",
+          "Liu Zehua",
+          "Liu-Zehua"
+        ]
+      },
+      {
+        "name": "Yibang Tang",
+        "label": "Yibang Tang",
+        "url": "/members/yibang-tang/",
+        "member_id": "yibang-tang",
+        "member_name": "唐怡浜",
+        "aliases": [
+          "Yibang Tang",
+          "唐怡浜",
+          "Tang Yibang"
+        ]
+      },
+      {
+        "name": "Zhongyuan Wu",
+        "label": "Zhongyuan Wu",
+        "url": "/members/zhongyuan-wu/",
+        "member_id": "zhongyuan-wu",
+        "member_name": "吴中源",
+        "aliases": [
+          "Zhongyuan Wu",
+          "吴中源",
+          "Wu Zhongyuan"
+        ]
+      },
+      {
+        "name": "Yilong Zhou",
+        "label": "Yilong Zhou",
+        "url": "/members/yilong-zhou/",
+        "member_id": "yilong-zhou",
+        "member_name": "周弈龙",
+        "aliases": [
+          "Yilong Zhou",
+          "周弈龙",
+          "Yilong-Zhou",
+          "Zhou Yilong",
+          "Zhou-Yilong"
+        ]
+      },
+      {
+        "name": "Jinxuan Ye",
+        "label": "Jinxuan Ye",
+        "url": "/members/jinxuan-ye/",
+        "member_id": "jinxuan-ye",
+        "member_name": "叶锦轩",
+        "aliases": [
+          "Jinxuan Ye",
+          "叶锦轩"
+        ]
+      },
+      {
+        "name": "Jingyuan Wang",
+        "label": "Jingyuan Wang",
+        "url": "/members/jingyuan-wang/",
+        "member_id": "jingyuan-wang",
+        "member_name": "王静远",
+        "aliases": [
+          "Jingyuan Wang",
+          "王静远",
+          "Jingyuan-Wang",
+          "Wang Jingyuan",
+          "Wang-Jingyuan",
+          "王静远老师",
+          "王静远教授",
+          "J. Wang"
+        ]
+      }
+    ],
+    "id": "paper-db-acaa42874852",
+    "title": "Risk-Oriented Action Equivalence for Risk-Sensitive Reinforcement Learning",
+    "authors": "Zehua Liu, Yibang Tang, Zhongyuan Wu, Yilong Zhou, Jinxuan Ye, Jingyuan Wang",
+    "venue": "AAAI27",
+    "venue_full": "Accepted to the 41st AAAI Conference on Artificial Intelligence (AAAI-27), Montréal, Canada, 2027.",
+    "year": 2027,
+    "rank": "CCF-A",
+    "groups": [
+      {
+        "primary": "AI for Operational Research",
+        "secondary": [
+          "Reinforcement Learning"
+        ]
+      }
+    ],
+    "tags_raw": "AI 原生运筹学；Reinforcement Learning",
+    "links": {
+      "pdf": [],
+      "code": [],
+      "posts": []
+    },
+    "aliases": [],
+    "title_zh": "",
+    "title_en": "Risk-Oriented Action Equivalence for Risk-Sensitive Reinforcement Learning",
+    "venue_zh": "AAAI 人工智能会议",
+    "venue_full_zh": "已录用 · 第 41 届 AAAI 人工智能会议 · 2027",
+    "venue_en": "AAAI27",
+    "venue_full_en": "Accepted to the 41st AAAI Conference on Artificial Intelligence (AAAI-27), Montréal, Canada, 2027.",
+    "rank_en": "CCF-A"
+  },
+  {
+    "member_ids": [
+      "jinxuan-ye",
+      "dayan-pan",
+      "jiahao-wen",
+      "jiawei-cheng",
+      "zehua-liu",
+      "jingyuan-wang"
+    ],
+    "author_entries": [
+      {
+        "name": "Jinxuan Ye",
+        "label": "Jinxuan Ye",
+        "url": "/members/jinxuan-ye/",
+        "member_id": "jinxuan-ye",
+        "member_name": "叶锦轩",
+        "aliases": [
+          "Jinxuan Ye",
+          "叶锦轩"
+        ]
+      },
+      {
+        "name": "Dayan Pan",
+        "label": "Dayan Pan",
+        "url": "/members/dayan-pan/",
+        "member_id": "dayan-pan",
+        "member_name": "潘达岩",
+        "aliases": [
+          "Dayan Pan",
+          "潘达岩",
+          "Dayan-Pan",
+          "Pan Dayan",
+          "Pan-Dayan"
+        ]
+      },
+      {
+        "name": "Jiahao Wen",
+        "label": "Jiahao Wen",
+        "url": "/members/jiahao-wen/",
+        "member_id": "jiahao-wen",
+        "member_name": "温佳昊",
+        "aliases": [
+          "Jiahao Wen",
+          "温佳昊"
+        ]
+      },
+      {
+        "name": "Jiawei Cheng",
+        "label": "Jiawei Cheng",
+        "url": "/members/jiawei-cheng/",
+        "member_id": "jiawei-cheng",
+        "member_name": "程佳伟",
+        "aliases": [
+          "Jiawei Cheng",
+          "程佳伟",
+          "Jiawei-Cheng",
+          "Cheng Jiawei",
+          "Cheng-Jiawei"
+        ]
+      },
+      {
+        "name": "Zehua Liu",
+        "label": "Zehua Liu",
+        "url": "/members/zehua-liu/",
+        "member_id": "zehua-liu",
+        "member_name": "刘泽华",
+        "aliases": [
+          "Zehua Liu",
+          "刘泽华",
+          "Zehua-Liu",
+          "Liu Zehua",
+          "Liu-Zehua"
+        ]
+      },
+      {
+        "name": "Xiaohan Jiang",
+        "label": "Xiaohan Jiang",
+        "url": "/publications/?author=Xiaohan%20Jiang",
+        "aliases": [
+          "Xiaohan Jiang"
+        ]
+      },
+      {
+        "name": "Jingyuan Wang",
+        "label": "Jingyuan Wang",
+        "url": "/members/jingyuan-wang/",
+        "member_id": "jingyuan-wang",
+        "member_name": "王静远",
+        "aliases": [
+          "Jingyuan Wang",
+          "王静远",
+          "Jingyuan-Wang",
+          "Wang Jingyuan",
+          "Wang-Jingyuan",
+          "王静远老师",
+          "王静远教授",
+          "J. Wang"
+        ]
+      }
+    ],
+    "id": "paper-db-1c6681f5e5c7",
+    "title": "DREAMRec: Denoised and Decoupled Retrieval with Adaptive Memory for Sequential Recommendation",
+    "authors": "Jinxuan Ye, Dayan Pan, Jiahao Wen, Jiawei Cheng, Zehua Liu, Xiaohan Jiang, Jingyuan Wang",
+    "venue": "AAAI27",
+    "venue_full": "Accepted to the 41st AAAI Conference on Artificial Intelligence (AAAI-27), Montréal, Canada, 2027.",
+    "year": 2027,
+    "rank": "CCF-A",
+    "groups": [
+      {
+        "primary": "Recommendation",
+        "secondary": []
+      }
+    ],
+    "tags_raw": "推荐",
+    "links": {
+      "pdf": [],
+      "code": [],
+      "posts": []
+    },
+    "aliases": [],
+    "title_zh": "",
+    "title_en": "DREAMRec: Denoised and Decoupled Retrieval with Adaptive Memory for Sequential Recommendation",
+    "venue_zh": "AAAI 人工智能会议",
+    "venue_full_zh": "已录用 · 第 41 届 AAAI 人工智能会议 · 2027",
+    "venue_en": "AAAI27",
+    "venue_full_en": "Accepted to the 41st AAAI Conference on Artificial Intelligence (AAAI-27), Montréal, Canada, 2027.",
+    "rank_en": "CCF-A"
+  },
+  {
+    "member_ids": [
+      "jiahao-wen",
+      "yixuan-huang",
+      "jinxuan-ye",
+      "jingyuan-wang"
+    ],
+    "author_entries": [
+      {
+        "name": "Jiahao Wen",
+        "label": "Jiahao Wen",
+        "url": "/members/jiahao-wen/",
+        "member_id": "jiahao-wen",
+        "member_name": "温佳昊",
+        "aliases": [
+          "Jiahao Wen",
+          "温佳昊"
+        ]
+      },
+      {
+        "name": "Yixuan Huang",
+        "label": "Yixuan Huang",
+        "url": "/members/yixuan-huang/",
+        "member_id": "yixuan-huang",
+        "member_name": "黄一轩",
+        "aliases": [
+          "Yixuan Huang",
+          "黄一轩",
+          "Yixuan-Huang",
+          "Huang Yixuan",
+          "Huang-Yixuan"
+        ]
+      },
+      {
+        "name": "Jinxuan Ye",
+        "label": "Jinxuan Ye",
+        "url": "/members/jinxuan-ye/",
+        "member_id": "jinxuan-ye",
+        "member_name": "叶锦轩",
+        "aliases": [
+          "Jinxuan Ye",
+          "叶锦轩"
+        ]
+      },
+      {
+        "name": "Tengfei Zhang",
+        "label": "Tengfei Zhang",
+        "url": "/publications/?author=Tengfei%20Zhang",
+        "aliases": [
+          "Tengfei Zhang"
+        ]
+      },
+      {
+        "name": "Zhen Chen",
+        "label": "Zhen Chen",
+        "url": "/publications/?author=Zhen%20Chen",
+        "aliases": [
+          "Zhen Chen"
+        ]
+      },
+      {
+        "name": "Jingyuan Wang",
+        "label": "Jingyuan Wang",
+        "url": "/members/jingyuan-wang/",
+        "member_id": "jingyuan-wang",
+        "member_name": "王静远",
+        "aliases": [
+          "Jingyuan Wang",
+          "王静远",
+          "Jingyuan-Wang",
+          "Wang Jingyuan",
+          "Wang-Jingyuan",
+          "王静远老师",
+          "王静远教授",
+          "J. Wang"
+        ]
+      }
+    ],
+    "id": "paper-db-3094175f01fe",
+    "title": "Rethinking 3D Policies: 3D-Guided RGB-D Refinement for Data-Efficient Manipulation",
+    "authors": "Jiahao Wen, Yixuan Huang, Jinxuan Ye, Tengfei Zhang, Zhen Chen, Jingyuan Wang",
+    "venue": "AAAI27",
+    "venue_full": "Accepted to the 41st AAAI Conference on Artificial Intelligence (AAAI-27), Montréal, Canada, 2027.",
+    "year": 2027,
+    "rank": "CCF-A",
+    "groups": [
+      {
+        "primary": "uncategorized",
+        "secondary": []
+      }
+    ],
+    "tags_raw": "其他",
+    "links": {
+      "pdf": [],
+      "code": [],
+      "posts": []
+    },
+    "aliases": [],
+    "title_zh": "",
+    "title_en": "Rethinking 3D Policies: 3D-Guided RGB-D Refinement for Data-Efficient Manipulation",
+    "venue_zh": "AAAI 人工智能会议",
+    "venue_full_zh": "已录用 · 第 41 届 AAAI 人工智能会议 · 2027",
+    "venue_en": "AAAI27",
+    "venue_full_en": "Accepted to the 41st AAAI Conference on Artificial Intelligence (AAAI-27), Montréal, Canada, 2027.",
+    "rank_en": "CCF-A"
+  },
+  {
+    "member_ids": [
+      "xie-yu",
+      "jingyuan-wang",
+      "hongkang-su",
+      "yifan-yang",
+      "jiawei-cheng"
+    ],
+    "author_entries": [
+      {
+        "name": "Xie Yu",
+        "label": "Xie Yu",
+        "url": "/members/xie-yu/",
+        "member_id": "xie-yu",
+        "member_name": "于勰",
+        "aliases": [
+          "Xie Yu",
+          "于勰",
+          "Xie-Yu",
+          "Yu Xie",
+          "Yu-Xie"
+        ]
+      },
+      {
+        "name": "Jingyuan Wang",
+        "label": "Jingyuan Wang",
+        "url": "/members/jingyuan-wang/",
+        "member_id": "jingyuan-wang",
+        "member_name": "王静远",
+        "aliases": [
+          "Jingyuan Wang",
+          "王静远",
+          "Jingyuan-Wang",
+          "Wang Jingyuan",
+          "Wang-Jingyuan",
+          "王静远老师",
+          "王静远教授",
+          "J. Wang"
+        ]
+      },
+      {
+        "name": "Hongkang Su",
+        "label": "Hongkang Su",
+        "url": "/members/hongkang-su/",
+        "member_id": "hongkang-su",
+        "member_name": "苏弘康",
+        "aliases": [
+          "Hongkang Su",
+          "苏弘康",
+          "Hongkang-Su",
+          "Su Hongkang",
+          "Su-Hongkang"
+        ]
+      },
+      {
+        "name": "Yifan Yang",
+        "label": "Yifan Yang",
+        "url": "/members/yifan-yang/",
+        "member_id": "yifan-yang",
+        "member_name": "杨宜凡",
+        "aliases": [
+          "Yifan Yang",
+          "杨宜凡",
+          "Yifan-Yang",
+          "Yang Yifan",
+          "Yang-Yifan"
+        ]
+      },
+      {
+        "name": "Jiawei Cheng",
+        "label": "Jiawei Cheng",
+        "url": "/members/jiawei-cheng/",
+        "member_id": "jiawei-cheng",
+        "member_name": "程佳伟",
+        "aliases": [
+          "Jiawei Cheng",
+          "程佳伟",
+          "Jiawei-Cheng",
+          "Cheng Jiawei",
+          "Cheng-Jiawei"
+        ]
+      },
+      {
+        "name": "Qian Huang",
+        "label": "Qian Huang",
+        "url": "/publications/?author=Qian%20Huang",
+        "aliases": [
+          "Qian Huang"
+        ]
+      }
+    ],
+    "id": "paper-db-fbcbcfcae693",
+    "title": "CityOmni: A Multimodal Spatiotemporal Model for Unified Urban Spatiotemporal Analysis",
+    "authors": "Xie Yu, Jingyuan Wang, Hongkang Su, Yifan Yang, Jiawei Cheng, Qian Huang",
+    "venue": "KDD27",
+    "venue_full": "Accepted to the Research Track of ACM SIGKDD 2027, San Jose, United States.",
+    "year": 2027,
+    "rank": "CCF-A",
+    "groups": [
+      {
+        "primary": "Urban Data-Trajectory",
+        "secondary": [
+          "Foundation Models",
+          "Traffic Forecasting",
+          "Trajectory Analysis",
+          "Representation Learning"
+        ]
+      }
+    ],
+    "tags_raw": "时空数据挖掘；Foundation Models；Traffic Forecasting；Trajectory Analysis；Representation Learning",
+    "links": {
+      "pdf": [],
+      "code": [],
+      "posts": []
+    },
+    "aliases": [],
+    "title_zh": "",
+    "title_en": "CityOmni: A Multimodal Spatiotemporal Model for Unified Urban Spatiotemporal Analysis",
+    "venue_zh": "ACM SIGKDD 知识发现与数据挖掘大会",
+    "venue_full_zh": "已录用 · ACM SIGKDD 2027 研究赛道",
+    "venue_en": "KDD27",
+    "venue_full_en": "Accepted to the Research Track of ACM SIGKDD 2027, San Jose, United States.",
+    "rank_en": "CCF-A"
+  },
+  {
+    "member_ids": [
+      "jingtian-ma",
+      "jingyuan-wang"
+    ],
+    "author_entries": [
+      {
+        "name": "Jingtian Ma",
+        "label": "Jingtian Ma",
+        "url": "/members/jingtian-ma/",
+        "member_id": "jingtian-ma",
+        "member_name": "Jingtian Ma",
+        "aliases": [
+          "Jingtian Ma",
+          "Jingtian-Ma",
+          "Ma Jingtian",
+          "Ma-Jingtian"
+        ]
+      },
+      {
+        "name": "Jingyuan Wang",
+        "label": "Jingyuan Wang",
+        "url": "/members/jingyuan-wang/",
+        "member_id": "jingyuan-wang",
+        "member_name": "王静远",
+        "aliases": [
+          "Jingyuan Wang",
+          "王静远",
+          "Jingyuan-Wang",
+          "Wang Jingyuan",
+          "Wang-Jingyuan",
+          "王静远老师",
+          "王静远教授",
+          "J. Wang"
+        ]
+      }
+    ],
+    "id": "paper-db-e678f6f9a014",
+    "title": "MEVAR: Mobility-Enhanced Vehicle Trajectory Reconstruction from Camera Sensing Networks",
+    "authors": "Jingtian Ma, Jingyuan Wang",
+    "venue": "ICASSP26",
+    "venue_full": "In Proceedings of the 51st IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), Barcelona, Spain, 2026.",
+    "year": 2026,
+    "rank": "",
+    "groups": [
+      {
+        "primary": "Urban Data-Trajectory",
+        "secondary": [
+          "Trajectory Analysis",
+          "Trajectory Recovery"
+        ]
+      }
+    ],
+    "tags_raw": "时空数据挖掘；Trajectory Analysis；Trajectory Recovery",
+    "links": {
+      "pdf": [
+        "https://ieeexplore.ieee.org/document/11465032/"
+      ],
+      "code": [],
+      "posts": []
+    },
+    "aliases": [],
+    "title_zh": "",
+    "title_en": "MEVAR: Mobility-Enhanced Vehicle Trajectory Reconstruction from Camera Sensing Networks",
+    "venue_zh": "IEEE 国际声学、语音与信号处理会议",
+    "venue_full_zh": "IEEE 国际声学、语音与信号处理会议 · 2026",
+    "venue_en": "ICASSP26",
+    "venue_full_en": "In Proceedings of the 51st IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP), Barcelona, Spain, 2026.",
     "rank_en": ""
   }
 ]

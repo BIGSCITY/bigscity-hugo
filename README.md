@@ -1,28 +1,36 @@
-# BIGSCITY Lab 官网
+# BIGSCITY Lab
 
-智慧城市大数据智能实验室（Big Data & Intelligence Group on Smart Cities）的中英文网站，使用 Hugo 和 GitHub Pages 发布。网站提供实验室介绍、论文、项目、团队与联系方式。
+**Big Data & Intelligence Group on Smart Cities · Beihang University**
 
-- [正式站](https://bigscity.ai/)
-- [维护预览站](https://lizim1001.github.io/bigscity-hugo/)
+Explore our research in urban computing, AI for management, embodied agents, and AI for operations research. This repository powers the lab’s bilingual website.
 
-## 本地预览
+[Visit bigscity.ai](https://bigscity.ai/?lang=en) · [Publications](https://bigscity.ai/publications/?lang=en) · [Projects](https://bigscity.ai/projects/?lang=en) · [Team](https://bigscity.ai/members/?lang=en) · [Contact Us](https://bigscity.ai/join/?lang=en)
 
-安装 Hugo Extended。在仓库根目录运行以下命令，然后打开 [本地站点](http://localhost:1313/)。GitHub Actions 使用 Hugo Extended 0.170.1。
+[![BIGSCITY Lab homepage in dark mode, showing the lab’s research areas](doc/media/homepage.webp)](https://bigscity.ai/?lang=en)
+
+## Explore the website
+
+- **Publications** can be browsed by year, research topic, or venue and ranking. Entries link to papers, code, and research write-ups where available.
+- **Projects** introduce the lab’s research platforms and link directly to their websites.
+- **Team** profiles the lab director and members. The **Contact Us** page brings together recruitment, collaboration, and social channels.
+
+[![BIGSCITY Lab publications page showing research filters and paper links](doc/media/publications.webp)](https://bigscity.ai/publications/?lang=en&view=category)
+
+## Repository at a glance
+
+| Path | Purpose |
+| --- | --- |
+| [`data/publications_database.json`](data/publications_database.json) | Publication records, authors, research tags, and resource links |
+| [`doc/publications.xlsx`](doc/publications.xlsx) | Browse and filter the same publication records in Excel |
+| [`content/projects/`](content/projects/) and [`content/members/`](content/members/) | Project listings and member profiles |
+| [`layouts/`](layouts/) and [`assets/`](assets/) | Hugo templates, styles, and interactions |
+| [`static/`](static/) | Artwork, photos, and downloadable files |
+| [`doc/`](doc/) | Repository structure, maintenance instructions, and prompts for common updates |
+
+Build and preview locally with **Hugo Extended**. GitHub Actions uses version **0.170.1** to publish to GitHub Pages.
 
 ```bash
 hugo server
 ```
 
-## 日常更新
-
-| 工作 | 修改入口 |
-| --- | --- |
-| 新增论文 | [论文数据库](data/publications_database.json) |
-| 新增项目 | [项目内容](content/projects/)和 [项目封面](static/art/) |
-| 新增成员 | [成员内容](content/members/)和 [公开名单配置](hugo.toml) |
-
-## 维护文档
-
-- [项目结构](doc/项目结构.md)说明各目录在网站中的用途。
-- [使用说明](doc/使用说明.md)提供日常维护、预览、检查和发布步骤。
-- [AGENTS.md](doc/AGENTS.md)提供可直接交给 AI 助手的维护提示词。使用时请在任务开头明确要求先读该文件。
+Open [localhost:1313](http://localhost:1313/). For maintenance, see the [project structure](doc/项目结构.md), [maintenance guide](doc/使用说明.md), and [agent prompts](doc/AGENTS.md).

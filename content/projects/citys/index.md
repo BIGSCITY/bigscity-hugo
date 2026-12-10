@@ -6,6 +6,9 @@
   "draft": false,
   "category_en": "URBAN COMPUTING",
   "topic": "cities",
+  "aliases": [
+    "/resources/"
+  ],
   "name": {
     "zh": "城市计算",
     "en": "Urban Computing"

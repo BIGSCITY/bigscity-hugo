@@ -71,7 +71,8 @@
     "AI for Education": "other",
     "AI for 异常检测": "other",
     "uncategorized": "other",
-    "deep-learning-theory": "machine-learning-theory"
+    "deep-learning-theory": "machine-learning-theory",
+    "Recommendation": "recommendation"
   },
   "secondary_groups": {
     "Urban Data-Traffic Prediction": {

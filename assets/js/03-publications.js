@@ -40,7 +40,7 @@
     if (papers.some(p => !p.year)) years.push('unknown');
     const rankOptions = rankButtons.map(button => button.dataset.rank);
     const views = ['year', 'category', 'ranking'];
-    const defaults = () => ({ view: 'year', year: 'all', category: 'all', rank: rankOptions[0], member: '' });
+    const defaults = () => ({ view: 'year', year: 'all', category: 'all', rank: rankOptions[0], author: '', member: '' });
     let state = defaults();
     const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
@@ -48,31 +48,44 @@
       const params = new URLSearchParams(location.search);
       state = defaults();
       const view = params.get('view');
-      const category = params.get('category');
-      const year = params.get('year');
-      const rank = params.get('rank');
+      const categoryParam = params.get('category');
+      const category = Object.hasOwn(labelConfig.aliases, categoryParam) ? labelConfig.aliases[categoryParam] : categoryParam;
+      const yearParam = params.get('year');
+      const year = /^\d{4}$/.test(yearParam) ? yearBucket(Number(yearParam)) : yearParam;
+      const rankParam = params.get('rank');
+      let rank = rankParam === 'venue:IEEE Trans' ? 'venue:ACM/IEEE Trans' : rankParam;
+      if (!rankOptions.includes(rank)) {
+        if (['venue:MS', 'venue:JF'].includes(rank)) rank = 'UTD24';
+        else if (rank?.startsWith('venue:') || ['CIKM', 'EMNLP', 'ICDM'].includes(rank)) rank = 'other';
+      }
       if (categoryOrder.has(category)) state.category = category;
       if (years.includes(year)) state.year = year;
       if (rankOptions.includes(rank)) state.rank = rank;
       if (views.includes(view)) state.view = view;
-      state.member = params.get('member') || '';
+      else if (state.category !== 'all') state.view = 'category';
+      else if (rankOptions.includes(rank)) state.view = 'ranking';
+      for (const key of ['author', 'member']) state[key] = params.get(key) || '';
     }
 
     function writeState() {
       const url = new URL(location.href);
-      for (const key of ['view', 'year', 'category', 'rank', 'member']) {
+      for (const key of ['page', 'saved', 'q', 'view', 'year', 'category', 'rank', 'author', 'member']) {
         url.searchParams.delete(key);
       }
       if (state.view !== 'year') url.searchParams.set('view', state.view);
       const filter = { year: 'year', category: 'category', ranking: 'rank' }[state.view];
       if (state[filter] !== 'all') url.searchParams.set(filter, state[filter]);
-      if (state.member) url.searchParams.set('member', state.member);
+      for (const key of ['author', 'member']) if (state[key]) url.searchParams.set(key, state[key]);
       history.replaceState(history.state, '', url);
     }
 
     const sorted = ps => [...ps].sort((a, b) => (b.year || 0) - (a.year || 0) || (a.source_row ?? Number.MAX_SAFE_INTEGER) - (b.source_row ?? Number.MAX_SAFE_INTEGER));
     const primaryMatch = (p, c) => c === 'all' || p.topics.categories.includes(c);
-    const personMatch = p => !state.member || (p.member_ids || []).includes(state.member);
+    const authorKey = value => String(value || '').normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]/gu, '');
+    const personMatch = p => (
+      (!state.member || (p.member_ids || []).includes(state.member)) &&
+      (!state.author || (p.author_entries || []).some(a => [a.name, a.name_en, ...(a.aliases || [])].filter(Boolean).some(name => authorKey(name) === authorKey(state.author))))
+    );
     const yearLabel = key => {
       if (key === earlierYears) return t(`${firstIndividualYear} 年以前`, `Before ${firstIndividualYear}`);
       return key === 'unknown' ? t('年份待补', 'Year unavailable') : key;
@@ -107,11 +120,13 @@
 
     function updateAuthorBanner() {
       const context = root.querySelector('.author-context');
-      context.hidden = !state.member;
+      context.hidden = !state.author && !state.member;
       if (state.member) {
         const pair = memberNames.get(state.member);
         const authorName = pair ? t(pair.zh, pair.en) : state.member;
         context.querySelector('span').textContent = t(`${authorName} 的论文`, `Publications by ${authorName}`);
+      } else {
+        context.querySelector('span').textContent = t(`${state.author} 的论文`, `Publications by ${state.author}`);
       }
     }
 
@@ -174,6 +189,7 @@
 
     const onAuthorClear = () => {
       clearPaperAnchor();
+      state.author = '';
       state.member = '';
       render();
     };

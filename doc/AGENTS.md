@@ -10,12 +10,12 @@
 请先读 README.md、doc/AGENTS.md 和 doc/使用说明.md。为 BIGSCITY Lab 官网新增一篇论文。
 
 正式标题和中文标题或译名 <标题>
-作者及顺序 <作者名单，注明可确认的实验室成员和通讯作者>
+作者及顺序 <作者名单，注明可确认的实验室成员>
 年份、会议或期刊、DOI <信息>
 研究主题、已有分类或等级依据 <信息>
 arXiv/PDF、代码、公众号、小红书 <可公开的链接，可留空>
 
-先查重，再在 data/publications_database.json 新增一条，参考同类条目保存双语书目信息、groups 和 links。保持唯一且稳定的论文 ID。核实成员身份后填写 member_ids 和 author_entries，按现有分类映射处理标签。按实际资料填写等级和链接，缺失信息列在交付说明里，不猜测。运行生产构建，在 /publications/#<实际论文 ID> 核对定位、筛选、作者和资源，并核对公开成员页上的关联论文。告诉我改了哪些文件和怎样预览。
+先查重，再在 data/publications_database.json 新增一条，参考同类条目保存双语书目信息、groups 和 links。保持唯一且稳定的论文 ID。核实成员身份后填写 member_ids 和 author_entries，按现有分类映射处理标签。按实际资料填写等级和链接，缺失信息列在交付说明里，不猜测。运行生产构建，在 /publications/#<实际论文 ID> 核对定位、筛选、作者和资源，并核对公开成员页上的关联论文。同步更新 doc/publications.xlsx，并按论文 ID 核对与 JSON 一致。告诉我改了哪些文件和怎样预览。
 ```
 
 ## 提示词二 · 新增项目
