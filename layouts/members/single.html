@@ -52,7 +52,6 @@
     <section class="member-publications">
       <div class="section-heading">
         <h2>{{ partial "bi.html" $s.ui.publications }}</h2>
-        <a href="{{ "publications/" | relURL }}?member={{ $p.member_id }}">{{ partial "bi.html" $s.ui.view_in_library }}</a>
       </div>
       <div class="publication-app publication-results">
         {{ $currentMember := $p.member_id }}
