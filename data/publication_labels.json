@@ -21,6 +21,11 @@
       "en": "AI for Operations Research"
     },
     {
+      "id": "embodied-ai",
+      "zh": "Embodied AI",
+      "en": "Embodied AI"
+    },
+    {
       "id": "e-health",
       "zh": "数字健康",
       "en": "E-health"
@@ -63,6 +68,7 @@
     "Urban Data-Trajectory": "spatial-temporal-data",
     "Time Series": "time-series",
     "AI for Operational Research": "operations-research",
+    "Embodied AI": "embodied-ai",
     "AI for Health Management": "e-health",
     "AI for Finance": "quantitative-finance",
     "AI Foundational Technology": "large-language-models",
