@@ -10,6 +10,7 @@
   const preloadedImages = new Map();
   let currentCleanup = () => {};
   let activeNavId = 0;
+  let currentKey = location.pathname + location.search;
 
   function preloadSingleImage(src) {
     if (preloadedImages.has(src)) return preloadedImages.get(src);
@@ -171,6 +172,7 @@
     } else if (mode === 'replace') {
       history.replaceState({ scrollY: 0 }, '', targetUrl.pathname + targetUrl.search + targetUrl.hash);
     }
+    currentKey = targetUrl.pathname + targetUrl.search;
 
     mountCurrentPage();
     window.BIGSCITY?.updateBackToTop?.();
@@ -197,7 +199,10 @@
   async function navigate(urlStr, mode = 'push', savedScroll = 0) {
     const navId = ++activeNavId;
     const targetUrl = new URL(urlStr, location.href);
-    const sameDoc = targetUrl.pathname === location.pathname && targetUrl.search === location.search;
+    const targetKey = targetUrl.pathname + targetUrl.search;
+    const sameDoc = mode === 'pop'
+      ? targetKey === currentKey
+      : targetUrl.pathname === location.pathname && targetUrl.search === location.search;
 
     if (sameDoc) {
       if (mode === 'push') {
