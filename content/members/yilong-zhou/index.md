@@ -3,7 +3,7 @@
   "member_id": "yilong-zhou",
   "roster_order": 41,
   "name": {
-    "zh": "周弈龙",
+    "zh": "周奕龙",
     "en": "Yilong Zhou"
   },
   "role": {

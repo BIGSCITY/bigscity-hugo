@@ -2,7 +2,6 @@
   'use strict';
   const root = document.documentElement;
   const THEME_KEY = 'bigscity.theme';
-  const LEGACY_THEME_KEY = 'mairl.apple.theme.v1';
   const LANG_KEY = 'bigscity.lang';
   const validTheme = v => v === 'light' || v === 'dark';
   const validLang = v => v === 'zh' || v === 'en';
@@ -18,13 +17,7 @@
 
   function getSavedTheme() {
     const cur = readStorage(THEME_KEY);
-    if (validTheme(cur)) return cur;
-    const legacy = readStorage(LEGACY_THEME_KEY);
-    if (validTheme(legacy)) {
-      writeStorage(THEME_KEY, legacy);
-      return legacy;
-    }
-    return null;
+    return validTheme(cur) ? cur : null;
   }
 
   function resolveTheme() {
@@ -50,7 +43,6 @@
     if (persist) writeStorage(THEME_KEY, theme);
     syncThemeToggleA11y();
     window.dispatchEvent(new CustomEvent('bigscity:themechange', { detail: { theme } }));
-    window.dispatchEvent(new CustomEvent('mairl-theme-change', { detail: { theme } }));
   }
 
   function applyTitle() {
@@ -122,7 +114,7 @@
   }
 
   window.addEventListener('storage', event => {
-    if (event.key === THEME_KEY || event.key === LEGACY_THEME_KEY || event.key === null) {
+    if (event.key === THEME_KEY || event.key === null) {
       applyTheme(resolveTheme(), false);
     }
     if (event.key === LANG_KEY || event.key === null) {

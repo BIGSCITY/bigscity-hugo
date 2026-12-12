@@ -6,9 +6,6 @@
   "draft": false,
   "category_en": "AI FOR OPERATIONS RESEARCH",
   "topic": "optimization",
-  "aliases": [
-    "/projects/or/"
-  ],
   "name": {
     "zh": "AI运筹优化",
     "en": "AI for Operations Research"
